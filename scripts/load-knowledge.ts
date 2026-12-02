@@ -1,0 +1,109 @@
+// npm run knowledge:load          load reviewed knowledge files into Supabase
+// npm run knowledge:load -- --dry list what would load
+import { readdirSync, readFileSync, statSync } from "node:fs";
+import path from "node:path";
+import { adminDb } from "../src/lib/supabase";
+import { Store } from "../src/fetchers/store";
+
+interface AdvisoryFile {
+  vendor: string;
+  vendor_id: string;
+  title: string;
+  url?: string;
+  published?: string;
+  cves?: string[];
+  reviewed: { by: string; at: string } | null;
+  extracted?: { by: "llm" | "human"; model?: string; at: string };
+  products: { product: string; model_key?: string; affected?: string; fixed?: string }[];
+}
+
+interface LifecycleRow {
+  product: string;
+  model_key?: string;
+  kind: string;
+  date: string;
+  source_url?: string;
+  note?: string;
+}
+
+const root = path.resolve(import.meta.dirname, "../knowledge");
+const dry = process.argv.includes("--dry");
+
+function walk(dir: string): string[] {
+  try {
+    return readdirSync(dir).flatMap((f) => {
+      const p = path.join(dir, f);
+      return statSync(p).isDirectory() ? walk(p) : p.endsWith(".json") ? [p] : [];
+    });
+  } catch {
+    return [];
+  }
+}
+
+async function main() {
+  const store = dry ? undefined : new Store(adminDb());
+  let loaded = 0, skipped = 0, products = 0, lifecycle = 0;
+
+  for (const file of walk(path.join(root, "advisories"))) {
+    const rel = path.relative(path.resolve(root, ".."), file).replace(/\\/g, "/");
+    const a = JSON.parse(readFileSync(file, "utf8")) as AdvisoryFile;
+    if (!a.reviewed) {
+      skipped++;
+      console.log(`skip (not reviewed) ${rel}`);
+      continue;
+    }
+    loaded++;
+    products += a.products.length;
+    if (!store) {
+      console.log(`would load ${rel}: ${a.products.length} products`);
+      continue;
+    }
+    const { id } = await store.upsertAdvisory({
+      source_id: "knowledge",
+      vendor: a.vendor,
+      vendor_id: a.vendor_id,
+      title: a.title,
+      url: a.url ?? null,
+      published_at: a.published ?? null,
+      cves: a.cves ?? [],
+      products_text: a.products.map((p) => p.product).join("; "),
+    });
+    const provenance = a.extracted?.by === "human" ? "human" : "llm";
+    const reviewedAt = a.reviewed.at;
+    const rows = a.products.map((p) => ({
+      advisory_id: id,
+      product_text: p.product,
+      model_key: p.model_key ?? null,
+      affected_versions: p.affected ?? null,
+      fixed_version: p.fixed ?? null,
+      provenance,
+      knowledge_file: rel,
+      status: p.model_key ? "confirmed" : "pending",
+      match_method: p.model_key ? "knowledge" : null,
+      reviewed_at: p.model_key ? reviewedAt : null,
+    }));
+    // The reviewed file wins over what a feed guessed for the same product text.
+    const { error } = await store.db.from("sec_advisory_products").upsert(rows, { onConflict: "advisory_id,product_text" });
+    if (error) throw error;
+    await store.db.from("sec_advisories").update({ reviewed_at: reviewedAt }).eq("id", id);
+  }
+
+  for (const file of walk(path.join(root, "lifecycle"))) {
+    const rel = path.relative(path.resolve(root, ".."), file).replace(/\\/g, "/");
+    const rows = (JSON.parse(readFileSync(file, "utf8")) as LifecycleRow[]).filter((r) => r.model_key);
+    lifecycle += rows.length;
+    if (!store || !rows.length) continue;
+    const { error } = await store.db.from("sec_model_lifecycle").upsert(
+      rows.map((r) => ({ model_key: r.model_key, kind: r.kind, date: r.date, source_url: r.source_url ?? null, note: r.note ?? r.product, provenance: "llm", knowledge_file: rel })),
+      { onConflict: "model_key,kind,source_url" },
+    );
+    if (error) throw error;
+  }
+
+  console.log({ loaded, skipped, products, lifecycle, dry });
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

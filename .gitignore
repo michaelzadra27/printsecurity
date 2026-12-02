@@ -1,0 +1,17 @@
+# Customer files: never commit
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.pdf
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.vercel

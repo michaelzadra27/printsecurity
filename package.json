@@ -1,0 +1,33 @@
+{
+  "name": "printsecurity",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3020",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3020",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "fetch": "tsx --env-file=.env.local scripts/fetch.ts",
+    "knowledge:load": "tsx --env-file=.env.local scripts/load-knowledge.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "fast-xml-parser": "^5.12.1",
+    "jszip": "^3.10.2",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
