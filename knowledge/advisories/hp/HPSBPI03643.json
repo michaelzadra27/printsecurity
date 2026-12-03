@@ -19,59 +19,73 @@
   "products": [
     {
       "product": "CDK LS M608",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet E50145",
-      "fixed": "2409065_000092"
+      "fixed": "2409065_000092",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet E60055",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet E60065",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet E60155",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet E60165",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet E60175",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet Flow MFP M528",
-      "fixed": "2409065_000054"
+      "fixed": "2409065_000054",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet M507",
-      "fixed": "2409065_000092"
+      "fixed": "2409065_000092",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet M607",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet M608",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet M609",
-      "fixed": "2409065_000063"
+      "fixed": "2409065_000063",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet MFP E52645",
-      "fixed": "2409065_000054"
+      "fixed": "2409065_000054",
+      "fixed_date": "2019-11-16"
     },
     {
       "product": "HP LaserJet MFP M528",
-      "fixed": "2409065_000054"
+      "fixed": "2409065_000054",
+      "fixed_date": "2019-11-16"
     }
   ]
 }

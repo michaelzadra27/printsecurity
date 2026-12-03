@@ -19,31 +19,38 @@
   "products": [
     {
       "product": "HP Color LaserJet Pro MFP M479dw",
-      "fixed": "CLRWTRXXXN002.2508A.00"
+      "fixed": "CLRWTRXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     },
     {
       "product": "HP Color LaserJet Pro MFP M479fdn",
-      "fixed": "CLRWTRXXXN002.2508A.00"
+      "fixed": "CLRWTRXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     },
     {
       "product": "HP Color LaserJet Pro MFP M479fdw",
-      "fixed": "CLRWTRXXXN002.2508A.00"
+      "fixed": "CLRWTRXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     },
     {
       "product": "HP COLOR LASERJET PRO MFP M479FDW",
-      "fixed": "CLRWTRXXXN002.2508A.00"
+      "fixed": "CLRWTRXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     },
     {
       "product": "HP LaserJet Pro MFP M428fdn",
-      "fixed": "TETONXXXXN002.2508A.00"
+      "fixed": "TETONXXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     },
     {
       "product": "HP LASERJET PRO MFP M428FDN",
-      "fixed": "TETONXXXXN002.2508A.00"
+      "fixed": "TETONXXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     },
     {
       "product": "HP LaserJet Pro MFP M428fdw",
-      "fixed": "TETONXXXXN002.2508A.00"
+      "fixed": "TETONXXXXN002.2508A.00",
+      "fixed_date": "2025-02-17"
     }
   ]
 }

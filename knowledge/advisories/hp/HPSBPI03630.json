@@ -19,39 +19,48 @@
   "products": [
     {
       "product": "HP OfficeJet Pro 8210",
-      "fixed": "TESPDLPP1N001.1937C.00"
+      "fixed": "TESPDLPP1N001.1937C.00",
+      "fixed_date": "2019-09-14"
     },
     {
       "product": "HP OFFICEJET PRO 8210",
-      "fixed": "TESPDLPP1N001.1937C.00"
+      "fixed": "TESPDLPP1N001.1937C.00",
+      "fixed_date": "2019-09-14"
     },
     {
       "product": "HP PageWide 377dw MFP",
-      "fixed": "MAVEDWPP1N001.1937D.00"
+      "fixed": "MAVEDWPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     },
     {
       "product": "HP PageWide MFP P57750",
-      "fixed": "MAHDWOPP1N001.1937D.00"
+      "fixed": "MAHDWOPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     },
     {
       "product": "HP PageWide P55250",
-      "fixed": "ICHDWOPP1N001.1937D.00"
+      "fixed": "ICHDWOPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     },
     {
       "product": "HP PageWide Pro 452dw Printer",
-      "fixed": "ICEMDWPP1N001.1937D.00"
+      "fixed": "ICEMDWPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     },
     {
       "product": "HP PageWide Pro 477dn MFP",
-      "fixed": "MAVEDNPP1N001.1937D.00"
+      "fixed": "MAVEDNPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     },
     {
       "product": "HP PageWide Pro 477dw MFP",
-      "fixed": "MAVEDWPP1N001.1937D.00"
+      "fixed": "MAVEDWPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     },
     {
       "product": "HP PageWide Pro 577 MFP",
-      "fixed": "MAHDWOPP1N001.1937D.00"
+      "fixed": "MAHDWOPP1N001.1937D.00",
+      "fixed_date": "2019-10-07"
     }
   ]
 }

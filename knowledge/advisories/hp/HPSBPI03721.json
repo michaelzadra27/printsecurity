@@ -19,15 +19,18 @@
   "products": [
     {
       "product": "HP Color LaserJet Flow E57540",
-      "fixed": "2501517_000133"
+      "fixed": "2501517_000133",
+      "fixed_date": "2021-02-23"
     },
     {
       "product": "HP Color LaserJet MFP E57540",
-      "fixed": "2501517_000133"
+      "fixed": "2501517_000133",
+      "fixed_date": "2021-02-23"
     },
     {
       "product": "HP Color LaserJet MFP M681",
-      "fixed": "2501517_000136"
+      "fixed": "2501517_000136",
+      "fixed_date": "2021-02-23"
     }
   ]
 }

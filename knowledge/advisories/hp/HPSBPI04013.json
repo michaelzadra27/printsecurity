@@ -19,15 +19,18 @@
   "products": [
     {
       "product": "HP LaserJet MFP M140w",
-      "fixed": "20250324"
+      "fixed": "20250324",
+      "fixed_date": "2025-03-24"
     },
     {
       "product": "HP LaserJet MFP M234dw",
-      "fixed": "20250324"
+      "fixed": "20250324",
+      "fixed_date": "2025-03-24"
     },
     {
       "product": "HP LaserJet MFP M234sdw",
-      "fixed": "20250324"
+      "fixed": "20250324",
+      "fixed_date": "2025-03-24"
     }
   ]
 }

@@ -19,23 +19,28 @@
   "products": [
     {
       "product": "HP OfficeJet Pro 8710",
-      "fixed": "WBP1CN1644BR or WBP2CN1644BR"
+      "fixed": "WBP1CN1644BR or WBP2CN1644BR",
+      "fixed_date": "2016-10-31"
     },
     {
       "product": "HP OfficeJet Pro 8720",
-      "fixed": "WMP1CN1644BR"
+      "fixed": "WMP1CN1644BR",
+      "fixed_date": "2016-10-31"
     },
     {
       "product": "HP PageWide Pro 477dn MFP",
-      "fixed": "MAVEDNPP1N001.1629F.00"
+      "fixed": "MAVEDNPP1N001.1629F.00",
+      "fixed_date": "2016-07-29"
     },
     {
       "product": "HP PageWide Pro 477dw MFP",
-      "fixed": "MAVEDWPP1N001.1629F.00"
+      "fixed": "MAVEDWPP1N001.1629F.00",
+      "fixed_date": "2016-11-14"
     },
     {
       "product": "HP PageWide Pro 577 MFP",
-      "fixed": "MAHDWOPP1N001.1629F.00"
+      "fixed": "MAHDWOPP1N001.1629F.00",
+      "fixed_date": "2016-07-29"
     }
   ]
 }

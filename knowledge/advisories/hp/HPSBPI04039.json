@@ -19,43 +19,53 @@
   "products": [
     {
       "product": "HP DesignJet T1700",
-      "fixed": "JGRw_09_25_22.1"
+      "fixed": "JGRw_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet T1700 PostScript",
-      "fixed": "JGRw_09_25_22.1"
+      "fixed": "JGRw_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet T1700dr",
-      "fixed": "JGRw_09_25_22.1"
+      "fixed": "JGRw_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet T1700dr PostScript",
-      "fixed": "JGRw_09_25_22.1"
+      "fixed": "JGRw_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet Z6 24in",
-      "fixed": "JGR6_09_25_22.1"
+      "fixed": "JGR6_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet Z6 44in",
-      "fixed": "JGR6_09_25_22.1"
+      "fixed": "JGR6_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet Z6dr 44in",
-      "fixed": "JGR6_09_25_22.1"
+      "fixed": "JGR6_09_25_22.1",
+      "fixed_date": "2025-07-22"
     },
     {
       "product": "HP DesignJet Z9 24in",
-      "fixed": "JGR9_09_25_22.1"
+      "fixed": "JGR9_09_25_22.1",
+      "fixed_date": "2025-05-09"
     },
     {
       "product": "HP DesignJet Z9 44in",
-      "fixed": "JGR9_09_25_22.1"
+      "fixed": "JGR9_09_25_22.1",
+      "fixed_date": "2025-05-09"
     },
     {
       "product": "HP DesignJet Z9dr 44in",
-      "fixed": "JGR9_09_25_22.1"
+      "fixed": "JGR9_09_25_22.1",
+      "fixed_date": "2025-05-09"
     }
   ]
 }

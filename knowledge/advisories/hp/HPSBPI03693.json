@@ -19,11 +19,13 @@
   "products": [
     {
       "product": "HP OfficeJet Pro 8210",
-      "fixed": "TESPDLPP1N001.2026B.00"
+      "fixed": "TESPDLPP1N001.2026B.00",
+      "fixed_date": "2020-06-22"
     },
     {
       "product": "HP OFFICEJET PRO 8210",
-      "fixed": "TESPDLPP1N001.2026B.00"
+      "fixed": "TESPDLPP1N001.2026B.00",
+      "fixed_date": "2020-06-22"
     }
   ]
 }

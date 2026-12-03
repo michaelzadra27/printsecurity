@@ -19,11 +19,13 @@
   "products": [
     {
       "product": "DeskJet 2800 series",
-      "fixed": "TBP1CN2629AR"
+      "fixed": "TBP1CN2629AR",
+      "fixed_date": "2026-07-13"
     },
     {
       "product": "DeskJet 4200 series",
-      "fixed": "TPP1CN2629AR"
+      "fixed": "TPP1CN2629AR",
+      "fixed_date": "2026-07-13"
     }
   ]
 }

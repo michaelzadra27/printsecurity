@@ -19,39 +19,48 @@
   "products": [
     {
       "product": "CDK LS M608",
-      "fixed": "2406048_029638"
+      "fixed": "2406048_029638",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP Color LaserJet M651",
-      "fixed": "2406048_029632"
+      "fixed": "2406048_029632",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet E60065",
-      "fixed": "2406048_029638"
+      "fixed": "2406048_029638",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet Flow MFP E62565",
-      "fixed": "2406048_029629"
+      "fixed": "2406048_029629",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet Flow MFP M631",
-      "fixed": "2406048_029629"
+      "fixed": "2406048_029629",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet M607",
-      "fixed": "2406048_029638"
+      "fixed": "2406048_029638",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet M608",
-      "fixed": "2406048_029638"
+      "fixed": "2406048_029638",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet M609",
-      "fixed": "2406048_029638"
+      "fixed": "2406048_029638",
+      "fixed_date": "2018-05-10"
     },
     {
       "product": "HP LaserJet MFP M632",
-      "fixed": "2406048_029629"
+      "fixed": "2406048_029629",
+      "fixed_date": "2018-05-10"
     }
   ]
 }

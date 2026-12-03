@@ -19,15 +19,18 @@
   "products": [
     {
       "product": "HP Color LaserJet MFP M281cdw",
-      "fixed": "20190419"
+      "fixed": "20190419",
+      "fixed_date": "2019-04-19"
     },
     {
       "product": "HP Color LaserJet MFP M281fdw",
-      "fixed": "20190419"
+      "fixed": "20190419",
+      "fixed_date": "2019-04-19"
     },
     {
       "product": "HP COLOR LASERJET MFP M281FDW",
-      "fixed": "20190419"
+      "fixed": "20190419",
+      "fixed_date": "2019-04-19"
     }
   ]
 }

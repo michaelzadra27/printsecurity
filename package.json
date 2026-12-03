@@ -12,6 +12,7 @@
     "knowledge:load": "tsx --env-file=.env.local scripts/load-knowledge.ts"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "fast-xml-parser": "^5.12.1",
     "jszip": "^3.10.2",

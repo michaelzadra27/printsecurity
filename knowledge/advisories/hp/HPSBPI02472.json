@@ -19,7 +19,8 @@
   "products": [
     {
       "product": "HP Color LaserJet CP3525",
-      "fixed": "05.059.3"
+      "fixed": "05.059.3",
+      "fixed_date": "2009-09-16"
     }
   ]
 }

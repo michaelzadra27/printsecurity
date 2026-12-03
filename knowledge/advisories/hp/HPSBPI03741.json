@@ -19,7 +19,8 @@
   "products": [
     {
       "product": "HP LaserJet Pro M501dn",
-      "fixed": "20210810"
+      "fixed": "20210810",
+      "fixed_date": "2021-08-10"
     }
   ]
 }

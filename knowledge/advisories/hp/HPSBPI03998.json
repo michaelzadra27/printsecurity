@@ -19,27 +19,33 @@
   "products": [
     {
       "product": "HP LaserJet MFP M227fdn",
-      "fixed": "20241025"
+      "fixed": "20241025",
+      "fixed_date": "2024-10-25"
     },
     {
       "product": "HP LASERJET MFP M227FDN",
-      "fixed": "20241025"
+      "fixed": "20241025",
+      "fixed_date": "2024-10-25"
     },
     {
       "product": "HP LaserJet MFP M227fdw",
-      "fixed": "20241025"
+      "fixed": "20241025",
+      "fixed_date": "2024-10-25"
     },
     {
       "product": "HP LASERJET MFP M227FDW",
-      "fixed": "20241025"
+      "fixed": "20241025",
+      "fixed_date": "2024-10-25"
     },
     {
       "product": "HP LaserJet Pro M148dw",
-      "fixed": "20241025"
+      "fixed": "20241025",
+      "fixed_date": "2024-10-25"
     },
     {
       "product": "HP LaserJet Pro M148fdw",
-      "fixed": "20241025"
+      "fixed": "20241025",
+      "fixed_date": "2024-10-25"
     }
   ]
 }

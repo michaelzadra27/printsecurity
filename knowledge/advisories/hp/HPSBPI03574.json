@@ -19,167 +19,208 @@
   "products": [
     {
       "product": "CDK Laser Station M605",
-      "fixed": "2308937_578490"
+      "fixed": "2308937_578490",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "CDK LS M608",
-      "fixed": "2405135_000377"
+      "fixed": "2405135_000377",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP Color LaserJet Flow MFP M680",
-      "fixed": "2308937_578496"
+      "fixed": "2308937_578496",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet flow MFP M880",
-      "fixed": "2308937_578494"
+      "fixed": "2308937_578494",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet FlowMFP M577",
-      "fixed": "2308937_578488"
+      "fixed": "2308937_578488",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet M553",
-      "fixed": "2308937_578487"
+      "fixed": "2308937_578487",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet M651",
-      "fixed": "2308937_578497 or 2405135_000389"
+      "fixed": "2308937_578497 or 2405135_000389",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet M652",
-      "fixed": "2405135_000378"
+      "fixed": "2405135_000378",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP Color LaserJet M653",
-      "fixed": "2405135_000378"
+      "fixed": "2405135_000378",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP Color LaserJet M750",
-      "fixed": "2308937_578501"
+      "fixed": "2308937_578501",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet M855",
-      "fixed": "2308937_578499"
+      "fixed": "2308937_578499",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet MFP M577",
-      "fixed": "2308937_578488"
+      "fixed": "2308937_578488",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet MFP M680",
-      "fixed": "2308937_578496"
+      "fixed": "2308937_578496",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Color LaserJet MFP M681",
-      "fixed": "2405135_000382"
+      "fixed": "2405135_000382",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP Designjet T120",
-      "fixed": "APP2CN1809AR"
+      "fixed": "APP2CN1809AR",
+      "fixed_date": "2018-03-14"
     },
     {
       "product": "HP Designjet T520 24in",
-      "fixed": "APP2CN1809AR"
+      "fixed": "APP2CN1809AR",
+      "fixed_date": "2018-03-14"
     },
     {
       "product": "HP Designjet T520 36in",
-      "fixed": "APP2CN1809AR"
+      "fixed": "APP2CN1809AR",
+      "fixed_date": "2018-03-14"
     },
     {
       "product": "HP DesignJet T830 24-in MFP",
-      "fixed": "CANDELPR2N001.1840A.00"
+      "fixed": "CANDELPR2N001.1840A.00",
+      "fixed_date": "2018-11-19"
     },
     {
       "product": "HP LaserJet 500 color M551",
-      "fixed": "2308937_578506"
+      "fixed": "2308937_578506",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 500 color MFP M575",
-      "fixed": "2308937_578502"
+      "fixed": "2308937_578502",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 500 MFP M525",
-      "fixed": "2308937_578493 or 2405135_000390"
+      "fixed": "2308937_578493 or 2405135_000390",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 600 M601",
-      "fixed": "2308937_578503"
+      "fixed": "2308937_578503",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 600 M602",
-      "fixed": "2308937_578503"
+      "fixed": "2308937_578503",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 600 M603",
-      "fixed": "2308937_578503"
+      "fixed": "2308937_578503",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 700 color MFP M775",
-      "fixed": "2308937_578505"
+      "fixed": "2308937_578505",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet 700 M712",
-      "fixed": "2308937_578504"
+      "fixed": "2308937_578504",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet color flow MFP M575",
-      "fixed": "2308937_578502"
+      "fixed": "2308937_578502",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet E60065",
-      "fixed": "2405135_000377"
+      "fixed": "2405135_000377",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP LaserJet M506",
-      "fixed": "2308937_578489"
+      "fixed": "2308937_578489",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet M604",
-      "fixed": "2308937_578490"
+      "fixed": "2308937_578490",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet M605",
-      "fixed": "2308937_578490"
+      "fixed": "2308937_578490",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet M606",
-      "fixed": "2308937_578490"
+      "fixed": "2308937_578490",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet M607",
-      "fixed": "2405135_000377"
+      "fixed": "2405135_000377",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP LaserJet M608",
-      "fixed": "2405135_000377"
+      "fixed": "2405135_000377",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP LaserJet M609",
-      "fixed": "2405135_000377"
+      "fixed": "2405135_000377",
+      "fixed_date": "2017-12-08"
     },
     {
       "product": "HP LaserJet M806",
-      "fixed": "2308937_578500"
+      "fixed": "2308937_578500",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet MFP M527",
-      "fixed": "2308937_578485"
+      "fixed": "2308937_578485",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet MFP M630",
-      "fixed": "2308937_578479"
+      "fixed": "2308937_578479",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP LaserJet MFP M725",
-      "fixed": "2308937_578498"
+      "fixed": "2308937_578498",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP Officejet Color X555",
-      "fixed": "2308937_578482"
+      "fixed": "2308937_578482",
+      "fixed_date": "2017-12-13"
     },
     {
       "product": "HP PageWide Color 556",
-      "fixed": "2308937_578491"
+      "fixed": "2308937_578491",
+      "fixed_date": "2017-12-13"
     }
   ]
 }

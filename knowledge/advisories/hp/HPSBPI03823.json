@@ -19,59 +19,73 @@
   "products": [
     {
       "product": "CDK CLS M553",
-      "fixed": "2309083_001398"
+      "fixed": "2309083_001398",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "CDK Laser Station M605",
-      "fixed": "2309083_001392"
+      "fixed": "2309083_001392",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP Color LaserJet FlowMFP M577",
-      "fixed": "2309083_001393"
+      "fixed": "2309083_001393",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP Color LaserJet M553",
-      "fixed": "2309083_001398"
+      "fixed": "2309083_001398",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP Color LaserJet MFP M577",
-      "fixed": "2309083_001393"
+      "fixed": "2309083_001393",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP LaserJet M506",
-      "fixed": "2309083_001395"
+      "fixed": "2309083_001395",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP LaserJet M604",
-      "fixed": "2309083_001392"
+      "fixed": "2309083_001392",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP LaserJet M605",
-      "fixed": "2309083_001392"
+      "fixed": "2309083_001392",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP LaserJet M606",
-      "fixed": "2309083_001392"
+      "fixed": "2309083_001392",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP LaserJet MFP M527",
-      "fixed": "2309083_001394"
+      "fixed": "2309083_001394",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP PageWide Color 556",
-      "fixed": "2309083_001396"
+      "fixed": "2309083_001396",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP PageWide Color E55650",
-      "fixed": "2309083_001396"
+      "fixed": "2309083_001396",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP PageWide Color MFP 586",
-      "fixed": "2309083_001397"
+      "fixed": "2309083_001397",
+      "fixed_date": "2022-11-17"
     },
     {
       "product": "HP PageWide Color MFP E58650",
-      "fixed": "2309083_001397"
+      "fixed": "2309083_001397",
+      "fixed_date": "2022-11-17"
     }
   ]
 }

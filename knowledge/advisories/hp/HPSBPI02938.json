@@ -19,87 +19,108 @@
   "products": [
     {
       "product": "HP Color LaserJet CM1312nfi MFP",
-      "fixed": "20130920"
+      "fixed": "20130920",
+      "fixed_date": "2013-09-20"
     },
     {
       "product": "HP Color LaserJet CM2320nf MFP",
-      "fixed": "20130920"
+      "fixed": "20130920",
+      "fixed_date": "2013-09-20"
     },
     {
       "product": "HP Color LaserJet CP1518ni",
-      "fixed": "20130923"
+      "fixed": "20130923",
+      "fixed_date": "2013-09-23"
     },
     {
       "product": "HP Color LaserJet CP2025dn",
-      "fixed": "20130923"
+      "fixed": "20130923",
+      "fixed_date": "2013-09-23"
     },
     {
       "product": "HP Color LaserJet CP2025n",
-      "fixed": "20130923"
+      "fixed": "20130923",
+      "fixed_date": "2013-09-23"
     },
     {
       "product": "HP Color LaserJet CP5225dn",
-      "fixed": "20130816"
+      "fixed": "20130816",
+      "fixed_date": "2013-08-16"
     },
     {
       "product": "HP Color LaserJet CP5225n",
-      "fixed": "20130816"
+      "fixed": "20130816",
+      "fixed_date": "2013-08-16"
     },
     {
       "product": "HP LaserJet 100 colorMFP M175nw",
-      "fixed": "20131028"
+      "fixed": "20131028",
+      "fixed_date": "2013-10-28"
     },
     {
       "product": "HP LaserJet 400 color M451dn",
-      "fixed": "20130815"
+      "fixed": "20130815",
+      "fixed_date": "2013-08-15"
     },
     {
       "product": "HP LaserJet 400 color M451dw",
-      "fixed": "20130815"
+      "fixed": "20130815",
+      "fixed_date": "2013-08-15"
     },
     {
       "product": "HP LaserJet 400 color M451nw",
-      "fixed": "20130815"
+      "fixed": "20130815",
+      "fixed_date": "2013-08-15"
     },
     {
       "product": "HP LaserJet 400 colorMFP M475dn",
-      "fixed": "20131028"
+      "fixed": "20131028",
+      "fixed_date": "2013-10-28"
     },
     {
       "product": "HP LaserJet 400 colorMFP M475dw",
-      "fixed": "20131028"
+      "fixed": "20131028",
+      "fixed_date": "2013-10-28"
     },
     {
       "product": "HP LaserJet CM1415fnw",
-      "fixed": "20131028"
+      "fixed": "20131028",
+      "fixed_date": "2013-10-28"
     },
     {
       "product": "HP LaserJet CP1025nw",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     },
     {
       "product": "HP LaserJet CP1525nw",
-      "fixed": "20131028"
+      "fixed": "20131028",
+      "fixed_date": "2013-10-28"
     },
     {
       "product": "HP LaserJet M1536dnf MFP",
-      "fixed": "20130815"
+      "fixed": "20130815",
+      "fixed_date": "2013-08-15"
     },
     {
       "product": "HP LaserJet Professional M1212nf MFP",
-      "fixed": "20130912"
+      "fixed": "20130912",
+      "fixed_date": "2013-09-12"
     },
     {
       "product": "HP LaserJet Professional M1217nfw MFP",
-      "fixed": "20130912"
+      "fixed": "20130912",
+      "fixed_date": "2013-09-12"
     },
     {
       "product": "HP LaserJet Professional P 1102w",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     },
     {
       "product": "HP LaserJet Professional P1606dn",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     }
   ]
 }

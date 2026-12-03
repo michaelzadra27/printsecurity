@@ -19,15 +19,18 @@
   "products": [
     {
       "product": "HP Color LaserJet MFP M476dn",
-      "fixed": "20140410"
+      "fixed": "20140410",
+      "fixed_date": "2014-04-10"
     },
     {
       "product": "HP Color LaserJet MFP M476dw",
-      "fixed": "20140410"
+      "fixed": "20140410",
+      "fixed_date": "2014-04-10"
     },
     {
       "product": "HP LaserJet Pro MFP M521dn",
-      "fixed": "20140411"
+      "fixed": "20140411",
+      "fixed_date": "2014-04-11"
     }
   ]
 }

@@ -19,7 +19,8 @@
   "products": [
     {
       "product": "HP Officejet Pro 8610",
-      "fixed": "FDP1CN1416AR"
+      "fixed": "FDP1CN1416AR",
+      "fixed_date": "2014-04-17"
     }
   ]
 }

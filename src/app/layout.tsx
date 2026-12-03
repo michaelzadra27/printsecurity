@@ -17,9 +17,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/" className="brand">
               Print Security
             </Link>
-            <span className="btn-o" title="Customer assessments: coming soon" style={{ cursor: "default", color: "var(--ink-3)" }}>
-              Sign in
-            </span>
+            <Link href="/report" className="btn-o">
+              Customer report
+            </Link>
             <NavClient />
           </div>
         </header>

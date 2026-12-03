@@ -19,11 +19,13 @@
   "products": [
     {
       "product": "HP DesignJet T830 24-in MFP",
-      "fixed": "candela_dist_pr2_001.2419B"
+      "fixed": "candela_dist_pr2_001.2419B",
+      "fixed_date": "2024-05-06"
     },
     {
       "product": "HP DesignJet T830 MFP",
-      "fixed": "candela_dist_pr2_001.2419B"
+      "fixed": "candela_dist_pr2_001.2419B",
+      "fixed_date": "2024-05-06"
     }
   ]
 }

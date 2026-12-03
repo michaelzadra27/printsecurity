@@ -19,23 +19,28 @@
   "products": [
     {
       "product": "HP LaserJet CP1025nw",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     },
     {
       "product": "HP LaserJet Professional M1212nf MFP",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     },
     {
       "product": "HP LaserJet Professional M1217nfw MFP",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     },
     {
       "product": "HP LaserJet Professional P 1102w",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     },
     {
       "product": "HP LaserJet Professional P1606dn",
-      "fixed": "20130703"
+      "fixed": "20130703",
+      "fixed_date": "2013-07-03"
     }
   ]
 }

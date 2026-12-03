@@ -19,23 +19,28 @@
   "products": [
     {
       "product": "HP Designjet T1500 PostScript",
-      "fixed": "MRY_04_05_00.5"
+      "fixed": "MRY_04_05_00.5",
+      "fixed_date": "2017-08-02"
     },
     {
       "product": "HP DesignJet T2530 PostScript",
-      "fixed": "MRY_04_05_00.5"
+      "fixed": "MRY_04_05_00.5",
+      "fixed_date": "2017-08-02"
     },
     {
       "product": "HP Designjet T790 44in",
-      "fixed": "IG_11_00_00.10"
+      "fixed": "IG_11_00_00.10",
+      "fixed_date": "2017-01-01"
     },
     {
       "product": "HP Designjet T920 PostScript",
-      "fixed": "MRY_04_05_00.5"
+      "fixed": "MRY_04_05_00.5",
+      "fixed_date": "2017-08-02"
     },
     {
       "product": "HP DesignJet T930 PostScript",
-      "fixed": "MRY_04_05_00.5"
+      "fixed": "MRY_04_05_00.5",
+      "fixed_date": "2017-08-02"
     }
   ]
 }

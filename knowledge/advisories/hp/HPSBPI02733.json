@@ -19,7 +19,8 @@
   "products": [
     {
       "product": "HP LaserJet P3010 Series",
-      "fixed": "07.080.3"
+      "fixed": "07.080.3",
+      "fixed_date": "2010-10-25"
     }
   ]
 }

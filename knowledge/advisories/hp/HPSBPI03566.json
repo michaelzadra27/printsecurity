@@ -19,239 +19,298 @@
   "products": [
     {
       "product": "ENVY 4500 series",
-      "fixed": "MKM1FN2025AR or MYM1FN2025AR"
+      "fixed": "MKM1FN2025AR or MYM1FN2025AR",
+      "fixed_date": "2020-07-20"
     },
     {
       "product": "HP Color LaserJet M254dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet M452dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet M452nw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP COLOR LASERJET M452NW",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet MFP M180nw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet MFP M277dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet MFP M281fdw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet MFP M477fdn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet MFP M477fdw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet MFP M477fnw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Color LaserJet Pro M252dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP Designjet T120",
-      "fixed": "APP2CN1911BR or AXP2CN1907AR"
+      "fixed": "APP2CN1911BR or AXP2CN1907AR",
+      "fixed_date": "2019-04-01"
     },
     {
       "product": "HP Designjet T520 24in",
-      "fixed": "APP2CN1911BR or AXP2CN1907AR"
+      "fixed": "APP2CN1911BR or AXP2CN1907AR",
+      "fixed_date": "2019-04-01"
     },
     {
       "product": "HP Designjet T520 36in",
-      "fixed": "APP2CN1911BR or AXP2CN1907AR"
+      "fixed": "APP2CN1911BR or AXP2CN1907AR",
+      "fixed_date": "2019-04-01"
     },
     {
       "product": "HP DesignJet T830 24-in MFP",
-      "fixed": "CANDELPR2N001.1913C.00"
+      "fixed": "CANDELPR2N001.1913C.00",
+      "fixed_date": "2019-05-02"
     },
     {
       "product": "HP LaserJet 400 M401dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet 400 M401dne",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LASERJET 400 M401DNE",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet 400 M401dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet 400 M401n",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LASERJET 400 M401N",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet 400 MFP M425dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet 500 colorMFP M570dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet M102w",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet M203dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet M402dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LASERJET M402DN",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet M402dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet M402n",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LASERJET M402N",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet MFP M130fn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet MFP M130fw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet MFP M227fdn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LASERJET MFP M227FDN",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet MFP M227fdw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet MFP M426fdn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet MFP M426fdw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet Pro M201dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LASERJET PRO M201DW",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet Pro M501dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet Pro MFP M225dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet Pro MFP M225dw",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP LaserJet Pro MFP M521dn",
-      "fixed": "20170901"
+      "fixed": "20170901",
+      "fixed_date": "2017-09-01"
     },
     {
       "product": "HP OfficeJet Pro 8210",
-      "fixed": "TESPDLPP1N001.1803A.00"
+      "fixed": "TESPDLPP1N001.1803A.00",
+      "fixed_date": "2018-02-19"
     },
     {
       "product": "HP OFFICEJET PRO 8210",
-      "fixed": "TESPDLPP1N001.1803A.00"
+      "fixed": "TESPDLPP1N001.1803A.00",
+      "fixed_date": "2018-02-19"
     },
     {
       "product": "HP Officejet Pro 8610",
-      "fixed": "FDP1CN1733AR"
+      "fixed": "FDP1CN1733AR",
+      "fixed_date": "2017-01-01"
     },
     {
       "product": "HP Officejet Pro 8620",
-      "fixed": "FDP1CN1733AR"
+      "fixed": "FDP1CN1733AR",
+      "fixed_date": "2017-01-01"
     },
     {
       "product": "HP Officejet Pro 8630",
-      "fixed": "FDP1CN1733AR"
+      "fixed": "FDP1CN1733AR",
+      "fixed_date": "2017-01-01"
     },
     {
       "product": "HP OfficeJet Pro 8710",
-      "fixed": "WBP1CN1803AR"
+      "fixed": "WBP1CN1803AR",
+      "fixed_date": "2018-01-15"
     },
     {
       "product": "HP OfficeJet Pro 8720",
-      "fixed": "WMP1CN1803AR"
+      "fixed": "WMP1CN1803AR",
+      "fixed_date": "2018-02-19"
     },
     {
       "product": "HP OfficeJet Pro 8740",
-      "fixed": "WEBPDLPP1N001.1803A.00"
+      "fixed": "WEBPDLPP1N001.1803A.00",
+      "fixed_date": "2018-02-19"
     },
     {
       "product": "HP Officejet Pro X476dw MFP",
-      "fixed": "LWP1CN1819AR"
+      "fixed": "LWP1CN1819AR",
+      "fixed_date": "2018-06-05"
     },
     {
       "product": "HP Officejet Pro X551dw Printer",
-      "fixed": "BZP1CN1819AR"
+      "fixed": "BZP1CN1819AR",
+      "fixed_date": "2018-06-05"
     },
     {
       "product": "HP Officejet Pro X576dw MFP",
-      "fixed": "LZP1CN1819AR"
+      "fixed": "LZP1CN1819AR",
+      "fixed_date": "2018-06-05"
     },
     {
       "product": "HP PageWide P55250",
-      "fixed": "ICHDWOPP1N001.1743A.00"
+      "fixed": "ICHDWOPP1N001.1743A.00",
+      "fixed_date": "2017-04-01"
     },
     {
       "product": "HP PageWide Pro 477dn MFP",
-      "fixed": "MAVEDNPP1N001.1743A.00"
+      "fixed": "MAVEDNPP1N001.1743A.00",
+      "fixed_date": "2017-10-01"
     },
     {
       "product": "HP PageWide Pro 477dw MFP",
-      "fixed": "MAVEDWPP1N001.1743A.00"
+      "fixed": "MAVEDWPP1N001.1743A.00",
+      "fixed_date": "2017-10-23"
     },
     {
       "product": "HP PageWide Pro 577 MFP",
-      "fixed": "MAHDWOMP2S001.1743A.00 or MAHDWOPP1N001.1743A.00"
+      "fixed": "MAHDWOMP2S001.1743A.00 or MAHDWOPP1N001.1743A.00",
+      "fixed_date": "2017-10-23"
     }
   ]
 }

@@ -19,11 +19,13 @@
   "products": [
     {
       "product": "HP OfficeJet Pro 8720",
-      "fixed": "WMP1CN2337AR"
+      "fixed": "WMP1CN2337AR",
+      "fixed_date": "2023-09-11"
     },
     {
       "product": "HP OfficeJet Pro 8740",
-      "fixed": "WEBPDLMP2A001.2337A.00"
+      "fixed": "WEBPDLMP2A001.2337A.00",
+      "fixed_date": "2023-09-11"
     }
   ]
 }

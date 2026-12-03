@@ -22,17 +22,21 @@ const ymd = (v: unknown) => {
   return m ? `${m[1]}-${m[2]}-${m[3]}` : null;
 };
 
-interface Doc { url: string | null; cvss: number | null; firstFix: string | null; models: Map<string, Map<string, number>> }
+interface Doc { url: string | null; cvss: number | null; firstFix: string | null; models: Map<string, Map<string, number>>; fixDates: Map<string, string> }
 const docs = new Map<string, Doc>();
 for (const r of rows) {
   if (!r.security_doc || !r.prod_model) continue;
   const id = bulletinId(r.security_doc);
-  const d = docs.get(id) ?? { url: r.security_doc_url ?? null, cvss: r.cvss_base_score ?? null, firstFix: null, models: new Map() };
+  const d = docs.get(id) ?? { url: r.security_doc_url ?? null, cvss: r.cvss_base_score ?? null, firstFix: null, models: new Map(), fixDates: new Map() };
   const fixDate = ymd(r.resolved_fw_ver_date);
   if (fixDate && (!d.firstFix || fixDate < d.firstFix)) d.firstFix = fixDate;
   const model = String(r.prod_model).trim();
   const fw = d.models.get(model) ?? new Map<string, number>();
-  if (r.resolved_fw_ver) fw.set(r.resolved_fw_ver, (fw.get(r.resolved_fw_ver) ?? 0) + 1);
+  if (r.resolved_fw_ver) {
+    fw.set(r.resolved_fw_ver, (fw.get(r.resolved_fw_ver) ?? 0) + 1);
+    const prev = d.fixDates.get(r.resolved_fw_ver);
+    if (fixDate && (!prev || fixDate < prev)) d.fixDates.set(r.resolved_fw_ver, fixDate);
+  }
   d.models.set(model, fw);
   docs.set(id, d);
 }
@@ -47,7 +51,9 @@ for (const [id, d] of [...docs].sort()) {
     .map(([product, fw]) => {
       // Most common fix first; several when the model has more than one firmware branch.
       const fixes = [...fw].sort((a, b) => b[1] - a[1]).map(([v]) => v).slice(0, 3);
-      return { product, fixed: fixes.join(" or ") || undefined };
+      // Conservative: firmware counts as fixed only when dated on/after the latest of the listed fixes.
+      const dates = fixes.map((v) => d.fixDates.get(v)).filter((x): x is string => !!x).sort();
+      return { product, fixed: fixes.join(" or ") || undefined, fixed_date: dates.at(-1) };
     });
   pairs += products.length;
   writeFileSync(

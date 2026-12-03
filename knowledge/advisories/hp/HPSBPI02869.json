@@ -19,95 +19,118 @@
   "products": [
     {
       "product": "HP Color LaserJet 3800",
-      "fixed": "46.070.1"
+      "fixed": "46.070.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "HP Color LaserJet 4700",
-      "fixed": "46.220.1"
+      "fixed": "46.220.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "hp color LaserJet 5550",
-      "fixed": "07.220.1"
+      "fixed": "07.220.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "HP Color LaserJet CP3525",
-      "fixed": "06.171.2"
+      "fixed": "06.171.2",
+      "fixed_date": "2013-11-15"
     },
     {
       "product": "HP Color LaserJet CP4005",
-      "fixed": "46.220.1"
+      "fixed": "46.220.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "HP Color LaserJet CP4020 Series",
-      "fixed": "07.151.3"
+      "fixed": "07.151.3",
+      "fixed_date": "2013-11-15"
     },
     {
       "product": "HP Color LaserJet CP4520 Series",
-      "fixed": "07.151.3"
+      "fixed": "07.151.3",
+      "fixed_date": "2013-11-15"
     },
     {
       "product": "HP Color LaserJet CP6015",
-      "fixed": "04.191.2"
+      "fixed": "04.191.2",
+      "fixed_date": "2013-11-15"
     },
     {
       "product": "hp LaserJet 4240",
-      "fixed": "08.240.1"
+      "fixed": "08.240.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "hp LaserJet 4250",
-      "fixed": "08.240.1"
+      "fixed": "08.240.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "hp LaserJet 4345 mfp",
-      "fixed": "09.290.1"
+      "fixed": "09.290.1",
+      "fixed_date": "2013-10-17"
     },
     {
       "product": "hp LaserJet 4350",
-      "fixed": "08.240.1"
+      "fixed": "08.240.1",
+      "fixed_date": "2013-10-18"
     },
     {
       "product": "HP LaserJet 5200",
-      "fixed": "08.220.8"
+      "fixed": "08.220.8",
+      "fixed_date": "2013-10-02"
     },
     {
       "product": "hp LaserJet 9040",
-      "fixed": "08.240.2 or 08.280.1"
+      "fixed": "08.240.2 or 08.280.1",
+      "fixed_date": "2015-06-11"
     },
     {
       "product": "hp LaserJet 9050",
-      "fixed": "08.240.2 or 08.280.1"
+      "fixed": "08.240.2 or 08.280.1",
+      "fixed_date": "2015-06-11"
     },
     {
       "product": "HP LaserJet M3027 MFP",
-      "fixed": "48.292.8"
+      "fixed": "48.292.8",
+      "fixed_date": "2013-11-18"
     },
     {
       "product": "HP LaserJet M3035 MFP",
-      "fixed": "48.292.8"
+      "fixed": "48.292.8",
+      "fixed_date": "2013-11-18"
     },
     {
       "product": "HP LaserJet M4345 MFP",
-      "fixed": "48.292.8"
+      "fixed": "48.292.8",
+      "fixed_date": "2013-11-18"
     },
     {
       "product": "HP LaserJet P3005",
-      "fixed": "02.180.1"
+      "fixed": "02.180.1",
+      "fixed_date": "2013-10-17"
     },
     {
       "product": "HP LaserJet P3010 Series",
-      "fixed": "07.171.2"
+      "fixed": "07.171.2",
+      "fixed_date": "2013-11-15"
     },
     {
       "product": "HP LaserJet P4014",
-      "fixed": "04.201.2"
+      "fixed": "04.201.2",
+      "fixed_date": "2012-09-06"
     },
     {
       "product": "HP LaserJet P4015",
-      "fixed": "04.201.2"
+      "fixed": "04.201.2",
+      "fixed_date": "2012-09-06"
     },
     {
       "product": "HP LaserJet P4515",
-      "fixed": "04.201.2"
+      "fixed": "04.201.2",
+      "fixed_date": "2012-09-06"
     }
   ]
 }

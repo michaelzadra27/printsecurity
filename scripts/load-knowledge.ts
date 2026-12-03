@@ -16,7 +16,7 @@ interface AdvisoryFile {
   cves?: string[];
   reviewed: { by: string; at: string } | null;
   extracted?: { by: "llm" | "human" | "report"; model?: string; at: string; source?: string };
-  products: { product: string; model_key?: string; affected?: string; fixed?: string }[];
+  products: { product: string; model_key?: string; affected?: string; fixed?: string; fixed_date?: string }[];
 }
 
 interface LifecycleRow {
@@ -81,6 +81,12 @@ async function main() {
           ).id;
     const provenance = a.extracted?.by === "human" ? "human" : a.extracted?.by === "report" ? "parser" : "llm";
     const reviewedAt = a.reviewed.at;
+    // Keep matches already made for the same product text, so a reload doesn't send everything back through mapping.
+    const { data: prior } = await store.db
+      .from("sec_advisory_products")
+      .select("product_text, model_key, status, match_method, match_confidence, reviewed_at")
+      .eq("advisory_id", id);
+    const kept = new Map((prior ?? []).filter((r) => r.match_method).map((r) => [r.product_text, r]));
     const rows = a.products.map((p) => ({
       advisory_id: id,
       product_text: p.product,
@@ -88,11 +94,16 @@ async function main() {
       model_key: p.model_key ?? null,
       affected_versions: p.affected ?? null,
       fixed_version: p.fixed ?? null,
+      fixed_date: p.fixed_date ?? null,
       provenance,
       knowledge_file: rel,
       status: p.model_key ? "confirmed" : "pending",
       match_method: p.model_key ? "knowledge" : null,
+      match_confidence: null as number | null,
       reviewed_at: p.model_key ? reviewedAt : null,
+      ...(!p.model_key && kept.has(p.product)
+        ? (({ model_key, status, match_method, match_confidence, reviewed_at }) => ({ model_key, status, match_method, match_confidence, reviewed_at }))(kept.get(p.product)!)
+        : {}),
     }));
     // The reviewed file wins over what a feed guessed for the same product text.
     const { error } = await store.db.from("sec_advisory_products").upsert(rows, { onConflict: "advisory_id,product_text" });

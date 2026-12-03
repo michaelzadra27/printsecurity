@@ -19,99 +19,123 @@
   "products": [
     {
       "product": "ENVY 4500 series",
-      "fixed": "MKM1FN1830AR or MYM1FN1825AR"
+      "fixed": "MKM1FN1830AR or MYM1FN1825AR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP DesignJet T830 24-in MFP",
-      "fixed": "CANDELPR2N001.1829A.00 or candela_dist_pr2_001.1829A"
+      "fixed": "CANDELPR2N001.1829A.00 or candela_dist_pr2_001.1829A",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP OfficeJet Pro 8210",
-      "fixed": "TESPDLPP1N001.1827B.00"
+      "fixed": "TESPDLPP1N001.1827B.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP OFFICEJET PRO 8210",
-      "fixed": "TESPDLPP1N001.1827B.00"
+      "fixed": "TESPDLPP1N001.1827B.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP Officejet Pro 8610",
-      "fixed": "FDP1CN1828AR"
+      "fixed": "FDP1CN1828AR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP Officejet Pro 8620",
-      "fixed": "FDP1CN1828AR"
+      "fixed": "FDP1CN1828AR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP Officejet Pro 8630",
-      "fixed": "FDP1CN1828AR"
+      "fixed": "FDP1CN1828AR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP OfficeJet Pro 8710",
-      "fixed": "WBP1CN1828AR or WBP2CN1828AR"
+      "fixed": "WBP1CN1828AR or WBP2CN1828AR",
+      "fixed_date": "2018-08-03"
     },
     {
       "product": "HP OfficeJet Pro 8720",
-      "fixed": "WMP1CN1828AR"
+      "fixed": "WMP1CN1828AR",
+      "fixed_date": "2018-08-03"
     },
     {
       "product": "HP OfficeJet Pro 8740",
-      "fixed": "WEBPDLPP1N001.1827B.00"
+      "fixed": "WEBPDLPP1N001.1827B.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP Officejet Pro X451dn Printer",
-      "fixed": "BNP1CN1829BR"
+      "fixed": "BNP1CN1829BR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP Officejet Pro X476dw MFP",
-      "fixed": "LWP1CN1829BR"
+      "fixed": "LWP1CN1829BR",
+      "fixed_date": "2018-07-16"
     },
     {
       "product": "HP Officejet Pro X551dw Printer",
-      "fixed": "BZP1CN1829BR"
+      "fixed": "BZP1CN1829BR",
+      "fixed_date": "2018-07-20"
     },
     {
       "product": "HP Officejet Pro X576dw MFP",
-      "fixed": "LZP1CN1829BR"
+      "fixed": "LZP1CN1829BR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP PageWide 377dw MFP",
-      "fixed": "MAVEDWPP1N001.1829A.00"
+      "fixed": "MAVEDWPP1N001.1829A.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP PageWide P55250",
-      "fixed": "ICHDWOPP1N001.1829A.00"
+      "fixed": "ICHDWOPP1N001.1829A.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP PageWide Pro 477dn MFP",
-      "fixed": "MAVEDNPP1N001.1829A.00"
+      "fixed": "MAVEDNPP1N001.1829A.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP PageWide Pro 477dw MFP",
-      "fixed": "MAVEDWPP1N001.1829A.00"
+      "fixed": "MAVEDWPP1N001.1829A.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP PageWide Pro 577 MFP",
-      "fixed": "MAHDWOPP1N001.1829A.00"
+      "fixed": "MAHDWOPP1N001.1829A.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "HP PageWide Pro 750dw",
-      "fixed": "LIMOFWPP1N005.1828A.00"
+      "fixed": "LIMOFWPP1N005.1828A.00",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "OfficeJet Pro 6978 All-in-One",
-      "fixed": "MCP1CN1828AR or MCP2CN1828AR"
+      "fixed": "MCP1CN1828AR or MCP2CN1828AR",
+      "fixed_date": "2018-07-31"
     },
     {
       "product": "Officejet Pro 8600 N911a",
-      "fixed": "CLP1CN1829AR"
+      "fixed": "CLP1CN1829AR",
+      "fixed_date": "2018-07-16"
     },
     {
       "product": "Officejet Pro 8600 N911g",
-      "fixed": "CLP1CN1829AR"
+      "fixed": "CLP1CN1829AR",
+      "fixed_date": "2018-07-16"
     },
     {
       "product": "Officejet Pro 8600 N911n",
-      "fixed": "CLP1CN1829AR"
+      "fixed": "CLP1CN1829AR",
+      "fixed_date": "2018-07-16"
     }
   ]
 }

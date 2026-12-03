@@ -19,11 +19,13 @@
   "products": [
     {
       "product": "HP OfficeJet Pro 9010 series",
-      "fixed": "MANHTNPP1N002.2349A.00"
+      "fixed": "MANHTNPP1N002.2349A.00",
+      "fixed_date": "2024-03-08"
     },
     {
       "product": "HP OfficeJet Pro 9020 series",
-      "fixed": "MANHHIPP1N002.2349A.00"
+      "fixed": "MANHHIPP1N002.2349A.00",
+      "fixed_date": "2024-03-08"
     }
   ]
 }

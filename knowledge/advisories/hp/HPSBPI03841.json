@@ -19,123 +19,153 @@
   "products": [
     {
       "product": "HP Color LaserJet Pro M454dn",
-      "fixed": "SHMNT2XXXN002.2310A.00"
+      "fixed": "SHMNT2XXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP COLOR LASERJET PRO M454DN",
-      "fixed": "SHMNT2XXXN002.2310A.00"
+      "fixed": "SHMNT2XXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP Color LaserJet Pro M454dw",
-      "fixed": "SHMNTOXXXN002.2310A.00"
+      "fixed": "SHMNTOXXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP COLOR LASERJET PRO M454DW",
-      "fixed": "SHMNTOXXXN002.2310A.00"
+      "fixed": "SHMNTOXXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP Color LaserJet Pro MFP M479dw",
-      "fixed": "CLRWTRXXXN002.2310A.00"
+      "fixed": "CLRWTRXXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP Color LaserJet Pro MFP M479fdn",
-      "fixed": "CLRWTRXXXN002.2310A.00"
+      "fixed": "CLRWTRXXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP Color LaserJet Pro MFP M479fdw",
-      "fixed": "CLRWTRXXXN002.2310A.00"
+      "fixed": "CLRWTRXXXN002.2310A.00",
+      "fixed_date": "2023-03-21"
     },
     {
       "product": "HP LaserJet Pro 3001dw",
-      "fixed": "STORMXXXXN002.2314A.00"
+      "fixed": "STORMXXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LASERJET PRO 3001DW",
-      "fixed": "STORMXXXXN002.2314A.00"
+      "fixed": "STORMXXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LaserJet Pro 4001dn",
-      "fixed": "YOSHINXXXN002.2314A.00"
+      "fixed": "YOSHINXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LaserJet Pro 4001dw",
-      "fixed": "YOSHINXXXN002.2314A.00"
+      "fixed": "YOSHINXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LASERJET PRO 4001DW",
-      "fixed": "YOSHINXXXN002.2314A.00"
+      "fixed": "YOSHINXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LaserJet Pro 4001n",
-      "fixed": "YOSHINXXXN002.2314A.00"
+      "fixed": "YOSHINXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LASERJET PRO 4001N",
-      "fixed": "YOSHINXXXN002.2314A.00"
+      "fixed": "YOSHINXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LaserJet Pro M404",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LaserJet Pro M404dn",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LASERJET PRO M404DN",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LaserJet Pro M404dw",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LASERJET PRO M404DW",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LaserJet Pro M404n",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LASERJET PRO M404N",
-      "fixed": "MOGAMIXXXN002.2310A.00"
+      "fixed": "MOGAMIXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LaserJet Pro MFP 3101fdw",
-      "fixed": "HULKXXXXXN002.2314A.00"
+      "fixed": "HULKXXXXXN002.2314A.00",
+      "fixed_date": "2023-04-27"
     },
     {
       "product": "HP LaserJet Pro MFP 4101fdn",
-      "fixed": "LOCHSAXXXN002.2314A.00"
+      "fixed": "LOCHSAXXXN002.2314A.00",
+      "fixed_date": "2023-04-03"
     },
     {
       "product": "HP LaserJet Pro MFP 4101fdw",
-      "fixed": "LOCHSAXXXN002.2314A.00"
+      "fixed": "LOCHSAXXXN002.2314A.00",
+      "fixed_date": "2023-04-03"
     },
     {
       "product": "HP LaserJet Pro MFP M428fdn",
-      "fixed": "TETONXXXXN002.2310A.00"
+      "fixed": "TETONXXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LASERJET PRO MFP M428FDN",
-      "fixed": "TETONXXXXN002.2310A.00"
+      "fixed": "TETONXXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP LaserJet Pro MFP M428fdw",
-      "fixed": "TETONXXXXN002.2310A.00"
+      "fixed": "TETONXXXXN002.2310A.00",
+      "fixed_date": "2023-03-07"
     },
     {
       "product": "HP PageWide MFP P57750",
-      "fixed": "MAHDWOPP1N901.2313A.00"
+      "fixed": "MAHDWOPP1N901.2313A.00",
+      "fixed_date": "2023-03-20"
     },
     {
       "product": "HP PageWide P55250",
-      "fixed": "ICHDWOPP1N001.2313A.00"
+      "fixed": "ICHDWOPP1N001.2313A.00",
+      "fixed_date": "2023-05-09"
     },
     {
       "product": "HP PageWide Pro 577 MFP",
-      "fixed": "MAHDWOPP1N901.2313A.00"
+      "fixed": "MAHDWOPP1N901.2313A.00",
+      "fixed_date": "2023-03-20"
     }
   ]
 }

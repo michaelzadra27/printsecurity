@@ -19,35 +19,43 @@
   "products": [
     {
       "product": "HP Color LaserJet CP3525",
-      "fixed": "06.140.3"
+      "fixed": "06.140.3",
+      "fixed_date": "2012-07-18"
     },
     {
       "product": "HP Color LaserJet CP4020 Series",
-      "fixed": "07.120.6"
+      "fixed": "07.120.6",
+      "fixed_date": "2012-08-21"
     },
     {
       "product": "HP Color LaserJet CP4520 Series",
-      "fixed": "07.120.6"
+      "fixed": "07.120.6",
+      "fixed_date": "2012-08-21"
     },
     {
       "product": "HP Color LaserJet CP6015",
-      "fixed": "04.160.3"
+      "fixed": "04.160.3",
+      "fixed_date": "2012-07-18"
     },
     {
       "product": "HP LaserJet P3010 Series",
-      "fixed": "07.140.3"
+      "fixed": "07.140.3",
+      "fixed_date": "2012-07-18"
     },
     {
       "product": "HP LaserJet P4014",
-      "fixed": "04.170.3"
+      "fixed": "04.170.3",
+      "fixed_date": "2012-07-18"
     },
     {
       "product": "HP LaserJet P4015",
-      "fixed": "04.170.3"
+      "fixed": "04.170.3",
+      "fixed_date": "2012-07-18"
     },
     {
       "product": "HP LaserJet P4515",
-      "fixed": "04.170.3"
+      "fixed": "04.170.3",
+      "fixed_date": "2012-07-18"
     }
   ]
 }

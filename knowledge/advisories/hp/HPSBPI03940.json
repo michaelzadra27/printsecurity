@@ -19,15 +19,18 @@
   "products": [
     {
       "product": "HP LaserJet Pro MFP M125nw",
-      "fixed": "20230330"
+      "fixed": "20230330",
+      "fixed_date": "2023-03-30"
     },
     {
       "product": "HP LaserJet Pro MFP M127fn",
-      "fixed": "20230330"
+      "fixed": "20230330",
+      "fixed_date": "2023-03-30"
     },
     {
       "product": "HP LaserJet Pro MFP M127fw",
-      "fixed": "20230330"
+      "fixed": "20230330",
+      "fixed_date": "2023-03-30"
     }
   ]
 }
