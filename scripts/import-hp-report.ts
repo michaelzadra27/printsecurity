@@ -1,4 +1,4 @@
-// HP Security report (Vulnerabilities sheet) → knowledge/advisories/hp/<bulletin>.json
+﻿// HP Security report (Vulnerabilities sheet) â†’ knowledge/advisories/hp/<bulletin>.json
 // Keeps model-level facts only: bulletin, link, CVSS, affected model, fixed firmware.
 // Never reads or writes device rows (serials, IPs, locations, device firmware, counts).
 //   npx tsx scripts/import-hp-report.ts "<path to HP Security report.xlsx>"
@@ -15,8 +15,8 @@ if (!sheet) throw new Error("No Vulnerabilities sheet");
 type Row = { prod_model?: string; security_doc?: string; security_doc_url?: string; cvss_base_score?: number; resolved_fw_ver?: string; resolved_fw_ver_date?: string | number };
 const rows = XLSX.utils.sheet_to_json<Row>(sheet, { defval: null });
 
-/** HPSBPI03810_9 → HPSBPI03810; HPBSPI03596 (typo in the report) → HPSBPI03596. */
-const bulletinId = (s: string) => s.trim().toUpperCase().replace(/^HPBS/, "HPSB").replace(/_\d+$/, "");
+/** HPSBPI03810_9 â†’ HPSBPI03810; HPBSPI03596 (typo in the report) â†’ HPSBPI03596. */
+const bulletinId = (s: string) => s.trim().toUpperCase().replace(/^HPBS/, "HPSB").replace(/_[\d.]+$/, "");
 const ymd = (v: unknown) => {
   const m = String(v ?? "").match(/^(\d{4})(\d{2})(\d{2})$/);
   return m ? `${m[1]}-${m[2]}-${m[3]}` : null;
@@ -71,4 +71,4 @@ for (const [id, d] of [...docs].sort()) {
     ) + "\n",
   );
 }
-console.log(`${docs.size} bulletins, ${pairs} model links → knowledge/advisories/hp/`);
+console.log(`${docs.size} bulletins, ${pairs} model links â†’ knowledge/advisories/hp/`);
