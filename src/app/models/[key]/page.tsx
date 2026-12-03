@@ -35,7 +35,7 @@ export default async function ModelPage({ params }: Props) {
           </div>
           <h1>{displayName(m)}</h1>
           <p className="sub">
-            {[m.manufacturer, cap(m.color_capability), m.device_class ?? m.device_type, m.speed_ppm ? `${m.speed_ppm} ppm` : null, m.max_paper_size]
+            {[m.manufacturer, m.color_capability ? cap(m.color_capability) : null, m.device_class ?? m.device_type, m.speed_ppm ? `${m.speed_ppm} ppm` : null, m.max_paper_size]
               .filter(Boolean)
               .join(" · ")}
           </p>
@@ -49,8 +49,8 @@ export default async function ModelPage({ params }: Props) {
             </div>
             <div className="scorecard">
               <div style={{ textAlign: "center" }}>
-                <Grade g={s.grade} lg />
-                <div className="mono" style={{ marginTop: 8, color: "var(--ink-2)" }}>{s.score} / 100</div>
+                <Grade g={s.rated ? s.grade : null} lg />
+                <div className="mono" style={{ marginTop: 8, color: "var(--ink-2)" }}>{s.rated ? `${s.score} / 100` : "Not rated"}</div>
               </div>
               <div className="pillars">
                 <div className="pillar">
@@ -152,7 +152,12 @@ export default async function ModelPage({ params }: Props) {
                 <div key={`${l.kind}${l.date}`} style={{ display: "contents" }}>
                   <dt>{cap(l.kind)}</dt>
                   <dd>
-                    {fmtDate(l.date)} {l.source_url && <a href={l.source_url} target="_blank" rel="noreferrer">source</a>}
+                    {fmtDate(l.date)}{" "}
+                    {l.source_url?.startsWith("http") ? (
+                      <a href={l.source_url} target="_blank" rel="noreferrer">source</a>
+                    ) : l.provenance === "udca" ? (
+                      <span style={{ color: "var(--ink-3)" }}>(UDCA)</span>
+                    ) : null}
                   </dd>
                 </div>
               ))}

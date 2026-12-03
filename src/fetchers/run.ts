@@ -1,6 +1,7 @@
 // Runs every feed in order, logging each to sec_fetch_runs. Vendor feeds go first so CVE records can
 // attach their product lists to an existing vendor advisory instead of creating a CVE-only one.
 import { adminDb } from "@/lib/supabase";
+import { modelmasterLifecycle } from "./lifecycle";
 import { mapProducts } from "./mapping";
 import { cveDetails, rollupSeverity, cveList, epss, hpBulletins, jvn, kev, ricohRss, xeroxBulletins, type RunCounts, type RunOptions } from "./sources";
 import { Store } from "./store";
@@ -18,6 +19,7 @@ export const STEPS: Step[] = [
   { source: "cisa-kev", label: "CISA KEV", run: (s) => kev(s) },
   { source: "first-epss", label: "FIRST EPSS", run: (s) => epss(s) },
   { source: "model-mapping", label: "Map products to models", run: (s) => mapProducts(s) },
+  { source: "modelmaster-lifecycle", label: "Lifecycle dates from ModelMaster", run: (s) => modelmasterLifecycle(s) },
 ];
 
 export interface StepResult extends Partial<RunCounts> {
@@ -39,7 +41,7 @@ export async function runAll(o: RunOptions & { only?: string[] } = {}): Promise<
       await store.finishRun(runId, step.source, { status: "ok", seen: r.seen, added: r.added, updated: r.updated, note: r.note });
       out.push({ label: step.label, status: "ok", ...r, ms: Date.now() - t0 });
     } catch (e) {
-      const msg = e instanceof Error ? e.message : String(e);
+      const msg = e instanceof Error ? e.message : typeof e === "object" && e ? ((e as { message?: string }).message ?? JSON.stringify(e)) : String(e);
       await store.finishRun(runId, step.source, { status: "error", seen: 0, added: 0, updated: 0, error: msg });
       out.push({ label: step.label, status: "error", error: msg, ms: Date.now() - t0 });
     }

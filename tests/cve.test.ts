@@ -27,8 +27,8 @@ describe("CVE records", () => {
     expect(p.inScope).toBe(true);
     expect(p.row).toMatchObject({ vendor: "Xerox", cvss: 8.1, severity: "High" });
     expect(p.products).toEqual([
-      { product_text: "VersaLink B405", affected_versions: "< 38.82.53", fixed_version: "38.82.53" },
-      { product_text: "MFC-J1800DW", affected_versions: "≤ 1.13(H)", fixed_version: null },
+      { product_text: "VersaLink B405", product_vendor: "Xerox", affected_versions: "< 38.82.53", fixed_version: "38.82.53" },
+      { product_text: "MFC-J1800DW", product_vendor: "Brother", affected_versions: "≤ 1.13(H)", fixed_version: null },
     ]);
   });
 
@@ -37,6 +37,12 @@ describe("CVE records", () => {
     expect(isPrintProduct("HP Inc.", "HP LaserJet Pro M404")).toBe(true);
     expect(isPrintProduct("Canon Inc.", "EOS R5")).toBe(false);
     expect(isPrintProduct("Lexmark", "anything")).toBe(true);
+    expect(isPrintProduct("Dell", "Alienware Command Center (AWCC)", "Dell Alienware Command Center 6.x")).toBe(false);
+    expect(isPrintProduct("HP Inc.", "OMEN Gaming Hub and HP Command Center")).toBe(false);
+    expect(isPrintProduct("Dell", "RecoverPoint for VMs", "Dell RecoverPoint 5.3.x, 6.0.SP1 contains a flaw")).toBe(false);
+    expect(isPrintProduct("Dell", "Dell Multifunction Printer E525w Driver and Software Suite")).toBe(true);
+    expect(isPrintProduct("Kyocera", "Command Center RX")).toBe(true);
+    expect(isPrintProduct("Ricoh", "IM C3000")).toBe(true);
     expect(parseCveRecord(rec([{ vendor: "Linux", product: "Linux" }]))!.inScope).toBe(false);
   });
 
@@ -60,5 +66,13 @@ describe("auto-match bar", () => {
     expect(decide({ canonical_key: "MM-1", confidence: 0.95, runner_up: 0.93 })).toBe("pending");
     expect(decide({ canonical_key: "MM-1", confidence: 0.8, runner_up: null })).toBe("pending");
     expect(decide({ canonical_key: null, confidence: null, runner_up: null })).toBe("pending");
+  });
+});
+
+describe("model-number matches", () => {
+  it("go live at 0.85 only with a clear winner", () => {
+    expect(decide({ canonical_key: "MM-1", confidence: 0.85, runner_up: null, method: "model-number" })).toBe("auto");
+    expect(decide({ canonical_key: "MM-1", confidence: 0.85, runner_up: 0.8, method: "model-number" })).toBe("pending");
+    expect(decide({ canonical_key: "MM-1", confidence: 0.85, runner_up: null, method: "similar" })).toBe("pending");
   });
 });

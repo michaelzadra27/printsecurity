@@ -31,7 +31,11 @@ export const MAKES: Make[] = [
 
 /** Product words that mean a printer, MFP, or the firmware/software on one. */
 const PRINT_PRODUCT =
-  /\b(print|printer|printers|mfp|mfps|multifunction|multi-function|copier|laserjet|officejet|pagewide|deskjet|designjet|envy|smart tank|neverstop|imagerunner|imageforce|imagepress|imageclass|i-sensys|satera|maxify|pixma|lbp|ir-?adv|bizhub|accurio|taskalfa|ecosys|e-studio|altalink|versalink|workcentre|phaser|colorqube|primelink|freeflow|apeos|docuprint|docucentre|im ?c?\d|mp ?c?\d|sp ?c?\d|aficio|web image monitor|mfc|dcp|hl-|workforce|ecotank|surecolor|zt\d|zd\d|link-?os|command center|embedded web server|ews)\b/i;
+  /\b(print|printer|printers|mfp|mfps|multifunction|multi-function|copier|laserjet|officejet|pagewide|deskjet|designjet|envy|smart tank|neverstop|imagerunner|imageforce|imagepress|imageclass|i-sensys|satera|maxify|pixma|lbp|ir-?adv|bizhub|accurio|taskalfa|ecosys|e-studio|altalink|versalink|workcentre|phaser|colorqube|primelink|freeflow|apeos|docuprint|docucentre|(?:im|mp|sp) ?c?\d{3,}|aficio|web image monitor|mfc|dcp|hl-|workforce|ecotank|surecolor|zt\d|zd\d|link-?os|command center rx|kyocera command center|embedded web server|ews)\b/i;
+
+/** Lines from mixed makes that are never print devices, even when the text mentions printing. */
+const NOT_PRINT =
+  /\b(alienware|awcc|omen|gaming|hp command center|supportassist|dell command|dell update|recoverpoint|avamar|powerpath|powerprotect|poweredge|powerstore|powerscale|powermax|unity xt|isilon|networker|data domain|optiplex|latitude|inspiron|vostro|wyse|bios|thunderbolt|monitor manager|peripheral manager)\b/i;
 
 export function makeOf(vendor: string | undefined | null): Make | undefined {
   const v = (vendor ?? "").trim();
@@ -43,6 +47,7 @@ export function isPrintProduct(vendor: string | undefined, product: string | und
   const make = makeOf(vendor);
   if (!make) return false;
   if (make.printOnly) return true;
+  if (NOT_PRINT.test(product ?? "")) return false;
   return PRINT_PRODUCT.test(`${product ?? ""} ${context}`);
 }
 

@@ -73,6 +73,7 @@ async function main() {
     const rows = a.products.map((p) => ({
       advisory_id: id,
       product_text: p.product,
+      product_vendor: a.vendor,
       model_key: p.model_key ?? null,
       affected_versions: p.affected ?? null,
       fixed_version: p.fixed ?? null,

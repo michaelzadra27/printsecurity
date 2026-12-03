@@ -47,7 +47,7 @@ export function AdvisoryRow({ a, extra }: { a: FeedItem; extra?: React.ReactNode
         <div className="m">
           <span className="vendor">{a.vendor}</span>
           <span className="mono">{a.vendor_id}</span>
-          {a.cves.length > 0 && <span>{a.cves.length === 1 ? a.cves[0] : `${a.cves.length} CVEs`}</span>}
+          {a.cves.length > 0 && !(a.cves.length === 1 && a.cves[0] === a.vendor_id) && <span>{a.cves.length === 1 ? a.cves[0] : `${a.cves.length} CVEs`}</span>}
           {a.models_mapped > 0 && <span>{a.models_mapped} model{a.models_mapped === 1 ? "" : "s"} matched</span>}
           {extra}
         </div>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { displayName, modelsByKeys, mostAffectedModels, searchModels, securityFor, type CatalogModel, type ModelSecurityRow } from "@/lib/data";
 import { scoreModel } from "@/score/model";
 import { fmtDate, Grade, SchemaNote, Severity } from "../ui";
+import { SearchBox } from "./search-box";
 
 export const revalidate = 300;
 export const metadata: Metadata = { title: "Models" };
@@ -34,7 +35,7 @@ function ModelTable({ models, sec }: { models: CatalogModel[]; sec: Map<string, 
           return (
             <tr key={m.canonical_key}>
               <td>
-                <Grade g={sc.grade} />
+                <Grade g={sc.rated ? sc.grade : null} />
               </td>
               <td>
                 <Link href={`/models/${m.canonical_key}`} style={{ fontWeight: 600 }}>
@@ -84,18 +85,16 @@ export default async function Models({ searchParams }: { searchParams: Promise<{
           <p className="sub">Search every model in the catalog for its security record: advisories, known-exploited flaws, end of support and a model-level score.</p>
         </div>
       </div>
-      <form className="search" action="/models">
-        <input name="q" defaultValue={q} placeholder="Model name or number, e.g. imageRUNNER C5535, bizhub 458e, M607" aria-label="Search models" autoFocus />
-        <button className="btn">Search</button>
-      </form>
-      {schemaMissing && <SchemaNote />}
-      <section className="panel">
-        <div className="panel-h">
-          <h2>{title}</h2>
-          <span className="meta">Score = lifecycle and known vulnerabilities, assuming firmware was never updated</span>
-        </div>
-        {models.length ? <ModelTable models={models} sec={sec} /> : <div className="empty">{q ? "No models match." : "No model has security data yet."}</div>}
-      </section>
+      <SearchBox initial={q}>
+        {schemaMissing && <SchemaNote />}
+        <section className="panel">
+          <div className="panel-h">
+            <h2>{title}</h2>
+            <span className="meta">Score = lifecycle and known vulnerabilities, assuming firmware was never updated</span>
+          </div>
+          {models.length ? <ModelTable models={models} sec={sec} /> : <div className="empty">{q ? "No models match." : "No model has security data yet."}</div>}
+        </section>
+      </SearchBox>
     </>
   );
 }

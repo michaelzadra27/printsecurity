@@ -48,6 +48,8 @@ export interface ModelScore {
   vulnerability: number;
   score: number;
   grade: Grade;
+  /** False when we know nothing about the model (no advisories, no end-of-support date): show no grade. */
+  rated: boolean;
   /** Which pillar pulled the score down most. */
   drivenBy: "lifecycle" | "vulnerability" | "none";
   lifecycleNote: string;
@@ -83,5 +85,6 @@ export function scoreModel(i: ModelScoreInput): ModelScore {
   const score = Math.round(K * min + (1 - K) * mean);
 
   const drivenBy = min >= 100 ? "none" : L.value !== undefined && L.value <= V ? "lifecycle" : "vulnerability";
-  return { method: METHOD, lifecycle: L.value, vulnerability: V, score, grade: gradeOf(score), drivenBy, lifecycleNote: L.note };
+  const rated = i.advisories.length > 0 || L.value !== undefined;
+  return { method: METHOD, lifecycle: L.value, vulnerability: V, score, grade: gradeOf(score), rated, drivenBy, lifecycleNote: L.note };
 }

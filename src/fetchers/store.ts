@@ -82,7 +82,9 @@ export class Store {
           ...p,
           product_text,
           provenance,
-          ...(kind === "device" ? {} : { status: "rejected", match_method: `skip:${kind}` }),
+          // Every row carries the same keys: PostgREST rejects a bulk insert whose objects differ.
+          status: kind === "device" ? "pending" : "rejected",
+          match_method: kind === "device" ? null : `skip:${kind}`,
         }));
     });
     const { data, error } = await this.db

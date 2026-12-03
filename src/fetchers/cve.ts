@@ -21,6 +21,8 @@ export interface CveRow {
 
 export interface CveProduct {
   product_text: string;
+  /** The product's own make: one CVE can list several (Brother engines sold as Toshiba, Fujifilm...). */
+  product_vendor: string | null;
   affected_versions: string | null;
   fixed_version: string | null;
 }
@@ -88,7 +90,7 @@ export function parseCveRecord(rec: Json): ParsedCve | null {
     seen.add(text.toLowerCase());
     const affectedVersions = (a.versions ?? []).filter((v: Json) => v.status === "affected");
     const vt = versionText(affectedVersions[0]);
-    products.push({ product_text: text, affected_versions: vt.affected, fixed_version: vt.fixed });
+    products.push({ product_text: text, product_vendor: makeOf(a.vendor)?.name ?? null, affected_versions: vt.affected, fixed_version: vt.fixed });
   }
 
   const cvss = bestCvss(rec.containers);

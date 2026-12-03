@@ -56,6 +56,7 @@ export interface ModelSecurityRow {
   kev: boolean;
   max_epss: number | null;
   end_of_support: string | null;
+  end_of_support_basis?: "vendor" | "end_of_service" | null;
 }
 
 const CATALOG_COLS =
@@ -214,7 +215,7 @@ export function modelScore(m: Pick<CatalogModel, "estimated_end_of_support">, se
     endOfSupport: eos,
     advisories: advisories.map((a) => ({ cvss: a.cvss, severity: a.severity, kev: a.kev, epss: a.max_epss })),
   });
-  return { ...s, lifecycleSource: sec?.end_of_support ? "vendor notice" : m.estimated_end_of_support ? "estimated from device specs" : "none" };
+  return { ...s, lifecycleSource: sec?.end_of_support ? (sec.end_of_support_basis === "end_of_service" ? "UDCA end of life" : "vendor notice") : m.estimated_end_of_support ? "estimated from device specs" : "none" };
 }
 
 // ── Sources ──
