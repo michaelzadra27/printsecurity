@@ -1,0 +1,29 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03979",
+  "title": "HP printer security bulletin HPSBPI03979",
+  "url": "https://support.hp.com/us-en/document/ish_11428772-11428805-16/HPSBPI03979",
+  "published": "2024-05-06",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.5,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP DesignJet T830 24-in MFP",
+      "fixed": "candela_dist_pr2_001.2419B"
+    },
+    {
+      "product": "HP DesignJet T830 MFP",
+      "fixed": "candela_dist_pr2_001.2419B"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03894",
+  "title": "HP printer security bulletin HPSBPI03894",
+  "url": "https://support.hp.com/us-en/document/ish_9823639-9823677-16",
+  "published": "2023-09-11",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 5.3,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP OfficeJet Pro 8720",
+      "fixed": "WMP1CN2337AR"
+    },
+    {
+      "product": "HP OfficeJet Pro 8740",
+      "fixed": "WEBPDLMP2A001.2337A.00"
+    }
+  ]
+}

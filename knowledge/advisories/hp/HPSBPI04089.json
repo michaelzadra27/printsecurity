@@ -1,0 +1,25 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI04089",
+  "title": "HP printer security bulletin HPSBPI04089",
+  "url": "https://support.hp.com/us-en/document/ish_14057472-14057502-16/hpsbpi04089",
+  "published": "2026-02-03",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.9,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP OfficeJet Pro 8710",
+      "fixed": "WBP1CN2602AR"
+    }
+  ]
+}

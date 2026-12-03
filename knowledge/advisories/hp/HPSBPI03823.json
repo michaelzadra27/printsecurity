@@ -1,0 +1,77 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03823",
+  "title": "HP printer security bulletin HPSBPI03823",
+  "url": "https://support.hp.com/us-en/document/ish_7328903-7328970-16",
+  "published": "2022-11-17",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.5,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "CDK CLS M553",
+      "fixed": "2309083_001398"
+    },
+    {
+      "product": "CDK Laser Station M605",
+      "fixed": "2309083_001392"
+    },
+    {
+      "product": "HP Color LaserJet FlowMFP M577",
+      "fixed": "2309083_001393"
+    },
+    {
+      "product": "HP Color LaserJet M553",
+      "fixed": "2309083_001398"
+    },
+    {
+      "product": "HP Color LaserJet MFP M577",
+      "fixed": "2309083_001393"
+    },
+    {
+      "product": "HP LaserJet M506",
+      "fixed": "2309083_001395"
+    },
+    {
+      "product": "HP LaserJet M604",
+      "fixed": "2309083_001392"
+    },
+    {
+      "product": "HP LaserJet M605",
+      "fixed": "2309083_001392"
+    },
+    {
+      "product": "HP LaserJet M606",
+      "fixed": "2309083_001392"
+    },
+    {
+      "product": "HP LaserJet MFP M527",
+      "fixed": "2309083_001394"
+    },
+    {
+      "product": "HP PageWide Color 556",
+      "fixed": "2309083_001396"
+    },
+    {
+      "product": "HP PageWide Color E55650",
+      "fixed": "2309083_001396"
+    },
+    {
+      "product": "HP PageWide Color MFP 586",
+      "fixed": "2309083_001397"
+    },
+    {
+      "product": "HP PageWide Color MFP E58650",
+      "fixed": "2309083_001397"
+    }
+  ]
+}

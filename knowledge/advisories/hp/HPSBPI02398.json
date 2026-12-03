@@ -1,0 +1,73 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI02398",
+  "title": "HP printer security bulletin HPSBPI02398",
+  "url": "https://support.hp.com/us-en/document/ish_10346304-10346332-16/hpsbpi02398",
+  "published": "2008-07-23",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "hp color LaserJet 5550",
+      "fixed": "7.014.0"
+    },
+    {
+      "product": "HP Color LaserJet CP4020 Series",
+      "fixed": "07.020.7"
+    },
+    {
+      "product": "HP Color LaserJet CP4520 Series",
+      "fixed": "07.020.7"
+    },
+    {
+      "product": "hp LaserJet 2420",
+      "fixed": "08.113.0"
+    },
+    {
+      "product": "hp LaserJet 2430",
+      "fixed": "08.113.0"
+    },
+    {
+      "product": "hp LaserJet 4240",
+      "fixed": "08.160.4"
+    },
+    {
+      "product": "hp LaserJet 4250",
+      "fixed": "08.160.4"
+    },
+    {
+      "product": "hp LaserJet 4345 mfp",
+      "fixed": "09.120.9"
+    },
+    {
+      "product": "hp LaserJet 4350",
+      "fixed": "08.160.4"
+    },
+    {
+      "product": "HP LaserJet 5200",
+      "fixed": "08.062.0"
+    },
+    {
+      "product": "hp LaserJet 9050",
+      "fixed": "08.112.0"
+    },
+    {
+      "product": "HP LaserJet P3005",
+      "fixed": "02.043.1"
+    },
+    {
+      "product": "HP LaserJet P3010 Series",
+      "fixed": "06.043.2"
+    }
+  ]
+}

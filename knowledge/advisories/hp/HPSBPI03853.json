@@ -1,0 +1,89 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03853",
+  "title": "HP printer security bulletin HPSBPI03853",
+  "url": "https://support.hp.com/us-en/document/ish_8651888-8651916-16/hpsbpi03853",
+  "published": "2023-06-23",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 8.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet Pro M454dn",
+      "fixed": "SHMNT2XXXN002.2322C.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO M454DN",
+      "fixed": "SHMNT2XXXN002.2322C.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro M454dw",
+      "fixed": "SHMNTOXXXN002.2322C.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO M454DW",
+      "fixed": "SHMNTOXXXN002.2322C.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479dw",
+      "fixed": "CLRWTRXXXN002.2322C.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdn",
+      "fixed": "CLRWTRXXXN002.2322C.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdw",
+      "fixed": "CLRWTRXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404dn",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404DN",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404dw",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404DW",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404n",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404N",
+      "fixed": "MOGAMIXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdn",
+      "fixed": "TETONXXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LASERJET PRO MFP M428FDN",
+      "fixed": "TETONXXXXN002.2322C.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdw",
+      "fixed": "TETONXXXXN002.2322C.00"
+    }
+  ]
+}

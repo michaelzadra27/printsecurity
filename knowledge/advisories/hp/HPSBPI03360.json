@@ -1,0 +1,309 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03360",
+  "title": "HP printer security bulletin HPSBPI03360",
+  "url": "https://support.hp.com/us-en/document/ish_10362959-10362991-16/hpsbpi03360",
+  "published": "2014-12-01",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 4.3,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet 3800",
+      "fixed": "46.080.8"
+    },
+    {
+      "product": "HP Color LaserJet 4700",
+      "fixed": "46.230.6"
+    },
+    {
+      "product": "HP Color LaserJet CM3530 MFP",
+      "fixed": "53.292.2"
+    },
+    {
+      "product": "HP Color LaserJet CP3525",
+      "fixed": "06.240.2"
+    },
+    {
+      "product": "HP Color LaserJet CP4005",
+      "fixed": "46.230.6"
+    },
+    {
+      "product": "HP Color LaserJet CP4020 Series",
+      "fixed": "07.220.2"
+    },
+    {
+      "product": "HP Color LaserJet CP4520 Series",
+      "fixed": "07.220.2"
+    },
+    {
+      "product": "HP Color LaserJet CP6015",
+      "fixed": "04.250.1"
+    },
+    {
+      "product": "HP Color LaserJet flow MFP M880",
+      "fixed": "2305076_518488"
+    },
+    {
+      "product": "HP Color LaserJet M553",
+      "fixed": "2305076_518484"
+    },
+    {
+      "product": "HP Color LaserJet M651",
+      "fixed": "2305076_518492"
+    },
+    {
+      "product": "HP Color LaserJet M750",
+      "fixed": "2305081_000144"
+    },
+    {
+      "product": "HP Color LaserJet MFP M476dn",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP Color LaserJet MFP M476dw",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP Color LaserJet MFP M476nw",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M177fw",
+      "fixed": "20150228"
+    },
+    {
+      "product": "HP LaserJet 200 color M251nw",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet 200 colorMFP M276nw",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet 400 color M451dn",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LASERJET 400 COLOR M451DN",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LaserJet 400 color M451dw",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LaserJet 400 color M451nw",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LASERJET 400 COLOR M451NW",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LaserJet 400 colorMFP M475dn",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LaserJet 400 colorMFP M475dw",
+      "fixed": "20150126"
+    },
+    {
+      "product": "HP LaserJet 400 M401dn",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet 400 M401dne",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LASERJET 400 M401DNE",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet 400 M401dw",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet 400 M401n",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LASERJET 400 M401N",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet 400 MFP M425dn",
+      "fixed": "20150112"
+    },
+    {
+      "product": "hp LaserJet 4240",
+      "fixed": "08.250.2"
+    },
+    {
+      "product": "hp LaserJet 4250",
+      "fixed": "08.250.2"
+    },
+    {
+      "product": "hp LaserJet 4345 mfp",
+      "fixed": "09.310.2"
+    },
+    {
+      "product": "hp LaserJet 4350",
+      "fixed": "08.250.2"
+    },
+    {
+      "product": "HP LaserJet 500 color M551",
+      "fixed": "2305083_000200"
+    },
+    {
+      "product": "HP LaserJet 500 MFP M525",
+      "fixed": "2305076_518487"
+    },
+    {
+      "product": "HP LaserJet 5200",
+      "fixed": "08.241.0"
+    },
+    {
+      "product": "HP LaserJet 600 M601",
+      "fixed": "2305083_000199"
+    },
+    {
+      "product": "HP LaserJet 600 M602",
+      "fixed": "2305083_000199"
+    },
+    {
+      "product": "HP LaserJet 600 M603",
+      "fixed": "2305083_000199"
+    },
+    {
+      "product": "HP LaserJet 700 M712",
+      "fixed": "2305083_000196"
+    },
+    {
+      "product": "hp LaserJet 9040",
+      "fixed": "08.260.3 or 08.290.2"
+    },
+    {
+      "product": "hp LaserJet 9050",
+      "fixed": "08.260.3 or 08.290.2"
+    },
+    {
+      "product": "HP LaserJet CP1025nw",
+      "fixed": "20150413"
+    },
+    {
+      "product": "HP LaserJet M3027 MFP",
+      "fixed": "48.362.6"
+    },
+    {
+      "product": "HP LaserJet M3035 MFP",
+      "fixed": "48.362.6"
+    },
+    {
+      "product": "HP LaserJet M4345 MFP",
+      "fixed": "48.362.6"
+    },
+    {
+      "product": "HP LaserJet M4555 MFP",
+      "fixed": "2305083_000222"
+    },
+    {
+      "product": "HP LaserJet M604",
+      "fixed": "2305076_518485"
+    },
+    {
+      "product": "HP LaserJet M605",
+      "fixed": "2305076_518485"
+    },
+    {
+      "product": "HP LaserJet M806",
+      "fixed": "2305081_000143"
+    },
+    {
+      "product": "HP LaserJet P2055dn",
+      "fixed": "20141201"
+    },
+    {
+      "product": "HP LaserJet P2055x",
+      "fixed": "20141201"
+    },
+    {
+      "product": "HP LaserJet P3005",
+      "fixed": "02.190.3"
+    },
+    {
+      "product": "HP LaserJet P3010 Series",
+      "fixed": "07.240.7"
+    },
+    {
+      "product": "HP LaserJet P4014",
+      "fixed": "04.260.1"
+    },
+    {
+      "product": "HP LaserJet P4015",
+      "fixed": "04.260.1"
+    },
+    {
+      "product": "HP LaserJet P4515",
+      "fixed": "04.260.1"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M127fn",
+      "fixed": "20150228"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M127fw",
+      "fixed": "20150228"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M521dn",
+      "fixed": "20150112"
+    },
+    {
+      "product": "HP LaserJet Professional M1212nf MFP",
+      "fixed": "20150405"
+    },
+    {
+      "product": "HP LaserJet Professional M1217nfw MFP",
+      "fixed": "20150405"
+    },
+    {
+      "product": "HP LaserJet Professional P 1102w",
+      "fixed": "20150313"
+    },
+    {
+      "product": "HP LaserJet Professional P1606dn",
+      "fixed": "20150116"
+    },
+    {
+      "product": "HP Officejet Color X555",
+      "fixed": "2305076_518491"
+    },
+    {
+      "product": "HP Officejet Pro 8610",
+      "fixed": "FDP1CN1502AR"
+    },
+    {
+      "product": "HP Officejet Pro 8620",
+      "fixed": "FDP1CN1502AR"
+    },
+    {
+      "product": "HP Officejet Pro 8630",
+      "fixed": "FDP1CN1502AR"
+    },
+    {
+      "product": "HP Officejet Pro X576dw MFP",
+      "fixed": "LZP1CN1502BR"
+    }
+  ]
+}

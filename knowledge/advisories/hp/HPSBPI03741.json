@@ -1,0 +1,25 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03741",
+  "title": "HP printer security bulletin HPSBPI03741",
+  "url": "https://support.hp.com/us-en/document/ish_4411563-4411589-16",
+  "published": "2021-08-10",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.3,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP LaserJet Pro M501dn",
+      "fixed": "20210810"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03940",
+  "title": "HP printer security bulletin HPSBPI03940",
+  "url": "https://support.hp.com/us-en/document/ish_10617756-10617781-16/hpsbpi03940",
+  "published": "2023-03-30",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.5,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP LaserJet Pro MFP M125nw",
+      "fixed": "20230330"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M127fn",
+      "fixed": "20230330"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M127fw",
+      "fixed": "20230330"
+    }
+  ]
+}

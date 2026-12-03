@@ -23,7 +23,17 @@ export default async function ModelPage({ params }: Props) {
   if (m.canonical_key !== key) redirect(`/models/${m.canonical_key}`); // merged in ModelMaster
 
   const [adv, sec, lifecycle] = await Promise.all([advisoriesForModel(m.canonical_key), securityFor([m.canonical_key]), lifecycleFor(m.canonical_key)]);
-  const uniqueAdv = [...new Map(adv.data.map((a) => [a.id, a])).values()];
+  // One row per advisory: a model often appears under several names in one bulletin (HP's "CDK LS M608"
+  // and "HP LaserJet M608"), so names and fixed versions are merged.
+  const uniq = (xs: (string | null)[]) => [...new Map(xs.filter((x): x is string => !!x).map((x) => [x.toUpperCase(), x])).values()];
+  const groups = new Map<string, typeof adv.data>();
+  for (const a of adv.data) groups.set(a.id, [...(groups.get(a.id) ?? []), a]);
+  const uniqueAdv = [...groups.values()].map((g) => ({
+    ...g[0],
+    names: uniq(g.map((a) => a.product_text)),
+    affected: uniq(g.map((a) => a.affected_versions)),
+    fixed: uniq(g.flatMap((a) => (a.fixed_version ?? "").split(" or "))),
+  }));
   const s = modelScore(m, sec.get(m.canonical_key), uniqueAdv);
 
   return (
@@ -80,17 +90,20 @@ export default async function ModelPage({ params }: Props) {
               <h2>Advisories affecting this model</h2>
               <span className="meta">{uniqueAdv.length}</span>
             </div>
-            {adv.data.length ? (
+            {uniqueAdv.length ? (
               <ul className="list">
-                {adv.data.map((a) => (
+                {uniqueAdv.map((a) => (
                   <AdvisoryRow
-                    key={`${a.id}-${a.product_text}`}
+                    key={a.id}
                     a={a}
                     extra={
                       <>
-                        <span>as “{a.product_text}”</span>
-                        {a.affected_versions && <span>affected {a.affected_versions}</span>}
-                        {a.fixed_version && <span className="pill ok">fixed in {a.fixed_version}</span>}
+                        <span>
+                          as {a.names.slice(0, 3).map((n) => `“${n}”`).join(", ")}
+                          {a.names.length > 3 && ` +${a.names.length - 3}`}
+                        </span>
+                        {a.affected.length > 0 && <span>affected {a.affected.join(", ")}</span>}
+                        {a.fixed.length > 0 && <span className="pill ok">fixed in {a.fixed.join(" or ")}</span>}
                       </>
                     }
                   />

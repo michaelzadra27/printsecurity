@@ -1,0 +1,77 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03643",
+  "title": "HP printer security bulletin HPSBPI03643",
+  "url": "https://support.hp.com/us-en/document/ish_10226091-10226115-16/hpsbpi03643",
+  "published": "2019-11-16",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 3.5,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "CDK LS M608",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet E50145",
+      "fixed": "2409065_000092"
+    },
+    {
+      "product": "HP LaserJet E60055",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet E60065",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet E60155",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet E60165",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet E60175",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet Flow MFP M528",
+      "fixed": "2409065_000054"
+    },
+    {
+      "product": "HP LaserJet M507",
+      "fixed": "2409065_000092"
+    },
+    {
+      "product": "HP LaserJet M607",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet M608",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet M609",
+      "fixed": "2409065_000063"
+    },
+    {
+      "product": "HP LaserJet MFP E52645",
+      "fixed": "2409065_000054"
+    },
+    {
+      "product": "HP LaserJet MFP M528",
+      "fixed": "2409065_000054"
+    }
+  ]
+}

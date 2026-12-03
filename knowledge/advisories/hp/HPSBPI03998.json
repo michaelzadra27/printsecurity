@@ -1,0 +1,45 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03998",
+  "title": "HP printer security bulletin HPSBPI03998",
+  "url": "https://support.hp.com/us-en/document/ish_11927586-11927615-16/hpsbpi03998",
+  "published": "2024-10-25",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.9,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP LaserJet MFP M227fdn",
+      "fixed": "20241025"
+    },
+    {
+      "product": "HP LASERJET MFP M227FDN",
+      "fixed": "20241025"
+    },
+    {
+      "product": "HP LaserJet MFP M227fdw",
+      "fixed": "20241025"
+    },
+    {
+      "product": "HP LASERJET MFP M227FDW",
+      "fixed": "20241025"
+    },
+    {
+      "product": "HP LaserJet Pro M148dw",
+      "fixed": "20241025"
+    },
+    {
+      "product": "HP LaserJet Pro M148fdw",
+      "fixed": "20241025"
+    }
+  ]
+}

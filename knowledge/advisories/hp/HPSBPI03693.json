@@ -1,0 +1,29 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03693",
+  "title": "HP printer security bulletin HPSBPI03693",
+  "url": "https://support.hp.com/us-en/document/ish_10179922-10179948-16/HPSBPI03693",
+  "published": "2020-06-22",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 5.3,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP OfficeJet Pro 8210",
+      "fixed": "TESPDLPP1N001.2026B.00"
+    },
+    {
+      "product": "HP OFFICEJET PRO 8210",
+      "fixed": "TESPDLPP1N001.2026B.00"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBHF03589",
+  "title": "HP printer security bulletin HPSBHF03589",
+  "url": "https://support.hp.com/us-en/document/ish_10445273-10445320-16/hpsbpi03589",
+  "published": "2018-07-09",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 9.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "ENVY 4500 series",
+      "fixed": "MKM1FN1830AR or MYM1FN1825AR"
+    },
+    {
+      "product": "HP DesignJet T830 24-in MFP",
+      "fixed": "CANDELPR2N001.1829A.00 or candela_dist_pr2_001.1829A"
+    },
+    {
+      "product": "HP OfficeJet Pro 8210",
+      "fixed": "TESPDLPP1N001.1827B.00"
+    },
+    {
+      "product": "HP OFFICEJET PRO 8210",
+      "fixed": "TESPDLPP1N001.1827B.00"
+    },
+    {
+      "product": "HP Officejet Pro 8610",
+      "fixed": "FDP1CN1828AR"
+    },
+    {
+      "product": "HP Officejet Pro 8620",
+      "fixed": "FDP1CN1828AR"
+    },
+    {
+      "product": "HP Officejet Pro 8630",
+      "fixed": "FDP1CN1828AR"
+    },
+    {
+      "product": "HP OfficeJet Pro 8710",
+      "fixed": "WBP1CN1828AR or WBP2CN1828AR"
+    },
+    {
+      "product": "HP OfficeJet Pro 8720",
+      "fixed": "WMP1CN1828AR"
+    },
+    {
+      "product": "HP OfficeJet Pro 8740",
+      "fixed": "WEBPDLPP1N001.1827B.00"
+    },
+    {
+      "product": "HP Officejet Pro X451dn Printer",
+      "fixed": "BNP1CN1829BR"
+    },
+    {
+      "product": "HP Officejet Pro X476dw MFP",
+      "fixed": "LWP1CN1829BR"
+    },
+    {
+      "product": "HP Officejet Pro X551dw Printer",
+      "fixed": "BZP1CN1829BR"
+    },
+    {
+      "product": "HP Officejet Pro X576dw MFP",
+      "fixed": "LZP1CN1829BR"
+    },
+    {
+      "product": "HP PageWide 377dw MFP",
+      "fixed": "MAVEDWPP1N001.1829A.00"
+    },
+    {
+      "product": "HP PageWide P55250",
+      "fixed": "ICHDWOPP1N001.1829A.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dn MFP",
+      "fixed": "MAVEDNPP1N001.1829A.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dw MFP",
+      "fixed": "MAVEDWPP1N001.1829A.00"
+    },
+    {
+      "product": "HP PageWide Pro 577 MFP",
+      "fixed": "MAHDWOPP1N001.1829A.00"
+    },
+    {
+      "product": "HP PageWide Pro 750dw",
+      "fixed": "LIMOFWPP1N005.1828A.00"
+    },
+    {
+      "product": "OfficeJet Pro 6978 All-in-One",
+      "fixed": "MCP1CN1828AR or MCP2CN1828AR"
+    },
+    {
+      "product": "Officejet Pro 8600 N911a",
+      "fixed": "CLP1CN1829AR"
+    },
+    {
+      "product": "Officejet Pro 8600 N911g",
+      "fixed": "CLP1CN1829AR"
+    },
+    {
+      "product": "Officejet Pro 8600 N911n",
+      "fixed": "CLP1CN1829AR"
+    }
+  ]
+}

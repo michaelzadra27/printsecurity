@@ -1,0 +1,33 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI04013",
+  "title": "HP printer security bulletin HPSBPI04013",
+  "url": "https://support.hp.com/us-en/document/ish_12114154-12114176-16/hpsbpi04013",
+  "published": "2025-03-24",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.9,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP LaserJet MFP M140w",
+      "fixed": "20250324"
+    },
+    {
+      "product": "HP LaserJet MFP M234dw",
+      "fixed": "20250324"
+    },
+    {
+      "product": "HP LaserJet MFP M234sdw",
+      "fixed": "20250324"
+    }
+  ]
+}

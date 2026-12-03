@@ -1,0 +1,49 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI04040",
+  "title": "HP printer security bulletin HPSBPI04040",
+  "url": "https://support.hp.com/us-en/document/ish_12807011-12807034-16/hpsbpi04040",
+  "published": "2025-02-17",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.9,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet Pro MFP M479dw",
+      "fixed": "CLRWTRXXXN002.2508A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdn",
+      "fixed": "CLRWTRXXXN002.2508A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdw",
+      "fixed": "CLRWTRXXXN002.2508A.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO MFP M479FDW",
+      "fixed": "CLRWTRXXXN002.2508A.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdn",
+      "fixed": "TETONXXXXN002.2508A.00"
+    },
+    {
+      "product": "HP LASERJET PRO MFP M428FDN",
+      "fixed": "TETONXXXXN002.2508A.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdw",
+      "fixed": "TETONXXXXN002.2508A.00"
+    }
+  ]
+}

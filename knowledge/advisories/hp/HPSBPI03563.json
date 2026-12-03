@@ -1,0 +1,41 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03563",
+  "title": "HP printer security bulletin HPSBPI03563",
+  "url": "https://support.hp.com/us-en/document/ish_10368248-10368300-16/hpsbpi03563",
+  "published": "2017-01-01",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.1,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Designjet T1500 PostScript",
+      "fixed": "MRY_04_05_00.5"
+    },
+    {
+      "product": "HP DesignJet T2530 PostScript",
+      "fixed": "MRY_04_05_00.5"
+    },
+    {
+      "product": "HP Designjet T790 44in",
+      "fixed": "IG_11_00_00.10"
+    },
+    {
+      "product": "HP Designjet T920 PostScript",
+      "fixed": "MRY_04_05_00.5"
+    },
+    {
+      "product": "HP DesignJet T930 PostScript",
+      "fixed": "MRY_04_05_00.5"
+    }
+  ]
+}

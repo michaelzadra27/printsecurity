@@ -1,0 +1,53 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI02828",
+  "title": "HP printer security bulletin HPSBPI02828",
+  "url": "https://support.hp.com/us-en/document/ish_10294178-10294203-16/hpsbpi02828",
+  "published": "2012-07-18",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 4.3,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet CP3525",
+      "fixed": "06.140.3"
+    },
+    {
+      "product": "HP Color LaserJet CP4020 Series",
+      "fixed": "07.120.6"
+    },
+    {
+      "product": "HP Color LaserJet CP4520 Series",
+      "fixed": "07.120.6"
+    },
+    {
+      "product": "HP Color LaserJet CP6015",
+      "fixed": "04.160.3"
+    },
+    {
+      "product": "HP LaserJet P3010 Series",
+      "fixed": "07.140.3"
+    },
+    {
+      "product": "HP LaserJet P4014",
+      "fixed": "04.170.3"
+    },
+    {
+      "product": "HP LaserJet P4015",
+      "fixed": "04.170.3"
+    },
+    {
+      "product": "HP LaserJet P4515",
+      "fixed": "04.170.3"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03782",
+  "title": "HP printer security bulletin HPSBPI03782",
+  "url": "https://support.hp.com/us-en/document/ish_5972076-5972161-16",
+  "published": "2022-01-31",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.5,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet Pro M454dn",
+      "fixed": "SHMNT2XXXN002.2208A.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO M454DN",
+      "fixed": "SHMNT2XXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro M454dw",
+      "fixed": "SHMNTOXXXN002.2208A.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO M454DW",
+      "fixed": "SHMNTOXXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479dw",
+      "fixed": "CLRWTRXXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdn",
+      "fixed": "CLRWTRXXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdw",
+      "fixed": "CLRWTRXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404dn",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404DN",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404dw",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404DW",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404n",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404N",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdn",
+      "fixed": "TETONXXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO MFP M428FDN",
+      "fixed": "TETONXXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdw",
+      "fixed": "TETONXXXXN002.2208A.00"
+    },
+    {
+      "product": "HP PageWide 377dw MFP",
+      "fixed": "MAVEDWPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide MFP P57750",
+      "fixed": "MAHDWOPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide P55250",
+      "fixed": "ICHDWOPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide Pro 452dw Printer",
+      "fixed": "ICEMDWPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dn MFP",
+      "fixed": "MAVEDNPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dw MFP",
+      "fixed": "MAVEDWPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide Pro 577 MFP",
+      "fixed": "MAHDWOPP1N001.2205D.00"
+    },
+    {
+      "product": "HP PageWide Pro 750dw",
+      "fixed": "LIMOFWPP1N006.2225A.00"
+    }
+  ]
+}

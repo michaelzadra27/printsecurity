@@ -1,0 +1,473 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03748",
+  "title": "HP printer security bulletin HPSBPI03748",
+  "url": "https://support.hp.com/us-en/document/ish_5000124-5000148-16",
+  "published": "2021-07-29",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.1,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "CDK CLS M553",
+      "fixed": "2309055_000423"
+    },
+    {
+      "product": "CDK Laser Station M605",
+      "fixed": "2309055_000444"
+    },
+    {
+      "product": "CDK LS M608",
+      "fixed": "2411177_063743"
+    },
+    {
+      "product": "HP Color LaserJet CM4540 MFP",
+      "fixed": "2309055_000451"
+    },
+    {
+      "product": "HP Color LaserJet CP5520 Series",
+      "fixed": "2309055_000435"
+    },
+    {
+      "product": "HP Color LaserJet E45028",
+      "fixed": "2503213_016671"
+    },
+    {
+      "product": "HP Color LaserJet E55040",
+      "fixed": "2503213_016694 or 2411177_063717"
+    },
+    {
+      "product": "HP Color LaserJet E65150",
+      "fixed": "2503213_016679 or 2411177_063731"
+    },
+    {
+      "product": "HP Color LaserJet Flow E57540",
+      "fixed": "2411177_063719 or 2503213_016674"
+    },
+    {
+      "product": "HP Color LaserJet Flow E77825",
+      "fixed": "2503213_016676"
+    },
+    {
+      "product": "HP Color LaserJet Flow E77830",
+      "fixed": "2411177_063718"
+    },
+    {
+      "product": "HP Color LaserJet Flow E87660",
+      "fixed": "2411177_063737 or 2503213_016669"
+    },
+    {
+      "product": "HP Color LaserJet Flow MFP M680",
+      "fixed": "2309055_000447"
+    },
+    {
+      "product": "HP Color LaserJet flow MFP M880",
+      "fixed": "2309055_000439 or 2411177_063721"
+    },
+    {
+      "product": "HP Color LaserJet FlowMFP M577",
+      "fixed": "2503213_016674 or 2309055_000422"
+    },
+    {
+      "product": "HP Color LaserJet FlowMFP M578",
+      "fixed": "2503213_016674"
+    },
+    {
+      "product": "HP Color LaserJet FlowMFP M682",
+      "fixed": "2411177_063750"
+    },
+    {
+      "product": "HP Color LaserJet FlowMFP M776",
+      "fixed": "2503213_016695"
+    },
+    {
+      "product": "HP Color LaserJet M455",
+      "fixed": "2503213_016671"
+    },
+    {
+      "product": "HP COLOR LASERJET M455",
+      "fixed": "2503213_016671"
+    },
+    {
+      "product": "HP Color LaserJet M553",
+      "fixed": "2309055_000423"
+    },
+    {
+      "product": "HP Color LaserJet M554",
+      "fixed": "2503213_016694"
+    },
+    {
+      "product": "HP Color LaserJet M555",
+      "fixed": "2503213_016694 or 2411177_063717"
+    },
+    {
+      "product": "HP Color LaserJet M651",
+      "fixed": "2309055_000442 or 2411177_063723"
+    },
+    {
+      "product": "HP Color LaserJet M652",
+      "fixed": "2411177_063731 or 2503213_016679"
+    },
+    {
+      "product": "HP Color LaserJet M653",
+      "fixed": "2411177_063731"
+    },
+    {
+      "product": "HP Color LaserJet M750",
+      "fixed": "2309055_000443"
+    },
+    {
+      "product": "HP Color LaserJet M751",
+      "fixed": "2411177_063740"
+    },
+    {
+      "product": "HP Color LaserJet M855",
+      "fixed": "2309055_000428"
+    },
+    {
+      "product": "HP Color LaserJet MFP E47528",
+      "fixed": "2503213_016685"
+    },
+    {
+      "product": "HP Color LaserJet MFP E57540",
+      "fixed": "2411177_063719 or 2503213_016674"
+    },
+    {
+      "product": "HP Color LaserJet MFP E67550",
+      "fixed": "2411177_063750"
+    },
+    {
+      "product": "HP Color LaserJet MFP E77830",
+      "fixed": "2411177_063718"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87640",
+      "fixed": "2411177_063737 or 2503213_016669"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87650",
+      "fixed": "2503213_016669 or 2411177_063737"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87660",
+      "fixed": "2503213_016669"
+    },
+    {
+      "product": "HP Color LaserJet MFP M480",
+      "fixed": "2503213_016685"
+    },
+    {
+      "product": "HP Color LaserJet MFP M577",
+      "fixed": "2309055_000422 or 2503213_016674 or 2411177_063719"
+    },
+    {
+      "product": "HP Color LaserJet MFP M578",
+      "fixed": "2503213_016674 or 2411177_063719"
+    },
+    {
+      "product": "HP Color LaserJet MFP M680",
+      "fixed": "2309055_000447"
+    },
+    {
+      "product": "HP Color LaserJet MFP M681",
+      "fixed": "2503213_016690 or 2411177_063750"
+    },
+    {
+      "product": "HP Color LaserJet MFP M776",
+      "fixed": "2503213_016695"
+    },
+    {
+      "product": "HP LaserJet 500 color M551",
+      "fixed": "2309055_000446"
+    },
+    {
+      "product": "HP LaserJet 500 color MFP M575",
+      "fixed": "2309055_000448"
+    },
+    {
+      "product": "HP LaserJet 500 MFP M525",
+      "fixed": "2309055_000440 or 2411177_063722"
+    },
+    {
+      "product": "HP LaserJet 600 M601",
+      "fixed": "2309055_000436"
+    },
+    {
+      "product": "HP LaserJet 600 M602",
+      "fixed": "2309055_000436"
+    },
+    {
+      "product": "HP LaserJet 600 M603",
+      "fixed": "2309055_000436"
+    },
+    {
+      "product": "HP LaserJet 700 color MFP M775",
+      "fixed": "2309055_000433 or 2411177_063736"
+    },
+    {
+      "product": "HP LaserJet 700 M712",
+      "fixed": "2309055_000431"
+    },
+    {
+      "product": "HP LaserJet color flow MFP M575",
+      "fixed": "2309055_000448"
+    },
+    {
+      "product": "HP LaserJet E40040",
+      "fixed": "2503213_016687"
+    },
+    {
+      "product": "HP LASERJET E40040",
+      "fixed": "2503213_016687"
+    },
+    {
+      "product": "HP LaserJet E50045",
+      "fixed": "2411177_063724"
+    },
+    {
+      "product": "HP LaserJet E50145",
+      "fixed": "2411177_063733 or 2503213_016678"
+    },
+    {
+      "product": "HP LASERJET E50145",
+      "fixed": "2411177_063733 or 2503213_016678"
+    },
+    {
+      "product": "HP LaserJet E60055",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LaserJet E60065",
+      "fixed": "2411177_063743"
+    },
+    {
+      "product": "HP LaserJet E60075",
+      "fixed": "2503213_016668"
+    },
+    {
+      "product": "HP LaserJet E60155",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LaserJet E60165",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LaserJet E60175",
+      "fixed": "2411177_063743"
+    },
+    {
+      "product": "HP LaserJet Flow MFP E52645",
+      "fixed": "2503213_016692"
+    },
+    {
+      "product": "HP LaserJet Flow MFP E62565",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet Flow MFP E82540",
+      "fixed": "2503213_016689"
+    },
+    {
+      "product": "HP LaserJet Flow MFP M528",
+      "fixed": "2411177_063714"
+    },
+    {
+      "product": "HP LaserJet Flow MFP M630",
+      "fixed": "2411177_063732"
+    },
+    {
+      "product": "HP LaserJet Flow MFP M631",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet Flow MFP M632",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet Flow MFP M634",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet M406",
+      "fixed": "2503213_016687"
+    },
+    {
+      "product": "HP LASERJET M406",
+      "fixed": "2503213_016687"
+    },
+    {
+      "product": "HP LaserJet M4555 MFP",
+      "fixed": "2309055_000438"
+    },
+    {
+      "product": "HP LaserJet M506",
+      "fixed": "2309055_000426"
+    },
+    {
+      "product": "HP LaserJet M507",
+      "fixed": "2411177_063733 or 2503213_016678"
+    },
+    {
+      "product": "HP LASERJET M507",
+      "fixed": "2411177_063733"
+    },
+    {
+      "product": "HP LaserJet M604",
+      "fixed": "2309055_000444"
+    },
+    {
+      "product": "HP LaserJet M605",
+      "fixed": "2309055_000444"
+    },
+    {
+      "product": "HP LaserJet M606",
+      "fixed": "2309055_000444"
+    },
+    {
+      "product": "HP LaserJet M607",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LASERJET M607",
+      "fixed": "2411177_063743"
+    },
+    {
+      "product": "HP LaserJet M608",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LASERJET M608",
+      "fixed": "2411177_063743"
+    },
+    {
+      "product": "HP LaserJet M609",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LaserJet M610",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LaserJet M611",
+      "fixed": "2503213_016668 or 2411177_063743"
+    },
+    {
+      "product": "HP LaserJet M612",
+      "fixed": "2411177_063743 or 2503213_016668"
+    },
+    {
+      "product": "HP LaserJet M806",
+      "fixed": "2309055_000429 or 2411177_063745"
+    },
+    {
+      "product": "HP LaserJet MFP E42540",
+      "fixed": "2503213_016667"
+    },
+    {
+      "product": "HP LaserJet MFP E52645",
+      "fixed": "2503213_016692 or 2411177_063714"
+    },
+    {
+      "product": "HP LaserJet MFP E72525",
+      "fixed": "2503213_016682"
+    },
+    {
+      "product": "HP LaserJet MFP E72530",
+      "fixed": "2411177_063734"
+    },
+    {
+      "product": "HP LaserJet MFP E72535",
+      "fixed": "2411177_063734"
+    },
+    {
+      "product": "HP LaserJet MFP E82540",
+      "fixed": "2411177_063741"
+    },
+    {
+      "product": "HP LaserJet MFP E82550",
+      "fixed": "2411177_063741"
+    },
+    {
+      "product": "HP LaserJet MFP M430",
+      "fixed": "2503213_016667"
+    },
+    {
+      "product": "HP LaserJet MFP M527",
+      "fixed": "2309055_000424"
+    },
+    {
+      "product": "HP LaserJet MFP M528",
+      "fixed": "2411177_063714 or 2503213_016692"
+    },
+    {
+      "product": "HP LaserJet MFP M630",
+      "fixed": "2309055_000427"
+    },
+    {
+      "product": "HP LaserJet MFP M631",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet MFP M632",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet MFP M634",
+      "fixed": "2411177_063728"
+    },
+    {
+      "product": "HP LaserJet MFP M725",
+      "fixed": "2309055_000445"
+    },
+    {
+      "product": "HP Officejet Color X555",
+      "fixed": "2309055_000441"
+    },
+    {
+      "product": "HP PageWide Color 556",
+      "fixed": "2411177_063749 or 2309055_000452 or 2503213_016673"
+    },
+    {
+      "product": "HP PageWide Color E55650",
+      "fixed": "2411177_063749 or 2309055_000452"
+    },
+    {
+      "product": "HP PageWide Color E75160",
+      "fixed": "2411177_063720"
+    },
+    {
+      "product": "HP PageWide Color Flow E77650",
+      "fixed": "2411177_063716"
+    },
+    {
+      "product": "HP PageWide Color Flow E77660",
+      "fixed": "2411177_063716"
+    },
+    {
+      "product": "HP PageWide Color MFP 586",
+      "fixed": "2309055_000449"
+    },
+    {
+      "product": "HP PageWide Color MFP E58650",
+      "fixed": "2411177_063729 or 2309055_000449 or 2503213_016677"
+    },
+    {
+      "product": "HP PageWide Color MFP E77650",
+      "fixed": "2411177_063716"
+    },
+    {
+      "product": "HP PageWide MFP E77660",
+      "fixed": "2411177_063716"
+    }
+  ]
+}

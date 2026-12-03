@@ -1,0 +1,61 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI04039",
+  "title": "HP printer security bulletin HPSBPI04039",
+  "url": "https://support.hp.com/us-en/document/ish_12798086-12798125-16/HPSBPI04039",
+  "published": "2025-05-09",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP DesignJet T1700",
+      "fixed": "JGRw_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet T1700 PostScript",
+      "fixed": "JGRw_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet T1700dr",
+      "fixed": "JGRw_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet T1700dr PostScript",
+      "fixed": "JGRw_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet Z6 24in",
+      "fixed": "JGR6_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet Z6 44in",
+      "fixed": "JGR6_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet Z6dr 44in",
+      "fixed": "JGR6_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet Z9 24in",
+      "fixed": "JGR9_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet Z9 44in",
+      "fixed": "JGR9_09_25_22.1"
+    },
+    {
+      "product": "HP DesignJet Z9dr 44in",
+      "fixed": "JGR9_09_25_22.1"
+    }
+  ]
+}

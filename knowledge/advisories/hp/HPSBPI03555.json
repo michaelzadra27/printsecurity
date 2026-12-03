@@ -1,0 +1,41 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03555",
+  "title": "HP printer security bulletin HPSBPI03555",
+  "url": "https://support.hp.com/us-en/document/ish_10357502-10357901-16/hpsbpi03555",
+  "published": "2017-02-20",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 9.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP OfficeJet Pro 8210",
+      "fixed": "TESPDLPP1N001.1708D.00"
+    },
+    {
+      "product": "HP OFFICEJET PRO 8210",
+      "fixed": "TESPDLPP1N001.1708D.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dn MFP",
+      "fixed": "MAVEDNPP1N001.1708D.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dw MFP",
+      "fixed": "MAVEDWPP1N001.1708D.00"
+    },
+    {
+      "product": "HP PageWide Pro 577 MFP",
+      "fixed": "MAHDWOPP1N001.1708D.00"
+    }
+  ]
+}

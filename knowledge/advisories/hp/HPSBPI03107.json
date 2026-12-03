@@ -1,0 +1,201 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03107",
+  "title": "HP printer security bulletin HPSBPI03107",
+  "url": "https://support.hp.com/us-en/document/ish_10362909-10362933-16/hpsbpi03107",
+  "published": "2014-07-22",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 6.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet 3800",
+      "fixed": "46.080.8"
+    },
+    {
+      "product": "HP Color LaserJet 4700",
+      "fixed": "46.230.6"
+    },
+    {
+      "product": "HP Color LaserJet CP3525",
+      "fixed": "06.183.1"
+    },
+    {
+      "product": "HP Color LaserJet CP4005",
+      "fixed": "46.230.6"
+    },
+    {
+      "product": "HP Color LaserJet CP4020 Series",
+      "fixed": "07.164.1"
+    },
+    {
+      "product": "HP Color LaserJet CP4520 Series",
+      "fixed": "07.164.1"
+    },
+    {
+      "product": "HP Color LaserJet CP6015",
+      "fixed": "04.203.1"
+    },
+    {
+      "product": "HP Color LaserJet flow MFP M880",
+      "fixed": "2302963_436068"
+    },
+    {
+      "product": "HP Color LaserJet M651",
+      "fixed": "2302963_436073"
+    },
+    {
+      "product": "HP Color LaserJet M750",
+      "fixed": "2302963_436077"
+    },
+    {
+      "product": "HP LaserJet 200 color M251nw",
+      "fixed": "20140919"
+    },
+    {
+      "product": "HP LaserJet 200 colorMFP M276nw",
+      "fixed": "20140919"
+    },
+    {
+      "product": "HP LaserJet 400 M401dn",
+      "fixed": "20150212"
+    },
+    {
+      "product": "HP LaserJet 400 M401dne",
+      "fixed": "20150212"
+    },
+    {
+      "product": "HP LASERJET 400 M401DNE",
+      "fixed": "20150212"
+    },
+    {
+      "product": "HP LaserJet 400 M401dw",
+      "fixed": "20150212"
+    },
+    {
+      "product": "HP LaserJet 400 M401n",
+      "fixed": "20150212"
+    },
+    {
+      "product": "HP LASERJET 400 M401N",
+      "fixed": "20150212"
+    },
+    {
+      "product": "HP LaserJet 400 MFP M425dn",
+      "fixed": "20140919"
+    },
+    {
+      "product": "hp LaserJet 4240",
+      "fixed": "08.250.2"
+    },
+    {
+      "product": "hp LaserJet 4250",
+      "fixed": "08.250.2"
+    },
+    {
+      "product": "hp LaserJet 4345 mfp",
+      "fixed": "09.310.2"
+    },
+    {
+      "product": "hp LaserJet 4350",
+      "fixed": "02.190.3 or 08.250.2"
+    },
+    {
+      "product": "HP LaserJet 500 color M551",
+      "fixed": "2302963_436083"
+    },
+    {
+      "product": "HP LaserJet 500 MFP M525",
+      "fixed": "2302963_436069"
+    },
+    {
+      "product": "HP LaserJet 5200",
+      "fixed": "08.241.0"
+    },
+    {
+      "product": "HP LaserJet 600 M601",
+      "fixed": "2302963_436082"
+    },
+    {
+      "product": "HP LaserJet 600 M602",
+      "fixed": "2302963_436082"
+    },
+    {
+      "product": "HP LaserJet 600 M603",
+      "fixed": "2302963_436082"
+    },
+    {
+      "product": "HP LaserJet 700 M712",
+      "fixed": "2302963_436080"
+    },
+    {
+      "product": "hp LaserJet 9040",
+      "fixed": "08.260.3"
+    },
+    {
+      "product": "hp LaserJet 9050",
+      "fixed": "08.260.3"
+    },
+    {
+      "product": "HP LaserJet M3027 MFP",
+      "fixed": "48.306.1"
+    },
+    {
+      "product": "HP LaserJet M3035 MFP",
+      "fixed": "48.306.1"
+    },
+    {
+      "product": "HP LaserJet M4345 MFP",
+      "fixed": "48.306.1"
+    },
+    {
+      "product": "HP LaserJet M4555 MFP",
+      "fixed": "2302963_436064"
+    },
+    {
+      "product": "HP LaserJet M806",
+      "fixed": "2302963_436075"
+    },
+    {
+      "product": "HP LaserJet P2055dn",
+      "fixed": "20141201"
+    },
+    {
+      "product": "HP LaserJet P2055x",
+      "fixed": "20141201"
+    },
+    {
+      "product": "HP LaserJet P3005",
+      "fixed": "02.190.3"
+    },
+    {
+      "product": "HP LaserJet P3010 Series",
+      "fixed": "07.186.1"
+    },
+    {
+      "product": "HP LaserJet P4014",
+      "fixed": "04.213.1"
+    },
+    {
+      "product": "HP LaserJet P4015",
+      "fixed": "04.213.1"
+    },
+    {
+      "product": "HP LaserJet P4515",
+      "fixed": "04.213.1"
+    },
+    {
+      "product": "HP Officejet Color X555",
+      "fixed": "2302963_436074"
+    }
+  ]
+}

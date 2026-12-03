@@ -1,0 +1,113 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI02869",
+  "title": "HP printer security bulletin HPSBPI02869",
+  "url": "https://support.hp.com/us-en/document/ish_10288113-10288143-16/hpsbpi02869",
+  "published": "2012-09-06",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 7.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet 3800",
+      "fixed": "46.070.1"
+    },
+    {
+      "product": "HP Color LaserJet 4700",
+      "fixed": "46.220.1"
+    },
+    {
+      "product": "hp color LaserJet 5550",
+      "fixed": "07.220.1"
+    },
+    {
+      "product": "HP Color LaserJet CP3525",
+      "fixed": "06.171.2"
+    },
+    {
+      "product": "HP Color LaserJet CP4005",
+      "fixed": "46.220.1"
+    },
+    {
+      "product": "HP Color LaserJet CP4020 Series",
+      "fixed": "07.151.3"
+    },
+    {
+      "product": "HP Color LaserJet CP4520 Series",
+      "fixed": "07.151.3"
+    },
+    {
+      "product": "HP Color LaserJet CP6015",
+      "fixed": "04.191.2"
+    },
+    {
+      "product": "hp LaserJet 4240",
+      "fixed": "08.240.1"
+    },
+    {
+      "product": "hp LaserJet 4250",
+      "fixed": "08.240.1"
+    },
+    {
+      "product": "hp LaserJet 4345 mfp",
+      "fixed": "09.290.1"
+    },
+    {
+      "product": "hp LaserJet 4350",
+      "fixed": "08.240.1"
+    },
+    {
+      "product": "HP LaserJet 5200",
+      "fixed": "08.220.8"
+    },
+    {
+      "product": "hp LaserJet 9040",
+      "fixed": "08.240.2 or 08.280.1"
+    },
+    {
+      "product": "hp LaserJet 9050",
+      "fixed": "08.240.2 or 08.280.1"
+    },
+    {
+      "product": "HP LaserJet M3027 MFP",
+      "fixed": "48.292.8"
+    },
+    {
+      "product": "HP LaserJet M3035 MFP",
+      "fixed": "48.292.8"
+    },
+    {
+      "product": "HP LaserJet M4345 MFP",
+      "fixed": "48.292.8"
+    },
+    {
+      "product": "HP LaserJet P3005",
+      "fixed": "02.180.1"
+    },
+    {
+      "product": "HP LaserJet P3010 Series",
+      "fixed": "07.171.2"
+    },
+    {
+      "product": "HP LaserJet P4014",
+      "fixed": "04.201.2"
+    },
+    {
+      "product": "HP LaserJet P4015",
+      "fixed": "04.201.2"
+    },
+    {
+      "product": "HP LaserJet P4515",
+      "fixed": "04.201.2"
+    }
+  ]
+}

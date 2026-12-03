@@ -1,0 +1,177 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03971",
+  "title": "HP printer security bulletin HPSBPI03971",
+  "url": "https://support.hp.com/us-en/document/ish_11173842-11173939-16/hpsbpi03971",
+  "published": "2024-07-23",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 4.3,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet 5700",
+      "fixed": "2508048_049307"
+    },
+    {
+      "product": "HP Color LaserJet 6700",
+      "fixed": "2508048_049305"
+    },
+    {
+      "product": "HP Color LaserJet E45028",
+      "fixed": "2508048_049308"
+    },
+    {
+      "product": "HP COLOR LASERJET E45028",
+      "fixed": "2508048_049308"
+    },
+    {
+      "product": "HP Color LaserJet Flow 6800",
+      "fixed": "2508048_049310"
+    },
+    {
+      "product": "HP Color LaserJet Flow E78625",
+      "fixed": "2508048_049290"
+    },
+    {
+      "product": "HP Color LaserJet Flow E78630",
+      "fixed": "2508048_049290"
+    },
+    {
+      "product": "HP Color LaserJet Flow E87740",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet Flow E87750",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet Flow E87760",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet Flow E87770",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet Flow X57945",
+      "fixed": "2508048_049306"
+    },
+    {
+      "product": "HP Color LaserJet M455",
+      "fixed": "2508048_049308"
+    },
+    {
+      "product": "HP COLOR LASERJET M455",
+      "fixed": "2508048_049308"
+    },
+    {
+      "product": "HP Color LaserJet MFP 5800",
+      "fixed": "2508048_049306"
+    },
+    {
+      "product": "HP Color LaserJet MFP E47528",
+      "fixed": "2508048_049281"
+    },
+    {
+      "product": "HP COLOR LASERJET MFP E47528",
+      "fixed": "2508048_049281"
+    },
+    {
+      "product": "HP Color LaserJet MFP E78625",
+      "fixed": "2508048_049290"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87740",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87750",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87760",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet MFP E87770",
+      "fixed": "2508048_049289"
+    },
+    {
+      "product": "HP Color LaserJet MFP M480",
+      "fixed": "2508048_049281"
+    },
+    {
+      "product": "HP Color LaserJet MFP X57945",
+      "fixed": "2508048_049306"
+    },
+    {
+      "product": "HP Color LaserJet MFP X67755",
+      "fixed": "2508048_049310"
+    },
+    {
+      "product": "HP Color LaserJet X55745",
+      "fixed": "2508048_049307"
+    },
+    {
+      "product": "HP LaserJet E40040",
+      "fixed": "2508048_049294"
+    },
+    {
+      "product": "HP LASERJET E40040",
+      "fixed": "2508048_049294"
+    },
+    {
+      "product": "HP LaserJet Flow E73130",
+      "fixed": "2508048_049303"
+    },
+    {
+      "product": "HP LaserJet Flow E73140",
+      "fixed": "2508048_049303"
+    },
+    {
+      "product": "HP LaserJet Flow E82650",
+      "fixed": "2508048_049285"
+    },
+    {
+      "product": "HP LaserJet Flow E82660",
+      "fixed": "2508048_049285"
+    },
+    {
+      "product": "HP LaserJet Flow E82670",
+      "fixed": "2508048_049285"
+    },
+    {
+      "product": "HP LaserJet M406",
+      "fixed": "2508048_049294"
+    },
+    {
+      "product": "HP LASERJET M406",
+      "fixed": "2508048_049294"
+    },
+    {
+      "product": "HP LaserJet MFP E42540",
+      "fixed": "2508048_049300"
+    },
+    {
+      "product": "HP LASERJET MFP E42540",
+      "fixed": "2508048_049300"
+    },
+    {
+      "product": "HP LaserJet MFP E82650",
+      "fixed": "2508048_049285"
+    },
+    {
+      "product": "HP LaserJet MFP M430",
+      "fixed": "2508048_049300"
+    }
+  ]
+}

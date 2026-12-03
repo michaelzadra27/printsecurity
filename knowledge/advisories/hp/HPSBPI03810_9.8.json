@@ -1,0 +1,173 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI03810_9.8",
+  "title": "HP printer security bulletin HPSBPI03810_9.8",
+  "url": "https://support.hp.com/us-en/document/ish_6839789-6839813-16",
+  "published": "2022-02-16",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 9.8,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "ENVY Photo 7800 All-in-One Printer series",
+      "fixed": "PALSUPPPXN003.2220B.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro M454dn",
+      "fixed": "SHMNT2XXXN002.2208A.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO M454DN",
+      "fixed": "SHMNT2XXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro M454dw",
+      "fixed": "SHMNTOXXXN002.2208A.00"
+    },
+    {
+      "product": "HP COLOR LASERJET PRO M454DW",
+      "fixed": "SHMNTOXXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479dw",
+      "fixed": "CLRWTRXXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdn",
+      "fixed": "CLRWTRXXXN002.2208A.00"
+    },
+    {
+      "product": "HP Color LaserJet Pro MFP M479fdw",
+      "fixed": "CLRWTRXXXN002.2208A.00"
+    },
+    {
+      "product": "HP DesignJet T630 24-in",
+      "fixed": "SPRKLFPR2N001.2247A.00"
+    },
+    {
+      "product": "HP DesignJet T630 36-in",
+      "fixed": "SPRKLFPR2N001.2247A.00"
+    },
+    {
+      "product": "HP DesignJet T650 24-in",
+      "fixed": "SPRKLFPR2N001.2247A.00"
+    },
+    {
+      "product": "HP DesignJet T650 36-in",
+      "fixed": "SPRKLFPR2N001.2247A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404dn",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404DN",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404dw",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404DW",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro M404n",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO M404N",
+      "fixed": "MOGAMIXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdn",
+      "fixed": "TETONXXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LASERJET PRO MFP M428FDN",
+      "fixed": "TETONXXXXN002.2208A.00"
+    },
+    {
+      "product": "HP LaserJet Pro MFP M428fdw",
+      "fixed": "TETONXXXXN002.2208A.00"
+    },
+    {
+      "product": "HP OfficeJet Pro 8020 series",
+      "fixed": "MALBECPP1N001.2213A.00 or MALBECPP1N004.2222A.00"
+    },
+    {
+      "product": "HP OfficeJet Pro 8210",
+      "fixed": "TESPDLPP1N001.2225B.00"
+    },
+    {
+      "product": "HP OFFICEJET PRO 8210",
+      "fixed": "TESPDLPP1N001.2225B.00"
+    },
+    {
+      "product": "HP OfficeJet Pro 8740",
+      "fixed": "WEBPDLPP1N001.2225B.00"
+    },
+    {
+      "product": "HP OfficeJet Pro 9010 series",
+      "fixed": "MANHTNPP1N002.2211C.00 or MANHTNPP1N005.2210A.00"
+    },
+    {
+      "product": "HP OfficeJet Pro 9020 series",
+      "fixed": "MANHHIPP1N002.2211C.00 or MANHHIPP1N005.2210A.00"
+    },
+    {
+      "product": "HP PageWide 377dw MFP",
+      "fixed": "MAVEDWPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide MFP P57750",
+      "fixed": "MAHDWOMP2S001.2228B.00 or MAHDWOPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide P55250",
+      "fixed": "ICHDWOPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide Pro 452dw Printer",
+      "fixed": "ICEMDWPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dn MFP",
+      "fixed": "MAVEDNPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide Pro 477dw MFP",
+      "fixed": "MAVEDWPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide Pro 577 MFP",
+      "fixed": "MAHDWOMP2S001.2228B.00 or MAHDWOPP1N001.2228B.00"
+    },
+    {
+      "product": "HP PageWide Pro 750dw",
+      "fixed": "LIMOFWPP1N006.2225A.00"
+    },
+    {
+      "product": "OfficeJet Pro 6978 All-in-One",
+      "fixed": "MCP2CN2225AR"
+    },
+    {
+      "product": "OfficeJet Pro 7740 Wide Format All-in-One",
+      "fixed": "EDWINXPP1N002.2226A.00"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { adminDb } from "../src/lib/supabase";
 import { Store } from "../src/fetchers/store";
+import { severityOf } from "../src/fetchers/cve";
 
 interface AdvisoryFile {
   vendor: string;
@@ -11,9 +12,10 @@ interface AdvisoryFile {
   title: string;
   url?: string;
   published?: string;
+  cvss?: number | null;
   cves?: string[];
   reviewed: { by: string; at: string } | null;
-  extracted?: { by: "llm" | "human"; model?: string; at: string };
+  extracted?: { by: "llm" | "human" | "report"; model?: string; at: string; source?: string };
   products: { product: string; model_key?: string; affected?: string; fixed?: string }[];
 }
 
@@ -58,17 +60,26 @@ async function main() {
       console.log(`would load ${rel}: ${a.products.length} products`);
       continue;
     }
-    const { id } = await store.upsertAdvisory({
-      source_id: "knowledge",
-      vendor: a.vendor,
-      vendor_id: a.vendor_id,
-      title: a.title,
-      url: a.url ?? null,
-      published_at: a.published ?? null,
-      cves: a.cves ?? [],
-      products_text: a.products.map((p) => p.product).join("; "),
-    });
-    const provenance = a.extracted?.by === "human" ? "human" : "llm";
+    // A bulletin a live feed already carries keeps the feed's title, dates and severity; the file only adds products.
+    const { data: live } = await store.db.from("sec_advisories").select("id, source_id").eq("vendor", a.vendor).eq("vendor_id", a.vendor_id).maybeSingle();
+    const id =
+      live && live.source_id !== "knowledge"
+        ? live.id
+        : (
+            await store.upsertAdvisory({
+              source_id: "knowledge",
+              vendor: a.vendor,
+              vendor_id: a.vendor_id,
+              title: a.title,
+              url: a.url ?? null,
+              published_at: a.published ?? null,
+              cvss: a.cvss ?? null,
+              severity: severityOf(a.cvss),
+              cves: a.cves ?? [],
+              products_text: a.products.map((p) => p.product).join("; "),
+            })
+          ).id;
+    const provenance = a.extracted?.by === "human" ? "human" : a.extracted?.by === "report" ? "parser" : "llm";
     const reviewedAt = a.reviewed.at;
     const rows = a.products.map((p) => ({
       advisory_id: id,

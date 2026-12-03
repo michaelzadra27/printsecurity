@@ -1,0 +1,161 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI02728",
+  "title": "HP printer security bulletin HPSBPI02728",
+  "url": "https://support.hp.com/us-en/document/ish_10376801-10376836-16/hpsbpi02728",
+  "published": "2011-12-15",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 10,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet 3800",
+      "fixed": "46.050.2"
+    },
+    {
+      "product": "HP Color LaserJet 4700",
+      "fixed": "46.200.1"
+    },
+    {
+      "product": "hp color LaserJet 5550",
+      "fixed": "07.200.5"
+    },
+    {
+      "product": "HP Color LaserJet CM1312nfi MFP",
+      "fixed": "20120104"
+    },
+    {
+      "product": "HP Color LaserJet CP2025dn",
+      "fixed": "20120105"
+    },
+    {
+      "product": "HP Color LaserJet CP2025n",
+      "fixed": "20120105"
+    },
+    {
+      "product": "HP Color LaserJet CP3525",
+      "fixed": "06.130.8"
+    },
+    {
+      "product": "HP Color LaserJet CP4005",
+      "fixed": "46.190.3"
+    },
+    {
+      "product": "HP Color LaserJet CP4020 Series",
+      "fixed": "07.111.0"
+    },
+    {
+      "product": "HP Color LaserJet CP4520 Series",
+      "fixed": "07.111.0"
+    },
+    {
+      "product": "HP Color LaserJet CP5225n",
+      "fixed": "20111220"
+    },
+    {
+      "product": "HP Color LaserJet CP6015",
+      "fixed": "04.151.0"
+    },
+    {
+      "product": "hp LaserJet 4240",
+      "fixed": "08.220.3"
+    },
+    {
+      "product": "hp LaserJet 4250",
+      "fixed": "08.220.3"
+    },
+    {
+      "product": "hp LaserJet 4345 mfp",
+      "fixed": "09.270.1"
+    },
+    {
+      "product": "hp LaserJet 4350",
+      "fixed": "08.220.3"
+    },
+    {
+      "product": "HP LaserJet 5200",
+      "fixed": "08.181.1"
+    },
+    {
+      "product": "hp LaserJet 9040",
+      "fixed": "08.221.5"
+    },
+    {
+      "product": "hp LaserJet 9050",
+      "fixed": "08.221.5"
+    },
+    {
+      "product": "HP LaserJet CM1415fnw",
+      "fixed": "20120216"
+    },
+    {
+      "product": "HP LaserJet CP1525nw",
+      "fixed": "20111215"
+    },
+    {
+      "product": "HP LaserJet M3027 MFP",
+      "fixed": "48.241.2"
+    },
+    {
+      "product": "HP LaserJet M3035 MFP",
+      "fixed": "48.241.2"
+    },
+    {
+      "product": "HP LaserJet M4345 MFP",
+      "fixed": "48.241.2"
+    },
+    {
+      "product": "HP LaserJet P2035n",
+      "fixed": "20120105"
+    },
+    {
+      "product": "HP LaserJet P2055dn",
+      "fixed": "20120131"
+    },
+    {
+      "product": "HP LaserJet P2055x",
+      "fixed": "20120131"
+    },
+    {
+      "product": "HP LaserJet P3005",
+      "fixed": "02.150.1"
+    },
+    {
+      "product": "HP LaserJet P3010 Series",
+      "fixed": "07.130.7"
+    },
+    {
+      "product": "HP LaserJet P4014",
+      "fixed": "04.160.9"
+    },
+    {
+      "product": "HP LaserJet P4015",
+      "fixed": "04.160.9"
+    },
+    {
+      "product": "HP LaserJet P4515",
+      "fixed": "04.160.9"
+    },
+    {
+      "product": "HP LaserJet Professional M1212nf MFP",
+      "fixed": "20120206"
+    },
+    {
+      "product": "HP LaserJet Professional M1217nfw MFP",
+      "fixed": "20120206"
+    },
+    {
+      "product": "HP LaserJet Professional P1606dn",
+      "fixed": "20120130"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "vendor": "HP",
+  "vendor_id": "HPSBPI02938",
+  "title": "HP printer security bulletin HPSBPI02938",
+  "url": "https://support.hp.com/us-en/document/ish_10354039-10354068-16/hpsbpi02938",
+  "published": "2013-07-03",
+  "published_note": "Earliest fixed-firmware date in the HP Security report, not the bulletin's own date",
+  "cvss": 5,
+  "cves": [],
+  "reviewed": {
+    "by": "HP Security report (model level)",
+    "at": "2026-12-03"
+  },
+  "extracted": {
+    "by": "report",
+    "at": "2026-12-03",
+    "source": "HP Security_no_Customer_info.xlsx"
+  },
+  "products": [
+    {
+      "product": "HP Color LaserJet CM1312nfi MFP",
+      "fixed": "20130920"
+    },
+    {
+      "product": "HP Color LaserJet CM2320nf MFP",
+      "fixed": "20130920"
+    },
+    {
+      "product": "HP Color LaserJet CP1518ni",
+      "fixed": "20130923"
+    },
+    {
+      "product": "HP Color LaserJet CP2025dn",
+      "fixed": "20130923"
+    },
+    {
+      "product": "HP Color LaserJet CP2025n",
+      "fixed": "20130923"
+    },
+    {
+      "product": "HP Color LaserJet CP5225dn",
+      "fixed": "20130816"
+    },
+    {
+      "product": "HP Color LaserJet CP5225n",
+      "fixed": "20130816"
+    },
+    {
+      "product": "HP LaserJet 100 colorMFP M175nw",
+      "fixed": "20131028"
+    },
+    {
+      "product": "HP LaserJet 400 color M451dn",
+      "fixed": "20130815"
+    },
+    {
+      "product": "HP LaserJet 400 color M451dw",
+      "fixed": "20130815"
+    },
+    {
+      "product": "HP LaserJet 400 color M451nw",
+      "fixed": "20130815"
+    },
+    {
+      "product": "HP LaserJet 400 colorMFP M475dn",
+      "fixed": "20131028"
+    },
+    {
+      "product": "HP LaserJet 400 colorMFP M475dw",
+      "fixed": "20131028"
+    },
+    {
+      "product": "HP LaserJet CM1415fnw",
+      "fixed": "20131028"
+    },
+    {
+      "product": "HP LaserJet CP1025nw",
+      "fixed": "20130703"
+    },
+    {
+      "product": "HP LaserJet CP1525nw",
+      "fixed": "20131028"
+    },
+    {
+      "product": "HP LaserJet M1536dnf MFP",
+      "fixed": "20130815"
+    },
+    {
+      "product": "HP LaserJet Professional M1212nf MFP",
+      "fixed": "20130912"
+    },
+    {
+      "product": "HP LaserJet Professional M1217nfw MFP",
+      "fixed": "20130912"
+    },
+    {
+      "product": "HP LaserJet Professional P 1102w",
+      "fixed": "20130703"
+    },
+    {
+      "product": "HP LaserJet Professional P1606dn",
+      "fixed": "20130703"
+    }
+  ]
+}
