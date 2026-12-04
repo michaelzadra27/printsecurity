@@ -3,7 +3,6 @@
 // that downloads the workbook and opens the print dialog for the PDF.
 import { Fragment, useMemo, useState } from "react";
 import { byAdvisory, byModel, countBy, endingSoon, ENDING_MONTHS, STATUS, STATUS_ORDER, type DeviceResult, type ModelRollup, type Status } from "@/report/analyze";
-import { OFFLINE_DAYS } from "@/report/columns";
 import { exportWorkbook } from "./export";
 
 type Tab = "summary" | "actions" | "devices" | "advisories";
@@ -122,7 +121,6 @@ function Summary(c: Ctx & { onOpen?: (t: Tab) => void; print?: boolean }) {
   const act = (counts.get("eos") ?? 0) + (counts.get("update") ?? 0) + (counts.get("check") ?? 0) + (counts.get("ending") ?? 0);
   const exploited = r.filter((d) => d.exploited).length;
   const critical = r.filter((d) => (d.worstOpenCvss ?? 0) >= 9).length;
-  const offlineN = r.filter((d) => d.offline).length;
 
   const makes = [...countBy(r, (d) => d.modelMake ?? d.make ?? "Other")].sort((a, b) => b[1] - a[1]);
   const maxMake = makes[0]?.[1] ?? 1;
@@ -151,12 +149,6 @@ function Summary(c: Ctx & { onOpen?: (t: Tab) => void; print?: boolean }) {
             Prepared {fmt(c.today)} · {r.length} devices · {c.models.length} models · security data as of {fmt(c.asOf)}
             {c.excluded > 0 && ` · ${c.excluded} device${c.excluded === 1 ? "" : "s"} left out (no confirmed model)`}
           </p>
-          {offlineN > 0 && (
-            <p className="sum-off">
-              <span className="pill off">Likely offline</span> {offlineN} device{offlineN === 1 ? " hasn't" : "s haven't"} reported in over {OFFLINE_DAYS} days. {offlineN === 1 ? "It's" : "They're"} still
-              counted below; confirm {offlineN === 1 ? "it's" : "they're"} in service before acting.
-            </p>
-          )}
         </div>
         <div className="sum-big">
           <span className="n tabular">{act}</span>
@@ -379,7 +371,7 @@ function Actions({ models, print }: { models: ModelRollup[]; print?: boolean }) 
                         </td>
                         <td className="num">
                           {print ? (
-                            <span className="mono serials">{ds.map((d) => (d.serial ?? `row ${d.row}`) + (d.offline ? " (offline)" : "")).join(", ")}</span>
+                            <span className="mono serials">{ds.map((d) => d.serial ?? `row ${d.row}`).join(", ")}</span>
                           ) : (
                             <button type="button" className="linkish" onClick={() => setOpen(open === id ? null : id)}>
                               {open === id ? "Hide devices" : "Devices"}
@@ -416,7 +408,6 @@ function DeviceMini({ ds }: { ds: DeviceResult[] }) {
           <th>IP</th>
           <th>Hostname</th>
           <th>Location</th>
-          <th>Last seen</th>
         </tr>
       </thead>
       <tbody>
@@ -427,10 +418,6 @@ function DeviceMini({ ds }: { ds: DeviceResult[] }) {
             <td className="mono">{d.ip ?? ""}</td>
             <td className="mono">{d.hostname ?? ""}</td>
             <td>{d.location ?? ""}</td>
-            <td className="mono nowrap">
-              {d.lastSeen ?? "—"}
-              {d.offline && <span className="pill off">Likely offline</span>}
-            </td>
           </tr>
         ))}
       </tbody>
@@ -443,12 +430,9 @@ function DeviceMini({ ds }: { ds: DeviceResult[] }) {
 function Devices({ results, print }: { results: DeviceResult[]; print?: boolean }) {
   const [st, setSt] = useState<Status | "all">("all");
   const [q, setQ] = useState("");
-  const [off, setOff] = useState(false);
   const counts = countBy(results, (d) => d.status);
-  const offlineN = results.filter((d) => d.offline).length;
   const rows = [...results]
     .filter((d) => print || st === "all" || d.status === st)
-    .filter((d) => print || !off || d.offline)
     .filter((d) => print || !q || [d.serial, d.modelName, d.ip, d.location, d.hostname, d.firmware].some((v) => v?.toLowerCase().includes(q.toLowerCase())))
     .sort((a, b) => STATUS[a.status].rank - STATUS[b.status].rank || a.modelName.localeCompare(b.modelName));
   return (
@@ -469,11 +453,6 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
                 <i className={`dot st-${s}`} /> {STATUS[s].label} {counts.get(s)}
               </button>
             ))}
-            {offlineN > 0 && (
-              <button type="button" className="chip" aria-current={off} onClick={() => setOff((o) => !o)} title={`No reading in ${OFFLINE_DAYS}+ days`}>
-                Likely offline {offlineN}
-              </button>
-            )}
           </div>
           <input className="rp-filter" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter by serial, model, firmware, IP, location…" />
         </div>
@@ -487,7 +466,6 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
             <th>Firmware</th>
             <th>IP</th>
             <th>Location</th>
-            <th>Last seen</th>
             <th>End of support</th>
             <th className="num">Open</th>
             <th className="num">Worst</th>
@@ -500,14 +478,12 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
               <td className="nowrap">
                 <i className={`dot st-${d.status}`} /> {STATUS[d.status].label}
                 {d.exploited && <span className="pill kev">Exploited</span>}
-                {d.offline && <span className="pill off">Likely offline</span>}
               </td>
               <td className="mono">{d.serial ?? `row ${d.row}`}</td>
               <td>{d.modelName}</td>
               <td className="mono">{d.firmware ?? "—"}</td>
               <td className="mono">{d.ip ?? ""}</td>
               <td>{d.location ?? ""}</td>
-              <td className="mono">{d.lastSeen ?? ""}</td>
               <td className="mono">{d.endOfSupport ?? "—"}</td>
               <td className="num">{d.open.length || ""}</td>
               <td className="num mono">{d.worstOpenCvss != null ? d.worstOpenCvss.toFixed(1) : ""}</td>

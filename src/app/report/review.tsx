@@ -1,7 +1,7 @@
 "use client";
 // Step 2: check what was read and how each model name matched, fix or drop what's wrong, then build.
 import { useEffect, useState } from "react";
-import { daysBetween, OFFLINE_DAYS, type Device, type ParsedSheet } from "@/report/columns";
+import type { Device, ParsedSheet } from "@/report/columns";
 import type { ModelInfo } from "@/report/types";
 
 export interface Group {
@@ -24,7 +24,7 @@ interface Props {
   groups: Group[];
   models: Record<string, ModelInfo>;
   onRemoveGroup: (id: string) => void;
-  onRemoveDevices: (rows: number[]) => void;
+  onRemoveDevice: (row: number) => void;
   onAccept: (id: string) => void;
   onPick: (id: string, key: string) => Promise<void>;
   onContinue: () => void;
@@ -37,9 +37,7 @@ export function Review(p: Props) {
   const noFw = p.devices.filter((d) => d.model && !d.firmware).length;
   const ready = matched.reduce((n, g) => n + g.count, 0);
   const left = p.devices.length - ready;
-  const offline = p.devices.filter((d) => d.offline);
   const [showDevices, setShowDevices] = useState(false);
-  const [onlyOffline, setOnlyOffline] = useState(false);
   const [filter, setFilter] = useState("");
 
   const cols = Object.entries(p.sheet.columns)
@@ -72,10 +70,6 @@ export function Review(p: Props) {
         <div>
           <dt>No firmware</dt>
           <dd>{noFw}</dd>
-        </div>
-        <div className={offline.length ? "warn" : undefined}>
-          <dt>Likely offline</dt>
-          <dd>{offline.length}</dd>
         </div>
       </dl>
 
@@ -143,7 +137,7 @@ export function Review(p: Props) {
                   <td className="dim mono">{d.serial ?? ""}</td>
                   <td className="dim">Left out of the report</td>
                   <td className="num">
-                    <button type="button" className="linkish" onClick={() => p.onRemoveDevices([d.row])}>
+                    <button type="button" className="linkish" onClick={() => p.onRemoveDevice(d.row)}>
                       Remove
                     </button>
                   </td>
@@ -210,36 +204,6 @@ export function Review(p: Props) {
         </table>
       </div>
 
-      {offline.length > 0 && (
-        <div className="panel">
-          <div className="panel-h">
-            <h2>Likely offline</h2>
-            <span className="meta">
-              No reading in {OFFLINE_DAYS}+ days before {p.sheet.asOf}
-            </span>
-          </div>
-          <p className="act-intro">
-            {offline.length} device{offline.length === 1 ? " hasn't" : "s haven't"} reported in over {OFFLINE_DAYS} days. They may be unplugged, moved to another
-            network, or gone. They stay in the report marked <b>Likely offline</b> unless you remove them.
-          </p>
-          <div className="rp-off-actions">
-            <button
-              type="button"
-              className="linkish"
-              onClick={() => {
-                setShowDevices(true);
-                setOnlyOffline(true);
-              }}
-            >
-              Show them
-            </button>
-            <button type="button" className="linkish" onClick={() => confirm(`Remove ${offline.length} likely offline devices from the report?`) && p.onRemoveDevices(offline.map((d) => d.row))}>
-              Remove all {offline.length}
-            </button>
-          </div>
-        </div>
-      )}
-
       <div className="panel">
         <div className="panel-h">
           <h2>Devices</h2>
@@ -249,14 +213,7 @@ export function Review(p: Props) {
         </div>
         {showDevices && (
           <>
-            <div className="dev-tools">
-              <input className="rp-filter" value={filter} onChange={(e) => setFilter(e.target.value)} placeholder="Filter by serial, model, IP, location…" />
-              {offline.length > 0 && (
-                <label className="rp-check">
-                  <input type="checkbox" checked={onlyOffline} onChange={(e) => setOnlyOffline(e.target.checked)} /> Only likely offline ({offline.length})
-                </label>
-              )}
-            </div>
+            <input className="rp-filter" value={filter} onChange={(e) => setFilter(e.target.value)} placeholder="Filter by serial, model, IP, location…" />
             <table className="t rp-t compact">
               <thead>
                 <tr>
@@ -266,13 +223,11 @@ export function Review(p: Props) {
                   <th>Firmware</th>
                   <th>IP</th>
                   <th>Location</th>
-                  <th>Last seen</th>
                   <th />
                 </tr>
               </thead>
               <tbody>
                 {p.devices
-                  .filter((d) => !onlyOffline || d.offline)
                   .filter((d) => !filter || [d.serial, d.model, d.make, d.ip, d.location, d.hostname].some((v) => v?.toLowerCase().includes(filter.toLowerCase())))
                   .map((d) => (
                     <tr key={d.row}>
@@ -284,16 +239,8 @@ export function Review(p: Props) {
                       <td className="mono">{d.firmware ?? <span className="dim">—</span>}</td>
                       <td className="mono">{d.ip ?? ""}</td>
                       <td>{d.location ?? ""}</td>
-                      <td className="mono nowrap">
-                        {d.lastSeen ?? <span className="dim">—</span>}
-                        {d.offline && (
-                          <span className="pill off" title={`${daysBetween(d.lastSeen!, p.sheet.asOf!)} days without a reading`}>
-                            Likely offline
-                          </span>
-                        )}
-                      </td>
                       <td className="num">
-                        <button type="button" className="linkish" onClick={() => p.onRemoveDevices([d.row])}>
+                        <button type="button" className="linkish" onClick={() => p.onRemoveDevice(d.row)}>
                           Remove
                         </button>
                       </td>
