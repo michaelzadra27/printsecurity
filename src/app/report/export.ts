@@ -1,6 +1,7 @@
 // One workbook with everything: Summary, Actions, Devices, Findings (device × advisory), Advisories.
 // Built in the browser from what's in memory and handed straight to the download.
 import * as XLSX from "xlsx";
+import { OFFLINE_DAYS } from "@/report/columns";
 import { byAdvisory, countBy, endingSoon, ENDING_MONTHS, STATUS, STATUS_ORDER, type DeviceResult, type ModelRollup, type Status } from "@/report/analyze";
 
 interface Ctx {
@@ -47,6 +48,7 @@ export function exportWorkbook(c: Ctx) {
     ["Exposed to exploited-in-the-wild flaws", r.filter((d) => d.exploited).length],
     ["Open critical (CVSS 9+)", r.filter((d) => (d.worstOpenCvss ?? 0) >= 9).length],
     [`Support ending within ${ENDING_MONTHS} months`, r.filter((d) => endingSoon(d.endOfSupport, c.today)).length],
+    [`Likely offline (no reading in ${OFFLINE_DAYS}+ days)`, r.filter((d) => d.offline).length],
     [],
     ["Manufacturer", "Devices", ...STATUS_ORDER.map((s) => STATUS[s].label)],
     ...[...countBy(r, (d) => d.modelMake ?? d.make ?? "Other")]
@@ -82,14 +84,14 @@ export function exportWorkbook(c: Ctx) {
           : s === "check"
             ? [...new Set(ds.flatMap((d) => d.open.map((f) => f.advisory.vendorId)))].join(", ")
             : `End of support ${m.endOfSupport ?? "—"}`;
-      act.push([STATUS[s].action, m.name, ds.length, detail, ds.map((d) => d.serial ?? `row ${d.row}`).join(", ")]);
+      act.push([STATUS[s].action, m.name, ds.length, detail, ds.map((d) => (d.serial ?? `row ${d.row}`) + (d.offline ? " (offline)" : "")).join(", ")]);
     }
   }
   XLSX.utils.book_append_sheet(wb, sheet(act, [28, 40, 9, 60, 60], 0), "Actions");
 
   // Devices
   const dev: Cell[][] = [
-    ["Status", "Action", "Serial", "Make", "Model (file)", "Matched model", "Model key", "Firmware", "Firmware target", "IP", "Hostname", "Location", "Asset", "End of support", "Grade", "Open advisories", "Worst open CVSS", "Exploited", "Open advisory IDs", "File row"],
+    ["Status", "Action", "Serial", "Make", "Model (file)", "Matched model", "Model key", "Firmware", "Firmware target", "IP", "Hostname", "Location", "Asset", "Last seen", "Likely offline", "End of support", "Grade", "Open advisories", "Worst open CVSS", "Exploited", "Open advisory IDs", "File row"],
     ...[...r]
       .sort((a, b) => STATUS[a.status].rank - STATUS[b.status].rank || a.modelName.localeCompare(b.modelName))
       .map((d): Cell[] => [
@@ -106,6 +108,8 @@ export function exportWorkbook(c: Ctx) {
         d.hostname,
         d.location,
         d.asset,
+        d.lastSeen,
+        d.offline ? "Yes" : "",
         d.endOfSupport,
         d.grade,
         d.open.length,
@@ -115,16 +119,17 @@ export function exportWorkbook(c: Ctx) {
         d.row,
       ]),
   ];
-  XLSX.utils.book_append_sheet(wb, sheet(dev, [16, 40, 16, 12, 30, 34, 11, 30, 26, 15, 18, 20, 12, 13, 7, 9, 9, 9, 40, 8], 0), "Devices");
+  XLSX.utils.book_append_sheet(wb, sheet(dev, [16, 40, 16, 12, 30, 34, 11, 30, 26, 15, 18, 20, 12, 12, 9, 13, 7, 9, 9, 9, 40, 8], 0), "Devices");
 
   // Findings: one row per open advisory per device
-  const fin: Cell[][] = [["Serial", "Model", "Firmware", "Advisory", "Vendor", "Title", "CVSS", "Severity", "Exploited", "Finding", "Fixed in", "Link"]];
+  const fin: Cell[][] = [["Serial", "Model", "Firmware", "Likely offline", "Advisory", "Vendor", "Title", "CVSS", "Severity", "Exploited", "Finding", "Fixed in", "Link"]];
   for (const d of r) {
     for (const f of d.open) {
       fin.push([
         d.serial ?? `row ${d.row}`,
         d.modelName,
         d.firmware,
+        d.offline ? "Yes" : "",
         f.advisory.vendorId,
         f.advisory.vendor,
         f.advisory.title,
@@ -137,7 +142,7 @@ export function exportWorkbook(c: Ctx) {
       ]);
     }
   }
-  XLSX.utils.book_append_sheet(wb, sheet(fin, [16, 34, 28, 16, 10, 50, 7, 10, 9, 22, 30, 50], 0), "Findings");
+  XLSX.utils.book_append_sheet(wb, sheet(fin, [16, 34, 28, 9, 16, 10, 50, 7, 10, 9, 22, 30, 50], 0), "Findings");
 
   // Advisories
   const adv: Cell[][] = [

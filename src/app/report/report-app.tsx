@@ -151,8 +151,9 @@ export function ReportApp({ user }: { user: string }) {
             setDevices((ds) => ds.filter((d) => groupKey(d) !== id));
             setGroups((gs) => gs.filter((g) => g.id !== id));
           }}
-          onRemoveDevice={(row) => {
-            const next = devices.filter((d) => d.row !== row);
+          onRemoveDevices={(rows) => {
+            const drop = new Set(rows);
+            const next = devices.filter((d) => !drop.has(d.row));
             setDevices(next);
             setGroups((gs) =>
               gs.flatMap((g) => {

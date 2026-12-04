@@ -379,3 +379,10 @@ table.t.compact td, table.t.compact th { padding-top: 7px; padding-bottom: 7px; 
   .print-only .sum-method { font-size: 10px; }
   a { text-decoration: none; }
 }
+
+/* likely offline: a flag beside the status, not a status of its own */
+.pill.off { margin-left: 8px; font-size: 10px; background: transparent; border: 1px dashed var(--ink-3); color: var(--ink-3); padding: 3px 5px; }
+.sum-off { margin-top: 8px; font-size: 13px; color: var(--ink-2); }
+.sum-off .pill.off { margin: 0 6px 0 0; }
+.rp-off-actions { display: flex; gap: 18px; padding: 0 0 14px; }
+.rp-check { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; color: var(--ink-2); white-space: nowrap; }
