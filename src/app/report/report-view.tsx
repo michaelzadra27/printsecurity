@@ -78,12 +78,14 @@ export function ReportView(p: Props) {
         <div className="pg">
           <Actions models={models} print />
         </div>
-        <div className="pg">
+        {/* Advisories flow straight on after Actions; no forced page break, so short sections don't leave half-empty pages. */}
+        <div className="pg-flow">
           <Advisories advisories={advisories} total={p.results.length} print />
         </div>
-        <div className="pg">
-          <Devices results={p.results} print />
-        </div>
+        <p className="print-note">
+          The full device list ({p.results.length} devices, with firmware, IP, location and per-device action) is in the Excel workbook exported with this
+          report.
+        </p>
       </div>
     </>
   );
@@ -335,7 +337,7 @@ function Actions({ models, print }: { models: ModelRollup[]; print?: boolean }) 
               </span>
             </div>
             <p className="act-intro">{intro}</p>
-            <table className="t rp-t">
+            <table className={`t rp-t${print ? " act-t" : ""}`}>
               <thead>
                 <tr>
                   <th>Model</th>
@@ -369,7 +371,7 @@ function Actions({ models, print }: { models: ModelRollup[]; print?: boolean }) 
                             <span className="mono">{fmt(m.endOfSupport)}</span>
                           )}
                         </td>
-                        <td className="num">
+                        <td className={print ? undefined : "num"}>
                           {print ? (
                             <span className="mono serials">{ds.map((d) => d.serial ?? `row ${d.row}`).join(", ")}</span>
                           ) : (
