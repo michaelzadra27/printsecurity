@@ -1,0 +1,247 @@
+{
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "vendor": "Ricoh",
+  "vendor_id": "JVNDB-2024-000117",
+  "vendor_refs": [
+    "ricoh-2024-000011"
+  ],
+  "title": "Web Image Monitor buffer overflow: denial of service or settings changes",
+  "url": "https://www.ricoh.com/products/security/vulnerabilities/vul?id=ricoh-2024-000011",
+  "published": "2024-10-31",
+  "cvss": 7.7,
+  "cves": [
+    "CVE-2024-47939"
+  ],
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "ReplaceTheBase src/engine/security/bulletins.ts (researched 2026-11-25)"
+  },
+  "products": [
+    {
+      "product": "Ricoh IM C2000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C2500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C3000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C3500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C4500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C5500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C6000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C300",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C400",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C530",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C6500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM C8000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 2500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 3000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 3500",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 4000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 5000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 6000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 350",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 430",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 550",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 600",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 7000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 8000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 9000",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh IM 2702",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 2555",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 3055",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 3555",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 4055",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 5055",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 6055",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP C306",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP C307",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP C406",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP C407",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 501",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 601",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 402",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 6503",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 7503",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh MP 9003",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh P 501",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh P 502",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh P 800",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh P 801",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh P C600",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C340",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C342",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C352",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C360",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C435",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C440",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C840",
+      "affected": "see vendor table"
+    },
+    {
+      "product": "Ricoh SP C842",
+      "affected": "see vendor table"
+    }
+  ],
+  "notes": "Ricoh advisory ricoh-2024-000011. The fix is in the Web Support / Printer firmware components, which the UDCA firmware field doesn't show, so no fixed version is recorded: devices show as 'Verify firmware'."
+}

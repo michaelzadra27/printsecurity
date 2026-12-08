@@ -1,0 +1,432 @@
+{
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "vendor": "Konica Minolta",
+  "vendor_id": "JVNDB-2025-012659",
+  "vendor_refs": [
+    "km-2025-0004"
+  ],
+  "title": "Malformed S/MIME certificate import stops Web Connection (denial of service)",
+  "url": "https://www.konicaminolta.com/global-en/security/advisory/pdf/km-2025-0004.pdf",
+  "published": "2025-08-29",
+  "cvss": 4.3,
+  "cves": [
+    "CVE-2025-54777"
+  ],
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "Konica Minolta advisory km-2025-0004 PDF (29 Aug 2025)"
+  },
+  "products": [
+    {
+      "product": "bizhub C751i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C651i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C551i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C451i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C361i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C301i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C251i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C4051i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C3351i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C4001i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C3301i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C3321i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 751i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 651i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 551i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 451i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 361i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 301i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 4751i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 4051i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 4701i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C750i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C650i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C550i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C450i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C360i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C300i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C250i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C287i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C257i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C227i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C4050i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C3350i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C4000i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C3300i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C3320i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 950i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 850i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 750i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 650i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 550i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 450i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 360i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 300i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 306i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 266i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 246i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 226i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 4750i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 4050i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub 4700i",
+      "affected": "G00-RE or earlier; also G00-RF",
+      "fixed": "GC2-RE or G00-S7"
+    },
+    {
+      "product": "bizhub C759",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C659",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C658",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C558",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C458",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub 958",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub 808",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub 758",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub 658e",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub 558e",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub 458e",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C287",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C227",
+      "affected": "GCQ-Y2 or earlier",
+      "fixed": "GCR-Y2 or G00-YE"
+    },
+    {
+      "product": "bizhub C368",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub C308",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub C258",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 558",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 458",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 368",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 308",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub C3851",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub C3851FS",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub C3351",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 4752",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 4052",
+      "affected": "GCQ-X4 or earlier",
+      "fixed": "GCR-X4 or G00-YE"
+    },
+    {
+      "product": "bizhub 368e",
+      "affected": "GCQ-X8 or earlier",
+      "fixed": "GCR-X8 or G00-YE"
+    },
+    {
+      "product": "bizhub 308e",
+      "affected": "GCQ-X8 or earlier",
+      "fixed": "GCR-X8 or G00-YE"
+    },
+    {
+      "product": "bizhub 367",
+      "affected": "GCQ-Y3 or earlier",
+      "fixed": "GCR-Y3 or G00-YE"
+    },
+    {
+      "product": "bizhub 287",
+      "affected": "GCQ-Y3 or earlier",
+      "fixed": "GCR-Y3 or G00-YE"
+    },
+    {
+      "product": "bizhub 227",
+      "affected": "GCQ-Y3 or earlier",
+      "fixed": "GCR-Y3 or G00-YE"
+    }
+  ],
+  "notes": "Vendor advisory km-2025-0004, attached to the JVN record for the same CVE. Fixed = the vendor's 'or later' build, or the latest mainline (G00) release; a G00 device compares against the G00 release, a GCx device against the GCx build. G00-RF is affected even though it is newer than G00-RE."
+}

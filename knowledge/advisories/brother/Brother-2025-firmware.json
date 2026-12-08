@@ -1,0 +1,3037 @@
+{
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "vendor": "Brother",
+  "vendor_id": "Brother-2025-firmware",
+  "vendor_refs": [
+    "faq00100846_000"
+  ],
+  "title": "Crash, SSRF and credential-disclosure flaws fixed in 2025 firmware",
+  "url": "https://support.brother.com/g/s/id/security/CVE-2017-9765.pdf",
+  "published": "2025-06-25",
+  "cvss": 7.5,
+  "cves": [
+    "CVE-2024-51979",
+    "CVE-2024-51980",
+    "CVE-2024-51981",
+    "CVE-2024-51982",
+    "CVE-2024-51983",
+    "CVE-2024-51984"
+  ],
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "ReplaceTheBase src/engine/security/bulletins.ts (researched 2026-11-25); Brother 2025 model table"
+  },
+  "products": [
+    {
+      "product": "Brother DCP-1610W",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1610WE",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1610WR",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1612W",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1612WE",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1612WR",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1615NW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother DCP-1616NW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother DCP-1617NW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother DCP-1618W",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother DCP-1622WE",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1623WE",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-1623WR",
+      "affected": "below Ver.ZC",
+      "fixed": "Ver.ZC"
+    },
+    {
+      "product": "Brother DCP-7090DW",
+      "affected": "below Ver.N",
+      "fixed": "Ver.N"
+    },
+    {
+      "product": "Brother DCP-7180DN",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother DCP-7189DW",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother DCP-7190DN",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother DCP-7190DW",
+      "affected": "below Ver.N",
+      "fixed": "Ver.N"
+    },
+    {
+      "product": "Brother DCP-7195DW",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother DCP-9030CDN",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother DCP-B7520DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-B7530DN",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother DCP-B7535DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-B7548W",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7558W",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7578DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7600D",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-B7600DB",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-B7608W",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7620DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-B7620DWB",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-B7628DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7638DN",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7640DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-B7640DWB",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-B7648DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-B7650DW",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother DCP-B7658DW",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother DCP-C1210N",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-C421W",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother DCP-J1050DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother DCP-J1100DW",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother DCP-J1140DW",
+      "affected": "below Ver.1.14",
+      "fixed": "Ver.1.14"
+    },
+    {
+      "product": "Brother DCP-J1200N",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-J1200W",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-J1200WE",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-J1203N",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1260W",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1270N",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1310DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1313DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1360DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1460DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother DCP-J1700DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother DCP-J1800N",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother DCP-J4140N",
+      "affected": "below Ver.1.12",
+      "fixed": "Ver.1.12"
+    },
+    {
+      "product": "Brother DCP-J4143N",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-J4543N",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-J526N",
+      "affected": "below Ver.1.12",
+      "fixed": "Ver.1.12"
+    },
+    {
+      "product": "Brother DCP-J528N",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother DCP-J572DW",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother DCP-J572N",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother DCP-J577N",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother DCP-J582N",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother DCP-J772DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother DCP-J774DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother DCP-J914N",
+      "affected": "below Ver.1.12",
+      "fixed": "Ver.1.12"
+    },
+    {
+      "product": "Brother DCP-J915N",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-J928N-W/B",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-J972N",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-J973N-W/B",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-J978N-W/B",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-J981N",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-J982N-W/B",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-J987N-W/B",
+      "affected": "below Ver.G",
+      "fixed": "Ver.G"
+    },
+    {
+      "product": "Brother DCP-J988N",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother DCP-L1630W",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-L1632W",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-L1638W",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-L1848W",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-L2508DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L2518DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L2520DW",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother DCP-L2520DWR",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother DCP-L2530DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2530DWR",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2531DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2532DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2535DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2537DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2540DN",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-L2540DNR",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-L2540DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-L2541DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother DCP-L2548DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L2550DN",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2550DNR",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2550DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2551DN",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2551DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2552DN",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother DCP-L2560DW",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother DCP-L2560DWR",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother DCP-L2600D",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2600DW",
+      "affected": "below Ver.1.10",
+      "fixed": "Ver.1.10"
+    },
+    {
+      "product": "Brother DCP-L2605DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2620DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2622DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2625DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2627DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2627DWE",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2627DWXL",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2628DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L2640DN",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2640DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2647DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-L2648DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L2660DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother DCP-L2665DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother DCP-L2680DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother DCP-L3510CDW",
+      "affected": "below Ver.ZB",
+      "fixed": "Ver.ZB"
+    },
+    {
+      "product": "Brother DCP-L3515CDW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L3517CDW",
+      "affected": "below Ver.ZB",
+      "fixed": "Ver.ZB"
+    },
+    {
+      "product": "Brother DCP-L3520CDW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L3520CDWE",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L3528CDW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother DCP-L3550CDW",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother DCP-L3551CDW",
+      "affected": "below Ver.ZB",
+      "fixed": "Ver.ZB"
+    },
+    {
+      "product": "Brother DCP-L3555CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother DCP-L3560CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother DCP-L3568CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother DCP-L5500DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L5502DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L5510DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L5510DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L5512DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L5518DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L5600DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L5602DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L5610DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L5650DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L5652DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L5660DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L5662DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother DCP-L6600DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother DCP-L8410CDW",
+      "affected": "below Ver.ZL",
+      "fixed": "Ver.ZL"
+    },
+    {
+      "product": "Brother DCP-T220",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T225",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T226",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T230",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-T236",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-T238",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-T420W",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T425W",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T426W",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T428W",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother DCP-T430W",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-T435W",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-T436W",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-T439W",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother DCP-T510W",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother DCP-T520W",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother DCP-T525W",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother DCP-T530DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-T535DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-T536DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-T580DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-T583DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-T710W",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother DCP-T720DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-T725DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-T730DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-T735DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-T780DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother DCP-T820DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-T825DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother DCP-T830DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother DCP-T835DW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother FAX-L2700DN",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother FAX-L2710DN",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother FAX-L2800DW",
+      "affected": "below Ver.1.10",
+      "fixed": "Ver.1.10"
+    },
+    {
+      "product": "Brother HL-1210W",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1210WE",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1210WR",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1211W",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1212W",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1212WE",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1212WR",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1218W",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1222WE",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1223WE",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-1223WR",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother HL-2560DN",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-2569DW",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-2590DN",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-2595DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-3160CDW",
+      "affected": "below Ver.1.41",
+      "fixed": "Ver.1.41"
+    },
+    {
+      "product": "Brother HL-3190CDW",
+      "affected": "below Ver.1.38",
+      "fixed": "Ver.1.38"
+    },
+    {
+      "product": "Brother HL-5590DN",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-5595DN",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-5595DNH",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-B2050DN",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-B2080DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-B2100D",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-B2100DB",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-B2150W",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-B2158W",
+      "affected": "below Ver.1.14",
+      "fixed": "Ver.1.14"
+    },
+    {
+      "product": "Brother HL-B2180DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-B2180DWB",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-B2181DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-B2188DW",
+      "affected": "below Ver.1.14",
+      "fixed": "Ver.1.14"
+    },
+    {
+      "product": "Brother HL-EX415DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-EX470W",
+      "affected": "below Ver.1.24",
+      "fixed": "Ver.1.24"
+    },
+    {
+      "product": "Brother HL-J6000CDW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother HL-J6000DW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother HL-J6010DW",
+      "affected": "below Ver.1.30",
+      "fixed": "Ver.1.30"
+    },
+    {
+      "product": "Brother HL-J6100DW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother HL-J7010CDW",
+      "affected": "below Ver.1.30",
+      "fixed": "Ver.1.30"
+    },
+    {
+      "product": "Brother HL-L1230W",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother HL-L1232W",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother HL-L1238W",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother HL-L1808W",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother HL-L2305W",
+      "affected": "below Ver.1.26",
+      "fixed": "Ver.1.26"
+    },
+    {
+      "product": "Brother HL-L2315DW",
+      "affected": "below Ver.1.26",
+      "fixed": "Ver.1.26"
+    },
+    {
+      "product": "Brother HL-L2325DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2340DW",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother HL-L2340DWR",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother HL-L2350DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2350DWR",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2351DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2352DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2357DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2360DN",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2360DNR",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2360DW",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2361DN",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2365DW",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2365DWR",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2366DW",
+      "affected": "below Ver.1.37",
+      "fixed": "Ver.1.37"
+    },
+    {
+      "product": "Brother HL-L2370DN",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2370DNR",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2370DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2370DWXL",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2371DN",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2372DN",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2375DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2375DWR",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2376DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2380DW",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother HL-L2385DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2386DW",
+      "affected": "below Ver.1.77",
+      "fixed": "Ver.1.77"
+    },
+    {
+      "product": "Brother HL-L2390DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother HL-L2395DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother HL-L2400DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2400DWE",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2405W",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2420DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2425DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2440DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2445DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2447DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2460DN",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2460DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2460DWXL",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2461DN",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2464DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother HL-L2465DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother HL-L2467DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L2475DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother HL-L2480DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L2865DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L3210CW",
+      "affected": "below Ver.1.41",
+      "fixed": "Ver.1.41"
+    },
+    {
+      "product": "Brother HL-L3215CW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother HL-L3220CDW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother HL-L3220CW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother HL-L3220CWE",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother HL-L3228CDW",
+      "affected": "below Ver.1.12",
+      "fixed": "Ver.1.12"
+    },
+    {
+      "product": "Brother HL-L3230CDN",
+      "affected": "below Ver.1.41",
+      "fixed": "Ver.1.41"
+    },
+    {
+      "product": "Brother HL-L3230CDW",
+      "affected": "below Ver.1.41",
+      "fixed": "Ver.1.41"
+    },
+    {
+      "product": "Brother HL-L3240CDW",
+      "affected": "below Ver.1.07",
+      "fixed": "Ver.1.07"
+    },
+    {
+      "product": "Brother HL-L3270CDW",
+      "affected": "below Ver.1.38",
+      "fixed": "Ver.1.38"
+    },
+    {
+      "product": "Brother HL-L3280CDW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L3288CDW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L3290CDW",
+      "affected": "below Ver.ZB",
+      "fixed": "Ver.ZB"
+    },
+    {
+      "product": "Brother HL-L3295CDW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L3300CDW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L5050DN",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5100DN",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5100DNT",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5102DW",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5200DW",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5200DWT",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5202DW",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L5210DN",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5210DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5210DWT",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5212DN",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5212DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5215DN",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5215DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L5218DN",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother HL-L5228DW",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother HL-L6200DW",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L6200DWT",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L6202DW",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L6210DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L6210DWT",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L6217DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother HL-L6250DN",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L6250DW",
+      "affected": "below Ver.1.84",
+      "fixed": "Ver.1.84"
+    },
+    {
+      "product": "Brother HL-L6300DW",
+      "affected": "below Ver.1.97",
+      "fixed": "Ver.1.97"
+    },
+    {
+      "product": "Brother HL-L6300DWT",
+      "affected": "below Ver.1.97",
+      "fixed": "Ver.1.97"
+    },
+    {
+      "product": "Brother HL-L6310DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6400DW",
+      "affected": "below Ver.1.97",
+      "fixed": "Ver.1.97"
+    },
+    {
+      "product": "Brother HL-L6400DWG",
+      "affected": "below Ver.1.43",
+      "fixed": "Ver.1.43"
+    },
+    {
+      "product": "Brother HL-L6400DWT",
+      "affected": "below Ver.1.97",
+      "fixed": "Ver.1.97"
+    },
+    {
+      "product": "Brother HL-L6402DW",
+      "affected": "below Ver.1.97",
+      "fixed": "Ver.1.97"
+    },
+    {
+      "product": "Brother HL-L6410DN",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6412DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6415DN",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6415DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6415DWT",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6418DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother HL-L6450DW",
+      "affected": "below Ver.1.97",
+      "fixed": "Ver.1.97"
+    },
+    {
+      "product": "Brother HL-L8230CDW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L8240CDW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L8245CDW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother HL-L8260CDN",
+      "affected": "below Ver.1.66",
+      "fixed": "Ver.1.66"
+    },
+    {
+      "product": "Brother HL-L8260CDW",
+      "affected": "below Ver.1.66",
+      "fixed": "Ver.1.66"
+    },
+    {
+      "product": "Brother HL-L8360CDW",
+      "affected": "below Ver.1.69",
+      "fixed": "Ver.1.69"
+    },
+    {
+      "product": "Brother HL-L8360CDWT",
+      "affected": "below Ver.1.69",
+      "fixed": "Ver.1.69"
+    },
+    {
+      "product": "Brother HL-L9310CDW",
+      "affected": "below Ver.1.69",
+      "fixed": "Ver.1.69"
+    },
+    {
+      "product": "Brother HL-L9410CDN",
+      "affected": "below Ver.1.24",
+      "fixed": "Ver.1.24"
+    },
+    {
+      "product": "Brother HL-L9430CDN",
+      "affected": "below Ver.1.24",
+      "fixed": "Ver.1.24"
+    },
+    {
+      "product": "Brother HL-L9470CDN",
+      "affected": "below Ver.1.24",
+      "fixed": "Ver.1.24"
+    },
+    {
+      "product": "Brother HL-T4000DW",
+      "affected": "below Ver.P",
+      "fixed": "Ver.P"
+    },
+    {
+      "product": "Brother MFC-1910W",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1910WE",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1911NW",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1911W",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1912WR",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1915W",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1916NW",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-1919NW",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother MFC-7880DN",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother MFC-7889DW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother MFC-7890DN",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-7895DW",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother MFC-8530DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-8540DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-9150CDN",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-9350CDW",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-B7715DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-B7720DN",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-B7800DN",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-B7810DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-B7810DWB",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-B7811DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-EX670",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother MFC-EX670W",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother MFC-EX910",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-EX915DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-J1010DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother MFC-J1012DW",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother MFC-J1170DW",
+      "affected": "below Ver.1.11",
+      "fixed": "Ver.1.11"
+    },
+    {
+      "product": "Brother MFC-J1205W",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother MFC-J1215W",
+      "affected": "below Ver.1.17",
+      "fixed": "Ver.1.17"
+    },
+    {
+      "product": "Brother MFC-J1260W",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother MFC-J1300DW",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother MFC-J1360DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother MFC-J1365DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother MFC-J1410DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother MFC-J1500N",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother MFC-J1605DN",
+      "affected": "below Ver.L",
+      "fixed": "Ver.L"
+    },
+    {
+      "product": "Brother MFC-J1800DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-J2330DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-J2340DW",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother MFC-J2730DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-J2740DW",
+      "affected": "below Ver.1.18",
+      "fixed": "Ver.1.18"
+    },
+    {
+      "product": "Brother MFC-J3530DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-J3540DW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-J3930DW",
+      "affected": "below Ver.ZA",
+      "fixed": "Ver.ZA"
+    },
+    {
+      "product": "Brother MFC-J3940DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-J4335DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4340DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4340DWE",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4345DWXL",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4350DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-J4355DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-J4440DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4440N",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother MFC-J4443N",
+      "affected": "below Ver.1.06",
+      "fixed": "Ver.1.06"
+    },
+    {
+      "product": "Brother MFC-J4535DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4540DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J4540N",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother MFC-J4550DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-J4555DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-J491DW",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother MFC-J4940DN",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother MFC-J497DW",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother MFC-J5330DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-J5335DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-J5340DW",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother MFC-J5340DWE",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother MFC-J5345DW",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother MFC-J5630CDW",
+      "affected": "below Ver.M",
+      "fixed": "Ver.M"
+    },
+    {
+      "product": "Brother MFC-J5730DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-J5740DW",
+      "affected": "below Ver.1.18",
+      "fixed": "Ver.1.18"
+    },
+    {
+      "product": "Brother MFC-J5800CDW",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother MFC-J5830DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-J5845DW",
+      "affected": "below Ver.P",
+      "fixed": "Ver.P"
+    },
+    {
+      "product": "Brother MFC-J5855DW",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother MFC-J5855DWXL",
+      "affected": "below Ver.1.28",
+      "fixed": "Ver.1.28"
+    },
+    {
+      "product": "Brother MFC-J5930DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-J5945DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J5955DW",
+      "affected": "below Ver.1.26",
+      "fixed": "Ver.1.26"
+    },
+    {
+      "product": "Brother MFC-J6530DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-J6535DW",
+      "affected": "below Ver.ZA",
+      "fixed": "Ver.ZA"
+    },
+    {
+      "product": "Brother MFC-J6540DW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-J6540DWE",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-J6555DW",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother MFC-J6555DWXL",
+      "affected": "below Ver.1.22",
+      "fixed": "Ver.1.22"
+    },
+    {
+      "product": "Brother MFC-J6580CDW",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother MFC-J6583CDW",
+      "affected": "below Ver.L",
+      "fixed": "Ver.L"
+    },
+    {
+      "product": "Brother MFC-J6730DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-J6740DW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-J690DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J6930DW",
+      "affected": "below Ver.ZA",
+      "fixed": "Ver.ZA"
+    },
+    {
+      "product": "Brother MFC-J6935DW",
+      "affected": "below Ver.ZA",
+      "fixed": "Ver.ZA"
+    },
+    {
+      "product": "Brother MFC-J6940DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-J6945DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J6947DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J6955DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J6957DW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J6959DW",
+      "affected": "below Ver.1.18",
+      "fixed": "Ver.1.18"
+    },
+    {
+      "product": "Brother MFC-J6980CDW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother MFC-J6983CDW",
+      "affected": "below Ver.P",
+      "fixed": "Ver.P"
+    },
+    {
+      "product": "Brother MFC-J6995CDW",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother MFC-J6997CDW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J6999CDW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J7100CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-J7300CDW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-J738DN",
+      "affected": "below Ver.N",
+      "fixed": "Ver.N"
+    },
+    {
+      "product": "Brother MFC-J738DWN",
+      "affected": "below Ver.N",
+      "fixed": "Ver.N"
+    },
+    {
+      "product": "Brother MFC-J739DN",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-J739DWN",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-J7500CDW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J7600CDW",
+      "affected": "below Ver.1.40",
+      "fixed": "Ver.1.40"
+    },
+    {
+      "product": "Brother MFC-J7700CDW",
+      "affected": "below Ver.1.18",
+      "fixed": "Ver.1.18"
+    },
+    {
+      "product": "Brother MFC-J805DW",
+      "affected": "below Ver.K",
+      "fixed": "Ver.K"
+    },
+    {
+      "product": "Brother MFC-J805DWXL",
+      "affected": "below Ver.K",
+      "fixed": "Ver.K"
+    },
+    {
+      "product": "Brother MFC-J815DWXL",
+      "affected": "below Ver.K",
+      "fixed": "Ver.K"
+    },
+    {
+      "product": "Brother MFC-J890DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J893N",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother MFC-J895DW",
+      "affected": "below Ver.U",
+      "fixed": "Ver.U"
+    },
+    {
+      "product": "Brother MFC-J898N",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother MFC-J904N",
+      "affected": "below Ver.1.12",
+      "fixed": "Ver.1.12"
+    },
+    {
+      "product": "Brother MFC-J905N",
+      "affected": "below Ver.1.05",
+      "fixed": "Ver.1.05"
+    },
+    {
+      "product": "Brother MFC-J926N-WB",
+      "affected": "below Ver.1.12",
+      "fixed": "Ver.1.12"
+    },
+    {
+      "product": "Brother MFC-J939DN",
+      "affected": "below Ver.1.14",
+      "fixed": "Ver.1.14"
+    },
+    {
+      "product": "Brother MFC-J939DWN",
+      "affected": "below Ver.1.14",
+      "fixed": "Ver.1.14"
+    },
+    {
+      "product": "Brother MFC-J995DW",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother MFC-J995DWXL",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother MFC-J998DN",
+      "affected": "below Ver.N",
+      "fixed": "Ver.N"
+    },
+    {
+      "product": "Brother MFC-J998DWN",
+      "affected": "below Ver.N",
+      "fixed": "Ver.N"
+    },
+    {
+      "product": "Brother MFC-L2680W",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-L2685DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-L2690DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2700DN",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-L2700DW",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-L2700DWR",
+      "affected": "below Ver.Z",
+      "fixed": "Ver.Z"
+    },
+    {
+      "product": "Brother MFC-L2701DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-L2703DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-L2705DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-L2707DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-L2710DN",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2710DNR",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2710DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2710DWR",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2712DN",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2712DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2713DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2715DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2716DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2717DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2720DN",
+      "affected": "below Ver.T",
+      "fixed": "Ver.T"
+    },
+    {
+      "product": "Brother MFC-L2720DW",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother MFC-L2720DWR",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    },
+    {
+      "product": "Brother MFC-L2730DN",
+      "affected": "below Ver.S",
+      "fixed": "Ver.S"
+    },
+    {
+      "product": "Brother MFC-L2730DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2730DWR",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2732DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2740DW",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-L2740DWR",
+      "affected": "below Ver.X",
+      "fixed": "Ver.X"
+    },
+    {
+      "product": "Brother MFC-L2750DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2750DWR",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2750DWXL",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2751DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2760DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2765DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2770DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2771DW",
+      "affected": "below Ver.ZD",
+      "fixed": "Ver.ZD"
+    },
+    {
+      "product": "Brother MFC-L2800DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2802DN",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2802DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2805DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2806DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2807DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2817DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2820DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2820DWXL",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2827DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2827DWXL",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2835DW",
+      "affected": "below Ver.1.21",
+      "fixed": "Ver.1.21"
+    },
+    {
+      "product": "Brother MFC-L2860DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2860DWE",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2861DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2862DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2880DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2880DWXL",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2885DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2886DW",
+      "affected": "below Ver.1.15",
+      "fixed": "Ver.1.15"
+    },
+    {
+      "product": "Brother MFC-L2900DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-L2900DWXL",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-L2920DW",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother MFC-L2922DW",
+      "affected": "below Ver.1.13",
+      "fixed": "Ver.1.13"
+    },
+    {
+      "product": "Brother MFC-L2960DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-L2980DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-L3710CDW",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-L3720CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3730CDN",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-L3735CDN",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-L3740CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3740CDWE",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3745CDW",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-L3750CDW",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-L3755CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3760CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3765CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3768CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L3770CDW",
+      "affected": "below Ver.ZF",
+      "fixed": "Ver.ZF"
+    },
+    {
+      "product": "Brother MFC-L3780CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L5700DN",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5700DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5702DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5710DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5710DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5715DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5715DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5717DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5718DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5728DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5750DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5755DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5800DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5802DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5850DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5900DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5902DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L5912DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L5915DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6700DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6702DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6710DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6720DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6750DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6800DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6810DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6820DW",
+      "affected": "below Ver.1.16",
+      "fixed": "Ver.1.16"
+    },
+    {
+      "product": "Brother MFC-L6900DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6900DWG",
+      "affected": "below Ver.W",
+      "fixed": "Ver.W"
+    },
+    {
+      "product": "Brother MFC-L6902DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6910DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6912DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6915DN",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6915DW",
+      "affected": "below Ver.1.19",
+      "fixed": "Ver.1.19"
+    },
+    {
+      "product": "Brother MFC-L6950DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L6970DW",
+      "affected": "below Ver.ZZA",
+      "fixed": "Ver.ZZA"
+    },
+    {
+      "product": "Brother MFC-L8340CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L8390CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L8395CDW",
+      "affected": "below Ver.1.20",
+      "fixed": "Ver.1.20"
+    },
+    {
+      "product": "Brother MFC-L8610CDW",
+      "affected": "below Ver.ZL",
+      "fixed": "Ver.ZL"
+    },
+    {
+      "product": "Brother MFC-L8690CDW",
+      "affected": "below Ver.ZL",
+      "fixed": "Ver.ZL"
+    },
+    {
+      "product": "Brother MFC-L8900CDW",
+      "affected": "below Ver.ZN",
+      "fixed": "Ver.ZN"
+    },
+    {
+      "product": "Brother MFC-L9570CDW",
+      "affected": "below Ver.ZN",
+      "fixed": "Ver.ZN"
+    },
+    {
+      "product": "Brother MFC-L9577CDW",
+      "affected": "below Ver.ZN",
+      "fixed": "Ver.ZN"
+    },
+    {
+      "product": "Brother MFC-L9610CDN",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother MFC-L9630CDN",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother MFC-L9635CDN",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother MFC-L9670CDN",
+      "affected": "below Ver.1.23",
+      "fixed": "Ver.1.23"
+    },
+    {
+      "product": "Brother MFC-T4500DW",
+      "affected": "below Ver.Q",
+      "fixed": "Ver.Q"
+    },
+    {
+      "product": "Brother MFC-T580DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-T780DW",
+      "affected": "below Ver.1.04",
+      "fixed": "Ver.1.04"
+    },
+    {
+      "product": "Brother MFC-T810W",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother MFC-T910DW",
+      "affected": "below Ver.R",
+      "fixed": "Ver.R"
+    },
+    {
+      "product": "Brother MFC-T920DW",
+      "affected": "below Ver.1.24",
+      "fixed": "Ver.1.24"
+    },
+    {
+      "product": "Brother MFC-T925DW",
+      "affected": "below Ver.1.24",
+      "fixed": "Ver.1.24"
+    },
+    {
+      "product": "Brother MFC-T930DW",
+      "affected": "below Ver.1.09",
+      "fixed": "Ver.1.09"
+    },
+    {
+      "product": "Brother MFC-T935DW",
+      "affected": "below Ver.1.09",
+      "fixed": "Ver.1.09"
+    },
+    {
+      "product": "Brother MFC-T980DW",
+      "affected": "below Ver.1.03",
+      "fixed": "Ver.1.03"
+    },
+    {
+      "product": "Brother NFC-J903N",
+      "affected": "below Ver.Y",
+      "fixed": "Ver.Y"
+    }
+  ],
+  "notes": "Letter firmware (Ver.ZC) and numeric firmware (Ver.1.17) only compare within their own kind."
+}

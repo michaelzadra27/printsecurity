@@ -1,0 +1,178 @@
+{
+  "vendor": "Konica Minolta",
+  "vendor_id": "JVNDB-2025-007595",
+  "vendor_refs": [
+    "km-2025-0002"
+  ],
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "Konica Minolta advisory km-2025-0002 PDF (updated 16 Sep 2025)"
+  },
+  "title": "Web Connection cross-site scripting and cross-site request forgery",
+  "url": "https://www.konicaminolta.com/global-en/security/advisory/pdf/km-2025-0002.pdf",
+  "published": "2025-06-30",
+  "cvss": 4.3,
+  "cves": [
+    "CVE-2025-5884",
+    "CVE-2025-5885"
+  ],
+  "products": [
+    {
+      "product": "bizhub C759",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C659",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C658",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C558",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C458",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C368",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C308",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C258",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C287",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C227",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C3851",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C3851FS",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub C3351",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 958",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 808",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 758",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 658e",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 558e",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 458e",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 368e",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 308e",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 558",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 458",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 368",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 308",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 367",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 287",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 227",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 4752",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    },
+    {
+      "product": "bizhub 4052",
+      "affected": "G00-YE or earlier",
+      "fixed": "GG1-YE"
+    }
+  ],
+  "notes": "Vendor advisory km-2025-0002, attached to the JVN record for the same CVEs. Only the patch build GG1-YE is published as fixed; mainline G00-YE and earlier are affected."
+}

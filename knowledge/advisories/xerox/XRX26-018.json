@@ -1,0 +1,72 @@
+{
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "vendor": "Xerox",
+  "vendor_id": "XRX26-018",
+  "title": "PHP2Shell remote code execution in the embedded web server (patch reduces exposure only)",
+  "url": "https://securitydocs.business.xerox.com/wp-content/uploads/2026/11/Xerox-Security-Bulletin-XRX26-018-for-PHP2Shell-Patch-for-AltaLink-C80XXAltalink-B80XXand-EC80XX-Series.pdf",
+  "published": "2026-11-05",
+  "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+  ],
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "ReplaceTheBase src/engine/security/bulletins.ts (researched 2026-11-25)"
+  },
+  "products": [
+    {
+      "product": "Xerox AltaLink C8030",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink C8035",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink C8045",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink C8055",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink C8070",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink B8045",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink B8055",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink B8065",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink B8075",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink B8090",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink EC8036",
+      "affected": "SS 103.x and earlier"
+    },
+    {
+      "product": "Xerox AltaLink EC8056",
+      "affected": "SS 103.x and earlier"
+    }
+  ],
+  "notes": "Xerox has only a mitigation patch so far, so no fixed version: devices show as 'Verify firmware'. Restrict web access to the device."
+}

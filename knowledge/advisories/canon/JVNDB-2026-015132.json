@@ -1,0 +1,857 @@
+{
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "vendor": "Canon",
+  "vendor_id": "JVNDB-2026-015132",
+  "vendor_refs": [
+    "CPA2026-003"
+  ],
+  "title": "Remote UI flaw exposes stored information to an administrator-level attacker",
+  "url": "https://www.canon.ca/en/Contact-Support/Product-Advisories/2026-April-23-CPA2026-003-Vulnerability-Mitigation-Remediation-for-Production-Printers-and-Office-Multifunction-Printers",
+  "published": "2026-04-23",
+  "cvss": 4.9,
+  "cves": [
+    "CVE-2026-1789"
+  ],
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "ReplaceTheBase src/engine/security/bulletins.ts (researched 2026-11-25); Canon Canada CPA2026-003 table updated 2026-06-29"
+  },
+  "products": [
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5840i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5850i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5860i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5870i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5735i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5740i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5750i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C5760i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3826i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3830i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3835i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3926i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3930i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3935i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3725i",
+      "affected": "below V41.43",
+      "fixed": "V41.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C3730i",
+      "affected": "below V41.43",
+      "fixed": "V41.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C257iF",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C357iF",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C259iF",
+      "affected": "below V16.06",
+      "fixed": "V16.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C359iF",
+      "affected": "below V16.06",
+      "fixed": "V16.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C477iF",
+      "affected": "below V41.43",
+      "fixed": "V41.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C478iF",
+      "affected": "below V36.06",
+      "fixed": "V36.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C568iF",
+      "affected": "below V36.06",
+      "fixed": "V36.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C7765i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C7770i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX C7780i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4725i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4735i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4745i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4751i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4825i",
+      "affected": "below V26.08",
+      "fixed": "V26.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4835i",
+      "affected": "below V26.08",
+      "fixed": "V26.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4845i",
+      "affected": "below V26.08",
+      "fixed": "V26.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4925i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4935i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 4945i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6000i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6755i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6765i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6780i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6855i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6860i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6870i",
+      "affected": "below V36.08",
+      "fixed": "V36.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 6980i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 527iF",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 617iF",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 717iF",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 529iF",
+      "affected": "below V16.06",
+      "fixed": "V16.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 619iF",
+      "affected": "below V16.06",
+      "fixed": "V16.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 719iF",
+      "affected": "below V16.06",
+      "fixed": "V16.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 8705i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 8786i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 8795i",
+      "affected": "below V43.06",
+      "fixed": "V43.06"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 8905i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 8986i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE DX 8995i",
+      "affected": "below V16.08",
+      "fixed": "V16.08"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4525i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4535i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4545i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4551i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6555i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6565i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6575i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 525iF III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 615iF III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 715iF III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8505i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8585i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8595i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3520i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3525i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3530i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C256iF III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C356iF III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C475iF III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5535i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5540i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5550i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5560i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7565i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7570i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7580i III",
+      "affected": "below V51.43",
+      "fixed": "V51.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4525i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4535i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4545i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4551i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6555i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6565i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6575i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 525iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 615iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 715iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8505i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8585i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8595i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3525i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3530i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C255iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C355iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C256iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C356iF",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5535i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5540i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5550i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5560i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7565i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7570i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7580i",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4525i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4535i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4545i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 4551i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6555i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6565i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 6575i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 525iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 615iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 715iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8505i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8585i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE 8595i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3525i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C3530i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C255iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C355iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C256iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C356iF II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5535i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5540i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5550i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C5560i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7565i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7570i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageRUNNER ADVANCE C7580i II",
+      "affected": "below V81.43",
+      "fixed": "V81.43"
+    },
+    {
+      "product": "Canon imageFORCE C5150",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE C5160",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE C5170",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE 6155",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE 6160",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE 6170",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE C7165",
+      "affected": "below V9.08",
+      "fixed": "V9.08"
+    },
+    {
+      "product": "Canon imageFORCE C3150",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 8105",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 8186",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 8195",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 520F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 610F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 710F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE C331F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE C431F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE C521F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE C611F",
+      "affected": "below V4.08",
+      "fixed": "V4.08"
+    },
+    {
+      "product": "Canon imageFORCE 1643iF",
+      "affected": "below V1.03",
+      "fixed": "V1.03"
+    },
+    {
+      "product": "Canon imagePRESS C710",
+      "affected": "below V30.01",
+      "fixed": "V30.01"
+    },
+    {
+      "product": "Canon imagePRESS C810",
+      "affected": "below V30.01",
+      "fixed": "V30.01"
+    },
+    {
+      "product": "Canon imagePRESS C910",
+      "affected": "below V30.01",
+      "fixed": "V30.01"
+    },
+    {
+      "product": "Canon imagePRESS V700",
+      "affected": "below V25.28",
+      "fixed": "V25.28"
+    },
+    {
+      "product": "Canon imagePRESS V800",
+      "affected": "below V25.28",
+      "fixed": "V25.28"
+    },
+    {
+      "product": "Canon imagePRESS V900",
+      "affected": "below V25.28",
+      "fixed": "V25.28"
+    },
+    {
+      "product": "Canon imagePRESS V1000",
+      "affected": "below V25.28",
+      "fixed": "V25.28"
+    },
+    {
+      "product": "Canon imagePRESS C9010VP",
+      "affected": "below V11.01",
+      "fixed": "V11.01"
+    },
+    {
+      "product": "Canon imagePRESS C10010VP",
+      "affected": "below V11.01",
+      "fixed": "V11.01"
+    },
+    {
+      "product": "Canon imagePRESS Lite C165",
+      "affected": "below V53.06",
+      "fixed": "V53.06"
+    },
+    {
+      "product": "Canon imagePRESS Lite C170",
+      "affected": "below V53.06",
+      "fixed": "V53.06"
+    },
+    {
+      "product": "Canon imagePRESS Lite C265",
+      "affected": "below V26.06",
+      "fixed": "V26.06"
+    },
+    {
+      "product": "Canon imagePRESS Lite C270",
+      "affected": "below V26.06",
+      "fixed": "V26.06"
+    }
+  ],
+  "notes": "Canon advisory CPA2026-003 (minimum remediated firmware per family), attached to the JVN record for the same CVE."
+}

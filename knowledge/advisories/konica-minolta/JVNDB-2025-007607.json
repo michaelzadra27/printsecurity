@@ -1,0 +1,351 @@
+{
+  "vendor": "Konica Minolta",
+  "vendor_id": "JVNDB-2025-007607",
+  "vendor_refs": [
+    "km-2025-0003"
+  ],
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "Konica Minolta advisory km-2025-0003 PDF (30 Jun 2025)"
+  },
+  "title": "Pass-back attack: an authenticated attacker can disclose stored external-service passwords",
+  "url": "https://www.konicaminolta.com/global-en/security/advisory/pdf/km-2025-0003.pdf",
+  "published": "2025-06-30",
+  "cvss": 6.8,
+  "cves": [
+    "CVE-2025-6081"
+  ],
+  "products": [
+    {
+      "product": "bizhub C751i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C651i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C551i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C451i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C361i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C301i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C251i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C4051i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3351i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C4001i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3301i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3321i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 751i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 651i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 551i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 451i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 361i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 301i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4751i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4051i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4701i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C750i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C650i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C550i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C450i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C360i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C300i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C250i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C287i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C257i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C227i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C4050i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3350i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C4000i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3300i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3320i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 950i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 850i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 750i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 650i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 550i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 450i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 360i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 300i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 306i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 266i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 246i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 226i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4750i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4050i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4700i",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C759",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C659",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C658",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C558",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C458",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C368",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C308",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C258",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C287",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C227",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3851",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3851FS",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub C3351",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 958",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 808",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 758",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 658e",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 558e",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 458e",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 368e",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 308e",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 558",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 458",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 368",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 308",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 367",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 287",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 227",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4752",
+      "affected": "All versions"
+    },
+    {
+      "product": "bizhub 4052",
+      "affected": "All versions"
+    }
+  ],
+  "notes": "Vendor advisory km-2025-0003, attached to the JVN record for the same CVE. No fixed firmware: mitigate by securing the admin password, restricting address-book changes and not registering privileged service accounts (LDAP, SMTP, SMB, FTP, WebDAV) on the device. Devices show as 'Verify firmware'."
+}

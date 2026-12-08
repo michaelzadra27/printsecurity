@@ -1,0 +1,175 @@
+{
+  "reviewed": {
+    "by": "MZ (approved port of ReplaceTheBase bulletins)",
+    "at": "2026-12-04"
+  },
+  "vendor": "Xerox",
+  "vendor_id": "XRX25-003",
+  "title": "LDAP and SMB/FTP pass-back: stored directory and scan credentials exposed",
+  "url": "https://securitydocs.business.xerox.com/wp-content/uploads/2025/02/XRX25-003-Security-Bulletin-for-VersaLink-Phaser-and-WorkCentre.pdf",
+  "published": "2025-04-21",
+  "cvss": 7.1,
+  "cves": [
+    "CVE-2024-12510",
+    "CVE-2024-12511"
+  ],
+  "extracted": {
+    "by": "llm",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-04",
+    "source": "ReplaceTheBase src/engine/security/bulletins.ts (researched 2026-11-25)"
+  },
+  "products": [
+    {
+      "product": "Xerox VersaLink B400",
+      "affected": "below System 37.82.71",
+      "fixed": "System 37.82.71"
+    },
+    {
+      "product": "Xerox VersaLink B405",
+      "affected": "below System 38.82.71",
+      "fixed": "System 38.82.71"
+    },
+    {
+      "product": "Xerox VersaLink C400",
+      "affected": "below System 67.84.71",
+      "fixed": "System 67.84.71"
+    },
+    {
+      "product": "Xerox VersaLink C405",
+      "affected": "below System 68.82.71",
+      "fixed": "System 68.82.71"
+    },
+    {
+      "product": "Xerox VersaLink B600",
+      "affected": "below System 32.82.71",
+      "fixed": "System 32.82.71"
+    },
+    {
+      "product": "Xerox VersaLink B610",
+      "affected": "below System 32.82.71",
+      "fixed": "System 32.82.71"
+    },
+    {
+      "product": "Xerox VersaLink B605",
+      "affected": "below System 33.82.71",
+      "fixed": "System 33.82.71"
+    },
+    {
+      "product": "Xerox VersaLink B615",
+      "affected": "below System 33.82.71",
+      "fixed": "System 33.82.71"
+    },
+    {
+      "product": "Xerox VersaLink C500",
+      "affected": "below System 61.82.71",
+      "fixed": "System 61.82.71"
+    },
+    {
+      "product": "Xerox VersaLink C600",
+      "affected": "below System 61.82.71",
+      "fixed": "System 61.82.71"
+    },
+    {
+      "product": "Xerox VersaLink C505",
+      "affected": "below System 62.82.71",
+      "fixed": "System 62.82.71"
+    },
+    {
+      "product": "Xerox VersaLink C605",
+      "affected": "below System 62.82.71",
+      "fixed": "System 62.82.71"
+    },
+    {
+      "product": "Xerox VersaLink C7000",
+      "affected": "below System 56.75.71",
+      "fixed": "System 56.75.71"
+    },
+    {
+      "product": "Xerox VersaLink C7020",
+      "affected": "below System 57.75.71",
+      "fixed": "System 57.75.71"
+    },
+    {
+      "product": "Xerox VersaLink C7025",
+      "affected": "below System 57.75.71",
+      "fixed": "System 57.75.71"
+    },
+    {
+      "product": "Xerox VersaLink C7030",
+      "affected": "below System 57.75.71",
+      "fixed": "System 57.75.71"
+    },
+    {
+      "product": "Xerox VersaLink B7025",
+      "affected": "below System 58.75.71",
+      "fixed": "System 58.75.71"
+    },
+    {
+      "product": "Xerox VersaLink B7030",
+      "affected": "below System 58.75.71",
+      "fixed": "System 58.75.71"
+    },
+    {
+      "product": "Xerox VersaLink B7035",
+      "affected": "below System 58.75.71",
+      "fixed": "System 58.75.71"
+    },
+    {
+      "product": "Xerox VersaLink B7125",
+      "affected": "below System 59.24.71",
+      "fixed": "System 59.24.71"
+    },
+    {
+      "product": "Xerox VersaLink B7130",
+      "affected": "below System 59.24.71",
+      "fixed": "System 59.24.71"
+    },
+    {
+      "product": "Xerox VersaLink B7135",
+      "affected": "below System 59.24.71",
+      "fixed": "System 59.24.71"
+    },
+    {
+      "product": "Xerox VersaLink C7120",
+      "affected": "below System 69.24.71",
+      "fixed": "System 69.24.71"
+    },
+    {
+      "product": "Xerox VersaLink C7125",
+      "affected": "below System 69.24.71",
+      "fixed": "System 69.24.71"
+    },
+    {
+      "product": "Xerox VersaLink C7130",
+      "affected": "below System 69.24.71",
+      "fixed": "System 69.24.71"
+    },
+    {
+      "product": "Xerox VersaLink C8000",
+      "affected": "below System 70.75.71",
+      "fixed": "System 70.75.71"
+    },
+    {
+      "product": "Xerox VersaLink C9000",
+      "affected": "below System 70.75.71",
+      "fixed": "System 70.75.71"
+    },
+    {
+      "product": "Xerox VersaLink C8000W",
+      "affected": "below System 72.75.71",
+      "fixed": "System 72.75.71"
+    },
+    {
+      "product": "Xerox Phaser 6510",
+      "affected": "below System 64.75.71",
+      "fixed": "System 64.75.71"
+    },
+    {
+      "product": "Xerox WorkCentre 6515",
+      "affected": "below System 65.75.71",
+      "fixed": "System 65.75.71"
+    }
+  ],
+  "notes": "The first System number identifies the product; a device only compares against its own."
+}
