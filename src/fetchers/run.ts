@@ -3,6 +3,7 @@
 import { adminDb } from "@/lib/supabase";
 import { modelmasterLifecycle } from "./lifecycle";
 import { mapProducts } from "./mapping";
+import { vendorIndexes } from "./vendorIndex";
 import { cveDetails, rollupSeverity, cveList, epss, hpBulletins, jvn, kev, ricohRss, xeroxBulletins, type RunCounts, type RunOptions } from "./sources";
 import { Store } from "./store";
 
@@ -14,6 +15,7 @@ export const STEPS: Step[] = [
   { source: "ricoh-rss", label: "Ricoh RSS", run: (s) => ricohRss(s) },
   { source: "jvn", label: "JVN iPedia", run: jvn },
   { source: "cve-list", label: "CVE List", run: cveList },
+  { source: "vendor-index", label: "Vendor advisory indexes", run: (s) => vendorIndexes(s) },
   { source: "cve-list", label: "CVE details for advisories", run: (s) => cveDetails(s) },
   { source: "cve-list", label: "Score advisories from CVEs", run: (s) => rollupSeverity(s) },
   { source: "cisa-kev", label: "CISA KEV", run: (s) => kev(s) },

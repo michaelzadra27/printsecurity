@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "fetch": "tsx --env-file=.env.local scripts/fetch.ts",
-    "knowledge:load": "tsx --env-file=.env.local scripts/load-knowledge.ts"
+    "knowledge:load": "tsx --env-file=.env.local scripts/load-knowledge.ts",
+    "coverage": "tsx --env-file=.env.local scripts/coverage.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

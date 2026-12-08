@@ -76,6 +76,7 @@ export function Nav({ current }: { current: string }) {
     ["/models", "Models"],
     ["/advisories", "Advisories"],
     ["/sources", "Sources"],
+    ["/coverage", "Coverage"],
     ["/method", "How we score"],
   ];
   return (

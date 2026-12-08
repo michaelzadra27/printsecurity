@@ -14,6 +14,8 @@ interface AdvisoryFile {
   published?: string;
   cvss?: number | null;
   cves?: string[];
+  /** Vendor advisory ids this file covers when it attaches to another record (e.g. km-2025-0004 on a JVN entry). */
+  vendor_refs?: string[];
   reviewed: { by: string; at: string } | null;
   extracted?: { by: "llm" | "human" | "report"; model?: string; at: string; source?: string };
   products: { product: string; model_key?: string; affected?: string; fixed?: string; fixed_date?: string }[];
@@ -109,6 +111,12 @@ async function main() {
     const { error } = await store.db.from("sec_advisory_products").upsert(rows, { onConflict: "advisory_id,product_text" });
     if (error) throw error;
     await store.db.from("sec_advisories").update({ reviewed_at: reviewedAt }).eq("id", id);
+    if (a.vendor_refs?.length) {
+      // Column from migration 0005; skipped (with a note) until it's run.
+      const { data: cur, error: e4 } = await store.db.from("sec_advisories").select("vendor_refs").eq("id", id).single();
+      if (e4) console.log(`vendor_refs not saved for ${rel} (run migration 0005)`);
+      else await store.db.from("sec_advisories").update({ vendor_refs: [...new Set([...(cur.vendor_refs ?? []), ...a.vendor_refs])] }).eq("id", id);
+    }
   }
 
   for (const file of walk(path.join(root, "lifecycle"))) {

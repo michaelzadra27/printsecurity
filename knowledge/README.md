@@ -48,6 +48,23 @@ knowledge/
   - Products with a key load as **confirmed**.
   - Products without one load as **pending** and go to the review queue.
 - `affected` and `fixed` are copied as the vendor writes them.
+- **`fixed` formats the report can compare** against UDCA firmware (`src/report/firmware.ts`). A device only compares against a fix on its own firmware line. Anything else counts as "Verify firmware", never as fixed.
+
+  | Vendor | `fixed` format | Example |
+  |---|---|---|
+  | HP | build code or date | `SHMNTOXXXN002.2626A.00`, `20200612` |
+  | Lexmark | firmware code | `CXTLS.240.206` |
+  | Canon | major.minor | `V43.06` |
+  | Konica Minolta | build-revision, `or` between branches | `GC2-RE or G00-S7` |
+  | Brother | letters or numbers | `Ver.ZC`, `Ver.1.17` |
+  | Xerox VersaLink/Phaser/WorkCentre | System version | `System 37.82.71` |
+  | Sharp | first two bundle groups | `06.16` |
+  | Zebra | Link-OS version | `Link-OS 7.3` |
+
+  Leave `fixed` out when the vendor has no fix or the UDCA can't show the fixed component. Examples: Ricoh's Web Support component, Brother's default-password issue, Xerox's mitigation-only XRX26-018.
+- `vendor_refs` lists the vendor's own advisory ids the file covers (`km-2025-0004`, `CPA2026-003`, a Brother `faq…` id). The Coverage page uses them to match the vendor's advisory list to this file when the record itself is a JVN or CVE entry.
+- **What to write next:** `/coverage` (or `npm run coverage`) lists every advisory on a vendor's own list that has no model list yet. The daily `vendor-index` step re-reads those lists, so a new vendor advisory shows up there as a gap.
+- A file whose `vendor_id` matches an advisory a feed already loaded (a JVN or CVE record, a Xerox bulletin) adds products to that record instead of creating a second one.
 
 ## Lifecycle file
 
