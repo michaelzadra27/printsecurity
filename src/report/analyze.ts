@@ -1,6 +1,7 @@
 // Device-by-device findings and the roll-ups the report shows. Runs in the browser on data held in memory.
 import type { Device } from "./columns";
 import { verdict, type Verdict } from "./firmware";
+import { deviceKind, KIND, type Kind } from "./kind";
 import type { ModelAdvisory, ModelInfo } from "./types";
 
 export type Status = "eos" | "update" | "check" | "ending" | "ok" | "unknown";
@@ -28,6 +29,8 @@ export interface DeviceResult extends Device {
   key: string;
   modelName: string;
   modelMake: string | null;
+  /** Printer, MFP, specialty or unknown. */
+  kind: Kind;
   grade: string | null;
   endOfSupport: string | null;
   status: Status;
@@ -81,6 +84,7 @@ export function analyzeDevice(d: Device, key: string, m: ModelInfo, today: strin
     key,
     modelName: m.name,
     modelMake: m.make,
+    kind: deviceKind([d.model, m.name], { category: m.category, deviceType: m.deviceType }),
     grade: m.grade,
     endOfSupport: eos,
     status,
@@ -103,6 +107,7 @@ export interface ModelRollup {
   key: string;
   name: string;
   make: string | null;
+  kind: Kind;
   grade: string | null;
   endOfSupport: string | null;
   devices: DeviceResult[];
@@ -119,7 +124,9 @@ export function byModel(rs: DeviceResult[]): ModelRollup[] {
     .map((ds) => ({
       key: ds[0].key,
       name: ds[0].modelName,
-      make: ds[0].modelMake ?? ds[0].make,
+      make: makeOf(ds[0]),
+      // The file text can differ per device ("M227fdw" vs "MFP M227sdn"); the most common reading wins.
+      kind: [...countBy(ds, (d) => d.kind)].sort((a, b) => b[1] - a[1] || KIND[a[0] as Kind].rank - KIND[b[0] as Kind].rank)[0][0] as Kind,
       grade: ds[0].grade,
       endOfSupport: ds[0].endOfSupport,
       devices: ds,
@@ -129,6 +136,33 @@ export function byModel(rs: DeviceResult[]): ModelRollup[] {
       target: ds.map((d) => d.target).filter((t): t is string => !!t).sort().at(-1) ?? null,
     }))
     .sort((a, b) => Math.min(...a.devices.map((d) => STATUS[d.status].rank)) - Math.min(...b.devices.map((d) => STATUS[d.status].rank)) || b.devices.length - a.devices.length);
+}
+
+export const makeOf = (d: DeviceResult) => d.modelMake ?? d.make ?? "Other";
+
+/** Manufacturers ordered as the summary shows them: most devices first, then by name. */
+export function makeRank(rs: DeviceResult[]): (make: string | null) => number {
+  const order = [...countBy(rs, makeOf)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([m]) => m);
+  return (make) => {
+    const i = order.indexOf(make ?? "Other");
+    return i < 0 ? order.length : i;
+  };
+}
+
+/** Report order for devices: manufacturer → printer / MFP / specialty → model → status → serial. */
+export function fleetOrder(rs: DeviceResult[]) {
+  const rank = makeRank(rs);
+  return (a: DeviceResult, b: DeviceResult) =>
+    rank(makeOf(a)) - rank(makeOf(b)) ||
+    KIND[a.kind].rank - KIND[b.kind].rank ||
+    a.modelName.localeCompare(b.modelName) ||
+    STATUS[a.status].rank - STATUS[b.status].rank ||
+    (a.serial ?? "").localeCompare(b.serial ?? "");
+}
+
+/** Same order for model rows (Actions): manufacturer → kind → model. */
+export function modelOrder(rank: (make: string | null) => number) {
+  return (a: ModelRollup, b: ModelRollup) => rank(a.make) - rank(b.make) || KIND[a.kind].rank - KIND[b.kind].rank || a.name.localeCompare(b.name);
 }
 
 export interface AdvisoryRollup {

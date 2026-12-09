@@ -2,7 +2,8 @@
 // Step 3: the report. Summary (graphics), Actions (what to do, by model), Devices, Advisories, and one Export
 // that downloads the workbook and opens the print dialog for the PDF.
 import { Fragment, useMemo, useState } from "react";
-import { byAdvisory, byModel, countBy, endingSoon, ENDING_MONTHS, STATUS, STATUS_ORDER, type DeviceResult, type ModelRollup, type Status } from "@/report/analyze";
+import { byAdvisory, byModel, countBy, endingSoon, ENDING_MONTHS, fleetOrder, makeOf, makeRank, modelOrder, STATUS, STATUS_ORDER, type DeviceResult, type ModelRollup, type Status } from "@/report/analyze";
+import { KIND } from "@/report/kind";
 import { exportWorkbook } from "./export";
 
 type Tab = "summary" | "actions" | "devices" | "advisories";
@@ -311,6 +312,7 @@ function ModelTable({ models }: { models: ModelRollup[] }) {
 
 function Actions({ models, print }: { models: ModelRollup[]; print?: boolean }) {
   const [open, setOpen] = useState<string | null>(null);
+  const order = modelOrder(makeRank(models.flatMap((m) => m.devices)));
   const sections: { s: Status; intro: string }[] = [
     { s: "eos", intro: "No longer receive security fixes. Replace; until then, keep them off untrusted networks and disable unused services." },
     { s: "update", intro: "Running firmware older than the vendor's fix. Update to the listed version or later." },
@@ -323,7 +325,7 @@ function Actions({ models, print }: { models: ModelRollup[]; print?: boolean }) 
         const rows = models
           .map((m) => ({ m, ds: m.devices.filter((d) => d.status === s) }))
           .filter((x) => x.ds.length)
-          .sort((a, b) => b.ds.length - a.ds.length);
+          .sort((a, b) => order(a.m, b.m));
         if (!rows.length) return null;
         const n = rows.reduce((t, x) => t + x.ds.length, 0);
         return (
@@ -347,11 +349,16 @@ function Actions({ models, print }: { models: ModelRollup[]; print?: boolean }) 
                 </tr>
               </thead>
               <tbody>
-                {rows.map(({ m, ds }) => {
+                {rows.map(({ m, ds }, i) => {
                   const id = `${s}:${m.key}`;
+                  const grp = `${m.make}·${m.kind}`;
+                  const prev = rows[i - 1];
+                  const head = !prev || `${prev.m.make}·${prev.m.kind}` !== grp;
+                  const inGrp = head ? rows.filter((x) => `${x.m.make}·${x.m.kind}` === grp).reduce((t, x) => t + x.ds.length, 0) : 0;
                   const adv = [...new Map(ds.flatMap((d) => d.open).map((f) => [f.advisory.id, f.advisory])).values()];
                   return (
                     <Fragment key={id}>
+                      {head && <GroupRow make={m.make} kind={KIND[m.kind].plural} n={inGrp} span={4} />}
                       <tr>
                         <td>{m.name}</td>
                         <td className="num">{ds.length}</td>
@@ -436,7 +443,9 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
   const rows = [...results]
     .filter((d) => print || st === "all" || d.status === st)
     .filter((d) => print || !q || [d.serial, d.modelName, d.ip, d.location, d.hostname, d.firmware].some((v) => v?.toLowerCase().includes(q.toLowerCase())))
-    .sort((a, b) => STATUS[a.status].rank - STATUS[b.status].rank || a.modelName.localeCompare(b.modelName));
+    .sort(fleetOrder(results));
+  const grp = (d: DeviceResult) => `${makeOf(d)}·${d.kind}`;
+  const inGrp = countBy(rows, grp);
   return (
     <section className="rp-devices">
       {print ? (
@@ -465,6 +474,7 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
             <th>Status</th>
             <th>Serial</th>
             <th>Model</th>
+            <th>Type</th>
             <th>Firmware</th>
             <th>IP</th>
             <th>Location</th>
@@ -475,14 +485,17 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
           </tr>
         </thead>
         <tbody>
-          {rows.map((d) => (
-            <tr key={d.row}>
+          {rows.map((d, i) => (
+            <Fragment key={d.row}>
+              {(i === 0 || grp(rows[i - 1]) !== grp(d)) && <GroupRow make={makeOf(d)} kind={KIND[d.kind].plural} n={inGrp.get(grp(d)) ?? 0} span={11} />}
+            <tr>
               <td className="nowrap">
                 <i className={`dot st-${d.status}`} /> {STATUS[d.status].label}
                 {d.exploited && <span className="pill kev">Exploited</span>}
               </td>
               <td className="mono">{d.serial ?? `row ${d.row}`}</td>
               <td>{d.modelName}</td>
+              <td className="dim">{KIND[d.kind].label}</td>
               <td className="mono">{d.firmware ?? "—"}</td>
               <td className="mono">{d.ip ?? ""}</td>
               <td>{d.location ?? ""}</td>
@@ -491,11 +504,23 @@ function Devices({ results, print }: { results: DeviceResult[]; print?: boolean 
               <td className="num mono">{d.worstOpenCvss != null ? d.worstOpenCvss.toFixed(1) : ""}</td>
               <td>{d.action}</td>
             </tr>
+            </Fragment>
           ))}
         </tbody>
       </table>
       {!rows.length && <p className="empty">No devices match.</p>}
     </section>
+  );
+}
+
+/** Sub-heading row inside a table: "HP · Printers · 12 devices". */
+function GroupRow({ make, kind, n, span }: { make: string | null; kind: string; n: number; span: number }) {
+  return (
+    <tr className="grp-row">
+      <td colSpan={span}>
+        <b>{make ?? "Other"}</b> · {kind} <span className="dim">· {n} device{n === 1 ? "" : "s"}</span>
+      </td>
+    </tr>
   );
 }
 

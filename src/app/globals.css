@@ -346,6 +346,10 @@ table.t.compact td, table.t.compact th { padding-top: 7px; padding-bottom: 7px; 
 .act h2 { display: flex; align-items: center; gap: 4px; }
 .advs { display: flex; flex-wrap: wrap; gap: 4px 12px; }
 .sub-row > td { background: var(--bg-2); padding: 4px 14px 12px !important; }
+/* Manufacturer · printer/MFP sub-heading inside a table */
+table.t tr.grp-row td { padding: 18px 0 6px; font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--ink-3); }
+table.t tr.grp-row b { font-weight: 600; color: var(--ink); }
+table.t tr.grp-row:hover td { background: none; }
 .serials { font-size: 10px; word-break: break-word; }
 .dev-tools { padding-top: 6px; }
 .chips button.chip { background: none; border: 0; border-bottom: 1px solid transparent; font: 12.5px var(--sans); cursor: pointer; }
@@ -383,6 +387,8 @@ table.t.compact td, table.t.compact th { padding-top: 7px; padding-bottom: 7px; 
   .print-only .act-t th:nth-child(2) { width: 6%; }
   .print-only .act-t th:nth-child(3) { width: 16%; }
   .print-only .advs { gap: 1px 8px; }
+  .print-only table.t tr.grp-row td { padding: 9px 0 3px; font-size: 8.5px; }
+  .print-only tr.grp-row { break-after: avoid; }
   .print-only .pg-flow { margin-top: 18px; }
   .print-only .print-note { margin-top: 14px; font-size: 9.5px; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 8px; }
   .print-only tr { break-inside: avoid; }

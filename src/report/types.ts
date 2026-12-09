@@ -35,6 +35,9 @@ export interface ModelInfo {
   endOfSupport: string | null;
   /** Where the end-of-support date came from. */
   eosSource: string;
+  /** ModelMaster category ("standard", "label", "wide-format"…) and device type, when known; for printer vs MFP. */
+  category?: string | null;
+  deviceType?: string | null;
   advisories: ModelAdvisory[];
 }
 

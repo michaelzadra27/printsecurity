@@ -87,6 +87,8 @@ export async function POST(req: NextRequest) {
       score: sc.rated ? sc.score : null,
       endOfSupport: sec?.end_of_support ?? m.estimated_end_of_support ?? null,
       eosSource: sc.lifecycleSource,
+      category: m.category,
+      deviceType: m.device_class ?? m.device_type,
       advisories,
     };
   }
